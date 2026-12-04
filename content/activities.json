@@ -1,0 +1,192 @@
+[
+  {
+    "id": "heist-cartel",
+    "type": "heist",
+    "nameRu": "Ограбление картеля",
+    "nameEn": "The Cartel Heist",
+    "category": "Ограбления",
+    "summaryRu": "Сюжетное ограбление банка в конце главы 3. Трофей Break the Bank.",
+    "chapterAvailable": 3,
+    "relatedIds": ["mission-the-cartel-heist", "trophy-break-the-bank"],
+    "sources": [{ "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "heist-vcia",
+    "type": "heist",
+    "nameRu": "Штурм VCIA",
+    "nameEn": "VCIA Takedown",
+    "category": "Ограбления",
+    "summaryRu": "Сюжетное ограбление аэропорта в главе 4. Трофей Hi-Jacked.",
+    "chapterAvailable": 4,
+    "relatedIds": ["mission-vcia-takedown", "trophy-hi-jacked"],
+    "sources": [{ "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "heist-bank-vaults",
+    "type": "heist",
+    "nameRu": "Крупные хранилища (8)",
+    "nameEn": "Large bank vaults (8)",
+    "category": "Ограбления",
+    "summaryRu": "После That's Where The Money Is. Следите за инкассатором, врывайтесь, пока открыт свод. До $205 000, 4 звезды. Ясмани продаёт чаевые за $10 000 после двух Payday Loans.",
+    "chapterAvailable": 4,
+    "requiredFor100": true,
+    "requiredCount": 8,
+    "totalCount": 8,
+    "relatedIds": ["completion-vaults", "side-thats-where-the-money-is"],
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "minigame-tenebrae-lux",
+    "type": "minigame",
+    "nameRu": "Tenebrae Lux",
+    "nameEn": "Tenebrae Lux",
+    "category": "Мини-игры",
+    "summaryRu": "Домашняя консоль. Недоступна в главе 2, возвращается с главы 3.",
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "minigame-street-trash-iii",
+    "type": "minigame",
+    "nameRu": "Street Trash III",
+    "nameEn": "Street Trash III",
+    "category": "Мини-игры",
+    "summaryRu": "Домашняя консоль.",
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "minigame-time-jackers",
+    "type": "minigame",
+    "nameRu": "Time Jackers Rewind",
+    "nameEn": "Time Jackers Rewind",
+    "category": "Мини-игры",
+    "summaryRu": "Домашняя консоль.",
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "minigame-bang-for-your-buck",
+    "type": "minigame",
+    "nameRu": "Bang For Your Buck",
+    "nameEn": "Bang For Your Buck",
+    "category": "Мини-игры",
+    "summaryRu": "Только аркадные автоматы по миру, не домашний ТВ.",
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "activity-golf-king-gator",
+    "type": "minigame",
+    "nameRu": "King Gator Adventure Golf",
+    "nameEn": "King Gator Adventure Golf",
+    "category": "Мини-игры",
+    "summaryRu": "Мини-гольф. Для 100% сыграйте на 2 из 3 таких площадок. Большой гольф не считается.",
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "activity-golf-frontier",
+    "type": "minigame",
+    "nameRu": "Frontier Adventure Golf",
+    "nameEn": "Frontier Adventure Golf",
+    "category": "Мини-игры",
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "activity-golf-dino",
+    "type": "minigame",
+    "nameRu": "Dino Golf Challenge",
+    "nameEn": "Dino Golf Challenge",
+    "category": "Мини-игры",
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "race-unique-set",
+    "type": "race",
+    "nameRu": "40 уникальных гонок",
+    "nameEn": "40 unique races",
+    "category": "Гонки",
+    "summaryRu": "6 групп. Для трофея 20 побед, для 100% — 30. Иконка появляется в радиусе ~100 м.",
+    "requiredFor100": true,
+    "requiredCount": 30,
+    "totalCount": 40,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "race-drone-set",
+    "type": "race",
+    "nameRu": "Top Fun дроны",
+    "nameEn": "Top Fun drone races",
+    "category": "Гонки",
+    "summaryRu": "14 точек, 42 триала. Трофей Top Fun — победа на каждой точке. 100% — все 42.",
+    "requiredFor100": true,
+    "requiredCount": 42,
+    "totalCount": 42,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "challenge-set",
+    "type": "challenge",
+    "nameRu": "80 испытаний",
+    "nameEn": "80 Challenges",
+    "category": "Испытания",
+    "summaryRu": "8 категорий по 10, доступны с начала. Трофей — 50, 100% — 70. Отслеживание: Progress → Challenges.",
+    "requiredFor100": true,
+    "requiredCount": 70,
+    "totalCount": 80,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "random-hourglass",
+    "type": "random-event",
+    "nameRu": "Задачи с песочными часами",
+    "nameEn": "Hourglass optional missions",
+    "category": "Случайные события",
+    "summaryRu": "Опциональные миссии с таймером проваливаются, если их игнорировать. Для трофеев и 100% не обязательны, кроме спорной Race Against Yago.",
+    "missable": true,
+    "beforeNextChapter": { "chapter": 3, "group": "unconfirmed" },
+    "relatedIds": ["stranger-yago-race"],
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "collectible-ahol",
+    "type": "collectible",
+    "nameRu": "AHOL street art (112)",
+    "nameEn": "AHOL street art",
+    "category": "Другие коллекционные предметы",
+    "summaryRu": "112 работ Geographies of Trash: матрасы, шины, холодильники и другие категории. Не входят в 100 сканов WAiNK и не нужны для 100%.",
+    "totalCount": 112,
+    "requiredFor100": false,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "collectible-1010",
+    "type": "collectible",
+    "nameRu": "1010 Murals (5)",
+    "nameEn": "1010 Murals",
+    "category": "Другие коллекционные предметы",
+    "summaryRu": "PowerPyx помечает 5 муралов 1010 как пропускаемые. В 100 сканов WAiNK не входят.",
+    "totalCount": 5,
+    "missable": true,
+    "requiredFor100": false,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "collectible-flamingos-set",
+    "type": "collectible",
+    "nameRu": "Кокаиновые фламинго",
+    "nameEn": "Cocaine Flamingos",
+    "category": "Другие коллекционные предметы",
+    "collectionId": "cocaine-flamingos",
+    "summaryRu": "125 фигур, для 100% достаточно 100. Чёрно-белый клюв.",
+    "totalCount": 125,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  }
+]

@@ -1,0 +1,190 @@
+[
+  {
+    "id": "chapter-1",
+    "number": 1,
+    "nameRu": "Как в раю",
+    "nameEn": "Just Like Paradise",
+    "summaryRu": "Джейсон живёт в Key Lento, занимается мелкой контрабандой с Донни и готовит дом к возвращению Люсии. Глава заканчивается арестом и переездом из дома, который больше нельзя использовать как базу.",
+    "characters": ["Jason", "Lucia", "Donnie", "Cal", "Brian", "Lorrie", "Kenton", "Mattia"],
+    "territories": ["Key Lento", "Southwind", "Hamlet", "Mariana County", "Shoeless Keys"],
+    "features": [
+      "Дом Джейсона в Key Lento — единственная постоянная база главы",
+      "BuckMe Family Savings сохраняет деньги при потере остального кэша",
+      "Открываются дайвинг Кентона, рыбалка с Кэлом и ремонт дома",
+      "Сюжетные миссии нельзя переиграть — держите отдельный ручной сейв"
+    ],
+    "nextChapterConditions": [
+      "Пройти основную сюжетную цепочку главы до Tourist Trap",
+      "После Tourist Trap идут сюжетные сцены без свободного мира, затем глава 2"
+    ],
+    "pointOfNoReturn": {
+      "missionId": "mission-tourist-trap",
+      "nameRu": "Туристическая ловушка",
+      "nameEn": "Tourist Trap",
+      "warningRu": "Миссия начинается, когда вы забираете Люсию с работы. После старта дом в Key Lento пропадает на всю игру. Наличные вне Family Savings теряются — гайды расходятся, сбрасывается ли ещё банковский счёт и тайник. Family Savings сохраняется. Оружие из Ammu-Nation и купленную одежду не теряете."
+    },
+    "missableNotes": [
+      "Медитация Люсии на балконе дома доступна утром после Down to Earth; если отказаться, это конкретное место закрывается. Для трофея Positive Mental Attitude позже приходит звонок с заменой — GamesRadar это подтверждает. Для 100% достаточно 15 из 18 медитаций.",
+      "Побочные Get Shirley's Rum и Steal the Scooter исчезают вместе с главой.",
+      "Пять журналов в доме имеют другие копии в мире, но эти точки закрываются.",
+      "Уникальный револьвер Donnie's H&L .38 лежит в багажнике машины Донни в Don Gone.",
+      "Донни перестаёт принимать товар после Swamped."
+    ],
+    "laterNotes": [
+      "Кентон временно пропадает после главы 1 и возвращается в главе 2–3; его сокровища нужны для 100%.",
+      "Рыбалка Кэла и жёлтые иконки банд возвращаются позже.",
+      "Домашние видеоигры на телевизоре недоступны в главе 2 и возвращаются с главы 3."
+    ],
+    "sources": [
+      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "chapter-2",
+    "number": 2,
+    "nameRu": "Потерянный рай",
+    "nameEn": "Paradise Lost",
+    "summaryRu": "Люсия и Джейсон обустраиваются в Port Gellhorn, живут в Starlet Motel и готовят деньги на переезд в Vice City. Глава короче первой, но закрывает мотель как дом.",
+    "characters": ["Jason", "Lucia", "Dunk", "Moses", "Billy", "Wyman", "Bret"],
+    "territories": ["Port Gellhorn", "Kelly County", "Ambrosia", "Starlet Motel"],
+    "features": [
+      "Starlet Motel — временный дом, сейв и гардероб",
+      "После Moses открывается сдача машин без трекера",
+      "После Daily Driver появляется приложение Vice City Real Estate",
+      "После Coffee Break можно свободно гулять вдвоём и звать напарника"
+    ],
+    "nextChapterConditions": [
+      "Закрыть остальные сюжетные миссии главы",
+      "Накопить $15 000",
+      "Начать Checking Out — проверять дверь ванной в своём номере"
+    ],
+    "pointOfNoReturn": {
+      "missionId": "mission-checking-out",
+      "nameRu": "Выселение",
+      "nameEn": "Checking Out",
+      "warningRu": "Стартует, когда пройдены Afternoon Delight и Prepare for Vice City и накоплено $15 000. Мотель больше не дом: кровать, шкаф и точка сохранения пропадают. В Port Gellhorn вернуться можно. GamesRadar пишет, что активности из-за конца главы не теряются; PowerPyx, Beebom и Game8 считают карточки и журналы мотеля недоступными. Заберите их до старта миссии."
+    },
+    "missableNotes": [
+      "Карточки в мотеле: Vicki (Delights Dancers) у унитаза в офисном санузле; Victor Maravilla (Los Santos Corkers) на холодильнике; Bryson Powers — на стиральной машине (последние две точки подтверждает в основном Beebom).",
+      "Журналы Help Me Help You Help Me на ресепшене и Wizard Wang в кафетерии.",
+      "Помощь соседу Вайману с Dominator и дробовик Gutterball Moreland 850 на кровати.",
+      "Пул в Delights Cabaret после Afternoon Delight: Beebom говорит, что побочное пропадёт, Game8 — что вернётся позже."
+    ],
+    "laterNotes": [
+      "Карточка Harley из Delights Dancers в самом клубе Delights доступна позднее.",
+      "Квест Билли в Thrillbilly Mudclub открывается после Coffee Break и остаётся после сюжета.",
+      "Охота Брета тоже стартует после Coffee Break и доступна Джейсону после истории."
+    ],
+    "sources": [
+      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" },
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "chapter-3",
+    "number": 3,
+    "nameRu": "Сиськи, жопа, наркотики, деньги",
+    "nameEn": "Tits Ass Drug Money",
+    "summaryRu": "Пара оседает в Vice City: знакомства с Dre'Quan, семьёй Люсии, Раулем, Бооби и Тайроном. Открываются ограбления ломбардов, ювелирок и Payday Loans, а также крупное ограбление Sinfrontera.",
+    "characters": ["Jason", "Lucia", "Dre'Quan", "Tyrone", "Raul", "Boobie", "Yasmani", "Randy", "Andy", "Nicole"],
+    "territories": ["Vice City", "Little Cuba", "Bayside", "Downtown", "La Perle", "Ocean Beach", "VCIA"],
+    "features": [
+      "После Credit Check открываются Dye Pack Jammer, банки и Payday Loans",
+      "После Yasmani's Jewelry Jobs — ювелирные Smash 'n' Grabs и Snap Gun",
+      "После Clonin' Keys / Steal the Zorrusso — Key Cloner и список машин Рэнди",
+      "Квесты Энди только за Люсию, квесты Тайрона — за Джейсона"
+    ],
+    "nextChapterConditions": [
+      "Пройти сюжет до The Cartel Heist",
+      "После ограбления банка глава 3 завершается переездом на Ocean Beach"
+    ],
+    "missableNotes": [
+      "Части 2 и 3 Dubious Provenance пропадают в конце главы, если не взять опциональное продолжение после отказа статуи Halifax.",
+      "Race Against Yago — гонка с песочными часами; влияние на трофей Strangers & Freaks гайды не согласовали.",
+      "Журналы в квартире Bayside: Passion B.C. у ванны и Two Pricks in the Bush на столе у телевизора."
+    ],
+    "laterNotes": [
+      "Большинство ограблений и квестов контактов остаётся после сюжета.",
+      "Кентон точно возвращается не позже этой главы."
+    ],
+    "sources": [
+      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "chapter-4",
+    "number": 4,
+    "nameRu": "Vice City, детка",
+    "nameEn": "Vice City, Baby",
+    "summaryRu": "Жизнь на Ocean Beach, клуб VYB, подготовка и проведение VCIA Takedown. Ближе к концу открываются крупные банковские хранилища. После Starting From Zero сюжет уходит в главу 5.",
+    "characters": ["Jason", "Lucia", "Dre'Quan", "Cisco", "Abe", "Valentina", "Nate"],
+    "territories": ["Ocean Beach", "Vice Beach", "VCIA", "Downtown", "Leaf Links"],
+    "features": [
+      "После That's Where The Money Is открываются 8 крупных хранилищ",
+      "Совместный фрироам и ограбления с напарником",
+      "Точка невозврата Sunset ведёт в главу 5 почти без паузы"
+    ],
+    "nextChapterConditions": [
+      "Пройти VCIA Takedown и Sunset (Stop by the Front Desk)"
+    ],
+    "pointOfNoReturn": {
+      "missionId": "mission-sunset",
+      "nameRu": "Закат",
+      "nameEn": "Sunset",
+      "warningRu": "После стойки ресепшена игра переходит в главу 5. Свободный мир надолго закрывается, пока не дойдёте почти до конца главы 5. Что именно теряется, гайды ещё не согласовали — закройте открытые опциональные дела заранее."
+    },
+    "missableNotes": [
+      "Bad Driver! (Find Felipe) пропадает, когда стартует Power Play. Пощада Фелипе даёт машину вместо $20 000.",
+      "This Is a Free Call From… (Pick up Shayna) — лимитированная миссия Люсии после Lawyer Up, до ~$6500 на сбыт."
+    ],
+    "laterNotes": [
+      "После финала игры вы возвращаетесь в свободный мир перед кабинетом Эйба и можете добить 100%.",
+      "Чек-лист 100% открывается только после сюжета, но прогресс копится заранее."
+    ],
+    "sources": [
+      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" },
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "chapter-5",
+    "number": 5,
+    "nameRu": "На вершине мира, ма",
+    "nameEn": "Top of the World, Ma",
+    "summaryRu": "Короткая финальная глава. После прохождения вас возвращают к моменту перед кабинетом Эйба: открытый мир, альтернативные концовки и полный чек-лист 100% остаются доступны.",
+    "characters": ["Jason", "Lucia", "Abe"],
+    "territories": ["Vice City", "Leonida"],
+    "features": [
+      "После финала процент сохранения переключается со «сюжет» на «весь контент»",
+      "Миссии по-прежнему нельзя переиграть",
+      "Всё, что нужно для 100% и платины, доступно в фрироаме"
+    ],
+    "nextChapterConditions": [
+      "Пройти финальную миссию. После титров — свободный мир перед кабинетом Эйба."
+    ],
+    "pointOfNoReturn": {
+      "missionId": "mission-protective-custody",
+      "nameRu": "Защитное заключение",
+      "nameEn": "Protective Custody",
+      "warningRu": "После старта идут две финальные миссии подряд. Известных пропускаемых предметов в главе 5 нет. После финала игра возвращает вас назад, так что контент мира не сгорает."
+    },
+    "missableNotes": [
+      "Подтверждённых пропускаемых предметов в главе 5 нет."
+    ],
+    "laterNotes": [
+      "Платина и 100% полностью доступны после сюжета.",
+      "Чит-коды отключают трофеи и сохранение."
+    ],
+    "sources": [
+      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  }
+]

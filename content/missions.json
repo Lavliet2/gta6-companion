@@ -1,0 +1,5097 @@
+[
+  {
+    "id": "mission-prologue",
+    "type": "story-mission",
+    "nameRu": "Пролог",
+    "nameEn": "Prologue",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия встречается с консультантом. Открывает игру и задаёт тон её линии.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 1 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-gone-fishing",
+    "type": "story-mission",
+    "nameRu": "Рыбалка",
+    "nameEn": "Gone Fishing",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон и Донни занимаются контрабандой. Опционально: забрать кэш из бело-красного трейлера ради «профессиональной» репутации.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 2 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "missable": true,
+    "missableUntil": "Только во время миссии",
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "recommended"
+    },
+    "features": [
+      "Персонажи: Jason, Donnie"
+    ]
+  },
+  {
+    "id": "mission-gear-up",
+    "type": "story-mission",
+    "nameRu": "Вооружение",
+    "nameEn": "Gear Up",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон покупает длинноствольное оружие.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 3 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason"
+    ]
+  },
+  {
+    "id": "mission-just-a-scratch",
+    "type": "story-mission",
+    "nameRu": "Царапина",
+    "nameEn": "Just A Scratch",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон чинит свой Ganado.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 4 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason"
+    ]
+  },
+  {
+    "id": "mission-lab-fees",
+    "type": "story-mission",
+    "nameRu": "Лабораторные",
+    "nameEn": "Lab Fees",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон собирает ренту.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 5 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason"
+    ]
+  },
+  {
+    "id": "mission-unwanted-attention",
+    "type": "story-mission",
+    "nameRu": "Ненужное внимание",
+    "nameEn": "Unwanted Attention",
+    "category": "Сюжетные задания",
+    "summaryRu": "Кэл и Джейсон едут в Hamlet.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 6 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Cal"
+    ]
+  },
+  {
+    "id": "mission-pipework",
+    "type": "story-mission",
+    "nameRu": "Трубы",
+    "nameEn": "Pipework",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон чинит дом. В конце двора можно забрать 3 сигары Macizo — точка главы 1.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 7 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "missable": true,
+    "missableUntil": "Конец главы 1",
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "missable"
+    },
+    "features": [
+      "Персонажи: Jason"
+    ]
+  },
+  {
+    "id": "mission-hey-arnold",
+    "type": "story-mission",
+    "nameRu": "Эй, Арнольд!",
+    "nameEn": "Hey Arnold!",
+    "category": "Сюжетные задания",
+    "summaryRu": "Брайан, Джейсон и Кэл ищут брокера.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 8 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Brian, Cal"
+    ]
+  },
+  {
+    "id": "mission-island-dreams",
+    "type": "story-mission",
+    "nameRu": "Островные мечты",
+    "nameEn": "Island Dreams",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон ныряет. После миссии позже позвонит Кентон и откроет клады.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 9 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Kenton"
+    ]
+  },
+  {
+    "id": "mission-feng-shui",
+    "type": "story-mission",
+    "nameRu": "Фэншуй",
+    "nameEn": "Feng Shui",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон и Кэл перевозят мебель. После миссии Кэл пишет про рыбалку к западу от Key Lento.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 10 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Cal"
+    ]
+  },
+  {
+    "id": "mission-coming-home",
+    "type": "story-mission",
+    "nameRu": "Возвращение домой",
+    "nameEn": "Coming Home",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия выходит. ScreenRant: если дом починен к этому моменту, катсцена это показывает.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 11 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-buck-me",
+    "type": "story-mission",
+    "nameRu": "Buck Me",
+    "nameEn": "Buck Me",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон и Люсия открывают семейные накопления. К концу главы положите лимит в BuckMe — эти деньги не сгорают.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 12 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "must"
+    },
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-clean-up-after-donnie",
+    "type": "story-mission",
+    "nameRu": "За Донни",
+    "nameEn": "Clean Up After Donnie",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон забирает пакет.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 13 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Donnie"
+    ]
+  },
+  {
+    "id": "mission-down-to-earth",
+    "type": "story-mission",
+    "nameRu": "Приземление",
+    "nameEn": "Down to Earth",
+    "category": "Сюжетные задания",
+    "summaryRu": "Совместная контрабанда. Утро после миссии Люсия может предложить медитацию на балконе.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 14 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-clear-skies",
+    "type": "story-mission",
+    "nameRu": "Чистое небо",
+    "nameEn": "Clear Skies",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон и Донни едут к байкерам.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 15 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Donnie"
+    ]
+  },
+  {
+    "id": "mission-day-release",
+    "type": "story-mission",
+    "nameRu": "Дневной выход",
+    "nameEn": "Day Release",
+    "category": "Сюжетные задания",
+    "summaryRu": "Маттиа, Джейсон и Люсия гуляют. На яхте — очки для Люсии, точка главы 1.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 16 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "missable": true,
+    "missableUntil": "Конец главы 1",
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "missable"
+    },
+    "features": [
+      "Персонажи: Jason, Lucia, Mattia"
+    ]
+  },
+  {
+    "id": "mission-swamped",
+    "type": "story-mission",
+    "nameRu": "Заболоченные",
+    "nameEn": "Swamped",
+    "category": "Сюжетные задания",
+    "summaryRu": "Встреча с Kingfishers. После миссии Донни больше не скупщик.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 17 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "missable": true,
+    "missableUntil": "После миссии Донни пропадает как скупщик",
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "recommended"
+    },
+    "features": [
+      "Персонажи: Jason, Brian, Lorrie, Donnie"
+    ]
+  },
+  {
+    "id": "mission-don-gone",
+    "type": "story-mission",
+    "nameRu": "Донни",
+    "nameEn": "Don Gone",
+    "category": "Сюжетные задания",
+    "summaryRu": "Поездка к трейлеру Донни. PC Gamer скрывает название; gtadb и Leonipedia подтверждают Don Gone. В багажнике машины — уникальный H&L .38, в трейлере — авиаторы. Точки закрываются с главой.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 18 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "missable": true,
+    "missableUntil": "Конец главы 1",
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "missable"
+    },
+    "conflicts": "PC Gamer заменяет название на redacted. Имя миссии подтверждено gtadb и Leonipedia.",
+    "features": [
+      "Персонажи: Jason, Donnie"
+    ]
+  },
+  {
+    "id": "mission-recalibration",
+    "type": "story-mission",
+    "nameRu": "Перекалибровка",
+    "nameEn": "Recalibration",
+    "category": "Сюжетные задания",
+    "summaryRu": "Вечер с Кэлом.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 19 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia, Cal"
+    ]
+  },
+  {
+    "id": "mission-tourist-trap",
+    "type": "story-mission",
+    "nameRu": "Туристическая ловушка",
+    "nameEn": "Tourist Trap",
+    "category": "Сюжетные задания",
+    "summaryRu": "Забрать Люсию с работы и выполнить заказ. Точка невозврата главы 1: дом Key Lento исчезает, наличные вне Family Savings теряются.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 20 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "missable": true,
+    "missableUntil": "Старт миссии закрывает фрироам главы 1",
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "must"
+    },
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-home-sweet-home",
+    "type": "story-mission",
+    "nameRu": "Дом, милый дом",
+    "nameEn": "Home Sweet Home",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия возвращается. Можно незаметно вызвать друга и получить куртку Энди — одно из мелких дел главы 1.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 21 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "missable": true,
+    "missableUntil": "Во время миссии",
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "missable"
+    },
+    "features": [
+      "Персонажи: Lucia, Jason"
+    ]
+  },
+  {
+    "id": "mission-discharge-time",
+    "type": "story-mission",
+    "nameRu": "Выписка",
+    "nameEn": "Discharge Time",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия проверяет Джейсона. Конец главы 1.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-1"
+    ],
+    "notes": "Порядок 22 в главе 1 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia, Jason"
+    ]
+  },
+  {
+    "id": "mission-what-s-in-the-bag",
+    "type": "story-mission",
+    "nameRu": "Что в сумке?",
+    "nameEn": "What's in the Bag?",
+    "category": "Сюжетные задания",
+    "summaryRu": "Прибытие в Port Gellhorn. Открывает главу 2 и трофей Paradise Lost.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 1 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-ambulance-chaser",
+    "type": "story-mission",
+    "nameRu": "Охотник за скорой",
+    "nameEn": "Ambulance Chaser",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия избавляется от скорой.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 2 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-just-moved-in",
+    "type": "story-mission",
+    "nameRu": "Только заехали",
+    "nameEn": "Just Moved In",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия ходит по магазинам.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 3 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-girls-trip",
+    "type": "story-mission",
+    "nameRu": "Девичья поездка",
+    "nameEn": "Girls' Trip",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия заводит подругу.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 4 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-moses",
+    "type": "story-mission",
+    "nameRu": "Моисей",
+    "nameEn": "Moses",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия получает slim jim. После миссии можно сдавать машины без трекера в гараж Мозеса.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 5 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia, Moses"
+    ]
+  },
+  {
+    "id": "mission-daily-driver",
+    "type": "story-mission",
+    "nameRu": "Ежедневный драйвер",
+    "nameEn": "Daily Driver",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия угоняет машину. Открывает приложение Vice City Real Estate для гаражей.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 6 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-slam-dunk",
+    "type": "story-mission",
+    "nameRu": "Данк",
+    "nameEn": "Slam Dunk",
+    "category": "Сюжетные задания",
+    "summaryRu": "Данк и Люсия работают вместе.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 7 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia, Dunk"
+    ]
+  },
+  {
+    "id": "mission-breakfast-run",
+    "type": "story-mission",
+    "nameRu": "Завтрак",
+    "nameEn": "Breakfast Run",
+    "category": "Сюжетные задания",
+    "summaryRu": "Вафли. Трофей Trust.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 8 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-coffee-break",
+    "type": "story-mission",
+    "nameRu": "Кофе-брейк",
+    "nameEn": "Coffee Break",
+    "category": "Сюжетные задания",
+    "summaryRu": "Планирование. После миссии открывается совместный фрироам, квесты Билли и Брета.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 9 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-afternoon-delight",
+    "type": "story-mission",
+    "nameRu": "Дневное удовольствие",
+    "nameEn": "Afternoon Delight",
+    "category": "Сюжетные задания",
+    "summaryRu": "Стрип-клуб Delights. После миссии — пул в кабаре; доступность после переезда спорная.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 10 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "recommended"
+    },
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-checking-out",
+    "type": "story-mission",
+    "nameRu": "Выселение",
+    "nameEn": "Checking Out",
+    "category": "Сюжетные задания",
+    "summaryRu": "Переезд в Vice City. Стартует от двери ванной в номере при $15 000. Мотель перестаёт быть домом.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-2"
+    ],
+    "notes": "Порядок 11 в главе 2 по списку PC Gamer (91 сюжетная миссия).",
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "must"
+    },
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-welcome-to-vice-city",
+    "type": "story-mission",
+    "nameRu": "Добро пожаловать в Vice City",
+    "nameEn": "Welcome to Vice City",
+    "category": "Сюжетные задания",
+    "summaryRu": "Знакомство с Dre’Quan. Открывает главу 3 и трофей Tits Ass Drug Money.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 1 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia, Dre'Quan"
+    ]
+  },
+  {
+    "id": "mission-dealer-s-choice",
+    "type": "story-mission",
+    "nameRu": "Выбор дилера",
+    "nameEn": "Dealer's Choice",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон проводит сделку.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 2 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason"
+    ]
+  },
+  {
+    "id": "mission-meet-the-heders",
+    "type": "story-mission",
+    "nameRu": "Знакомство с Хедерами",
+    "nameEn": "Meet the Heders",
+    "category": "Сюжетные задания",
+    "summaryRu": "Двойное свидание.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 3 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-dubious-provenance",
+    "type": "story-mission",
+    "nameRu": "Сомнительное происхождение",
+    "nameEn": "Dubious Provenance",
+    "category": "Сюжетные задания",
+    "summaryRu": "Антикварный магазин. Если статую откажут Halifax, возьмите части 2–3 до конца главы — иначе пропадут.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 4 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "missable": true,
+    "missableUntil": "Конец главы 3 для частей 2–3",
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "missable"
+    },
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-mami-knows-best",
+    "type": "story-mission",
+    "nameRu": "Мами лучше знает",
+    "nameEn": "Mami Knows Best",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия встречается с родственницей.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 5 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-south-leonida-real-estate",
+    "type": "story-mission",
+    "nameRu": "Недвижимость Южной Леониды",
+    "nameEn": "South Leonida Real Estate",
+    "category": "Сюжетные задания",
+    "summaryRu": "Стычка Люсии с M7. У PC Gamer стоит раньше, у gtadb — позже в главе. Порядок в игре сверяйте по иконкам.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 6 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "conflicts": "PC Gamer ставит миссию шестой в главе 3; gtadb — ближе к концу главы. Оба источника согласны, что миссия существует.",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-tyrone",
+    "type": "story-mission",
+    "nameRu": "Тайрон",
+    "nameEn": "Tyrone",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон просит работу у Тайрона.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 7 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Tyrone"
+    ]
+  },
+  {
+    "id": "mission-here-kitty-kitty",
+    "type": "story-mission",
+    "nameRu": "Киса-киса",
+    "nameEn": "Here, Kitty Kitty",
+    "category": "Сюжетные задания",
+    "summaryRu": "Поиск Чарльза. После миссии у Джейсона открывается линия лабораторий Kitty Litter.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 8 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Tyrone"
+    ]
+  },
+  {
+    "id": "mission-car-services",
+    "type": "story-mission",
+    "nameRu": "Автосервис",
+    "nameEn": "Car Services",
+    "category": "Сюжетные задания",
+    "summaryRu": "Ещё одно угон для Люсии. PC Gamer: Car Services; gtadb: Car Service.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 9 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-top-billing",
+    "type": "story-mission",
+    "nameRu": "Главный номер",
+    "nameEn": "Top Billing",
+    "category": "Сюжетные задания",
+    "summaryRu": "Концерт с Dre’Quan.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 10 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia, Dre'Quan"
+    ]
+  },
+  {
+    "id": "mission-boobie-time",
+    "type": "story-mission",
+    "nameRu": "Время Буби",
+    "nameEn": "Boobie Time",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон возит Буби.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 11 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Boobie"
+    ]
+  },
+  {
+    "id": "mission-first-impressions",
+    "type": "story-mission",
+    "nameRu": "Первое впечатление",
+    "nameEn": "First Impressions",
+    "category": "Сюжетные задания",
+    "summaryRu": "Знакомство с Раулем.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 12 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia, Raul"
+    ]
+  },
+  {
+    "id": "mission-caught-slipping",
+    "type": "story-mission",
+    "nameRu": "Поймали врасплох",
+    "nameEn": "Caught Slipping",
+    "category": "Сюжетные задания",
+    "summaryRu": "Пара предотвращает ограбление.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 13 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-crosstown-traffic",
+    "type": "story-mission",
+    "nameRu": "Пробки Crosstown",
+    "nameEn": "Crosstown Traffic",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия ведёт хвост за гангстером.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 14 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-credit-check",
+    "type": "story-mission",
+    "nameRu": "Кредитная история",
+    "nameEn": "Credit Check",
+    "category": "Сюжетные задания",
+    "summaryRu": "База Рауля. Открывает Dye Pack Jammer, банки и Payday Loans.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 15 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia, Raul"
+    ]
+  },
+  {
+    "id": "mission-steal-the-zorruso-for-randy",
+    "type": "story-mission",
+    "nameRu": "Угон Zorrusso для Рэнди",
+    "nameEn": "Steal the Zorruso for Randy",
+    "category": "Сюжетные задания",
+    "summaryRu": "Угон спорткара и Key Cloner. В меню часто как Clonin’ Keys, Makin’ Gs.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 16 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia, Randy"
+    ]
+  },
+  {
+    "id": "mission-sinfrontera-national-bank",
+    "type": "story-mission",
+    "nameRu": "Sinfrontera National Bank",
+    "nameEn": "Sinfrontera National Bank",
+    "category": "Сюжетные задания",
+    "summaryRu": "Подготовка ограбления банка.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 17 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-security-expert",
+    "type": "story-mission",
+    "nameRu": "Эксперт по безопасности",
+    "nameEn": "Security Expert",
+    "category": "Сюжетные задания",
+    "summaryRu": "Знакомство с Николь.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 18 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia, Nicole"
+    ]
+  },
+  {
+    "id": "mission-ride-or-die",
+    "type": "story-mission",
+    "nameRu": "До конца",
+    "nameEn": "Ride or Die",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон помогает Dre’Quan.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 19 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Dre'Quan"
+    ]
+  },
+  {
+    "id": "mission-company-property",
+    "type": "story-mission",
+    "nameRu": "Собственность компании",
+    "nameEn": "Company Property",
+    "category": "Сюжетные задания",
+    "summaryRu": "Партия оружия.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 20 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-the-missing-link",
+    "type": "story-mission",
+    "nameRu": "Недостающее звено",
+    "nameEn": "The Missing Link",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия на петушиных боях.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 21 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-safe-word",
+    "type": "story-mission",
+    "nameRu": "Стоп-слово",
+    "nameEn": "Safe Word",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия учится новому навыку.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 22 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-cooties",
+    "type": "story-mission",
+    "nameRu": "Детский сад",
+    "nameEn": "Cooties",
+    "category": "Сюжетные задания",
+    "summaryRu": "Клип.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 23 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-bricked-up",
+    "type": "story-mission",
+    "nameRu": "В кирпичах",
+    "nameEn": "Bricked Up",
+    "category": "Сюжетные задания",
+    "summaryRu": "Работа на Буби.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 24 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia, Boobie"
+    ]
+  },
+  {
+    "id": "mission-hidden-charges",
+    "type": "story-mission",
+    "nameRu": "Скрытые платежи",
+    "nameEn": "Hidden Charges",
+    "category": "Сюжетные задания",
+    "summaryRu": "Подготовка к ограблению.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 25 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-the-cartel-heist",
+    "type": "story-mission",
+    "nameRu": "Ограбление картеля",
+    "nameEn": "The Cartel Heist",
+    "category": "Сюжетные задания",
+    "summaryRu": "Ограбление банка. Трофей Break the Bank. Конец главы 3.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-3"
+    ],
+    "notes": "Порядок 26 в главе 3 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-ocean-beach",
+    "type": "story-mission",
+    "nameRu": "Ocean Beach",
+    "nameEn": "Ocean Beach",
+    "category": "Сюжетные задания",
+    "summaryRu": "Новая база на пляже. Трофей Vice City, Baby! после этой и Another Life.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 1 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-another-life",
+    "type": "story-mission",
+    "nameRu": "Другая жизнь",
+    "nameEn": "Another Life",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия вспоминает прошлое.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 2 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-company-cars",
+    "type": "story-mission",
+    "nameRu": "Служебные машины",
+    "nameEn": "Company Cars",
+    "category": "Сюжетные задания",
+    "summaryRu": "Новый транспорт.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 3 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-lawyer-up",
+    "type": "story-mission",
+    "nameRu": "Адвокат",
+    "nameEn": "Lawyer Up",
+    "category": "Сюжетные задания",
+    "summaryRu": "Встреча с юристом. После миссии у Люсии может появиться лимитированный Pick up Shayna.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 4 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-party-hard",
+    "type": "story-mission",
+    "nameRu": "Вечеринка",
+    "nameEn": "Party Hard",
+    "category": "Сюжетные задания",
+    "summaryRu": "Охрана знаменитости. После миссии доступен Bad Driver! — закройте до Power Play.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 5 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "beforeNextChapter": {
+      "chapter": 4,
+      "group": "recommended"
+    },
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-heavy-lifting",
+    "type": "story-mission",
+    "nameRu": "Тяжёлая работа",
+    "nameEn": "Heavy Lifting",
+    "category": "Сюжетные задания",
+    "summaryRu": "Доставка.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 6 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-photo-shoot",
+    "type": "story-mission",
+    "nameRu": "Фото/стрельба",
+    "nameEn": "Photo/Shoot",
+    "category": "Сюжетные задания",
+    "summaryRu": "Съёмка с Dre’Quan.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 7 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia, Dre'Quan"
+    ]
+  },
+  {
+    "id": "mission-making-gainz",
+    "type": "story-mission",
+    "nameRu": "Масса",
+    "nameEn": "Making Gainz",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия сближается с кем-то.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 8 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-watch-it",
+    "type": "story-mission",
+    "nameRu": "Смотри в оба",
+    "nameEn": "Watch It",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон и Dre’Quan знакомятся с владельцем клуба.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 9 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Dre'Quan"
+    ]
+  },
+  {
+    "id": "mission-cash-injections",
+    "type": "story-mission",
+    "nameRu": "Денежные инъекции",
+    "nameEn": "Cash Injections",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия помогает партнёру.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 10 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-amateur-hour",
+    "type": "story-mission",
+    "nameRu": "Час любителей",
+    "nameEn": "Amateur Hour",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия помогает Cisco против порнорежиссёра.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 11 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia, Cisco"
+    ]
+  },
+  {
+    "id": "mission-dirty-work",
+    "type": "story-mission",
+    "nameRu": "Грязная работа",
+    "nameEn": "Dirty Work",
+    "category": "Сюжетные задания",
+    "summaryRu": "Новые связи пары.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 12 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-too-much-baggage",
+    "type": "story-mission",
+    "nameRu": "Слишком много багажа",
+    "nameEn": "Too Much Baggage",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон на багажной ленте аэропорта.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 13 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason"
+    ]
+  },
+  {
+    "id": "mission-adventures-in-babysitting",
+    "type": "story-mission",
+    "nameRu": "Приключения няньки",
+    "nameEn": "Adventures in Babysitting",
+    "category": "Сюжетные задания",
+    "summaryRu": "Охрана ночного клуба.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 14 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason"
+    ]
+  },
+  {
+    "id": "mission-fresh-evidence",
+    "type": "story-mission",
+    "nameRu": "Свежие улики",
+    "nameEn": "Fresh Evidence",
+    "category": "Сюжетные задания",
+    "summaryRu": "Компромат вместе с Dre’Quan.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 15 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Dre'Quan"
+    ]
+  },
+  {
+    "id": "mission-power-play",
+    "type": "story-mission",
+    "nameRu": "Силовой приём",
+    "nameEn": "Power Play",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон собирает данные. С этого момента Bad Driver! уже недоступен.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 16 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "missable": true,
+    "missableUntil": "Старт миссии закрывает Bad Driver!",
+    "features": [
+      "Персонажи: Jason"
+    ]
+  },
+  {
+    "id": "mission-child-s-play",
+    "type": "story-mission",
+    "nameRu": "Детские игры",
+    "nameEn": "Child's Play",
+    "category": "Сюжетные задания",
+    "summaryRu": "Помощь знакомому. Трофей Family Matters.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 17 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-headliners",
+    "type": "story-mission",
+    "nameRu": "Хедлайнеры",
+    "nameEn": "Headliners",
+    "category": "Сюжетные задания",
+    "summaryRu": "Выступление Dimez в VYB. Трофей DWNFALL.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 18 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-close-surveillance",
+    "type": "story-mission",
+    "nameRu": "Плотное наблюдение",
+    "nameEn": "Close Surveillance",
+    "category": "Сюжетные задания",
+    "summaryRu": "Шпионский дрон.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 19 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason"
+    ]
+  },
+  {
+    "id": "mission-delivery-method",
+    "type": "story-mission",
+    "nameRu": "Способ доставки",
+    "nameEn": "Delivery Method",
+    "category": "Сюжетные задания",
+    "summaryRu": "Джейсон под прикрытием.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Jason",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 20 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason"
+    ]
+  },
+  {
+    "id": "mission-team-building",
+    "type": "story-mission",
+    "nameRu": "Тимбилдинг",
+    "nameEn": "Team Building",
+    "category": "Сюжетные задания",
+    "summaryRu": "Люсия доказывает себя.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Lucia",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 21 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Lucia"
+    ]
+  },
+  {
+    "id": "mission-fully-catered",
+    "type": "story-mission",
+    "nameRu": "Полный кейтеринг",
+    "nameEn": "Fully Catered",
+    "category": "Сюжетные задания",
+    "summaryRu": "Угон нужной машины.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 22 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-vcia-takedown",
+    "type": "story-mission",
+    "nameRu": "Штурм VCIA",
+    "nameEn": "VCIA Takedown",
+    "category": "Сюжетные задания",
+    "summaryRu": "Ограбление аэропорта. Трофей Hi-Jacked.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 23 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-sunset",
+    "type": "story-mission",
+    "nameRu": "Закат",
+    "nameEn": "Sunset",
+    "category": "Сюжетные задания",
+    "summaryRu": "Поиск ответов у стойки ресепшена. Ведёт в главу 5.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 24 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "beforeNextChapter": {
+      "chapter": 4,
+      "group": "must"
+    },
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-starting-from-zero",
+    "type": "story-mission",
+    "nameRu": "С нуля",
+    "nameEn": "Starting From Zero",
+    "category": "Сюжетные задания",
+    "summaryRu": "Финал главы 4. PC Gamer скрывает название; gtadb даёт Starting From Zero. Трофей Top Of The World, Ma.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-4"
+    ],
+    "notes": "Порядок 25 в главе 4 по списку PC Gamer (91 сюжетная миссия).",
+    "conflicts": "PC Gamer redacted; gtadb и трофейный гайд подтверждают финал главы 4 как Starting From Zero.",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-bird-in-the-hand",
+    "type": "story-mission",
+    "nameRu": "Синица в руках",
+    "nameEn": "Bird in the Hand",
+    "category": "Сюжетные задания",
+    "summaryRu": "Угон машины. Начало главы 5.",
+    "chapterAvailable": 5,
+    "spoilerChapter": 5,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-5"
+    ],
+    "notes": "Порядок 1 в главе 5 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-taking-liberties",
+    "type": "story-mission",
+    "nameRu": "Вольности",
+    "nameEn": "Taking Liberties",
+    "category": "Сюжетные задания",
+    "summaryRu": "Новый план.",
+    "chapterAvailable": 5,
+    "spoilerChapter": 5,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-5"
+    ],
+    "notes": "Порядок 2 в главе 5 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-vc-baby",
+    "type": "story-mission",
+    "nameRu": "VC Baby",
+    "nameEn": "VC Baby",
+    "category": "Сюжетные задания",
+    "summaryRu": "Кто-то просит помощь.",
+    "chapterAvailable": 5,
+    "spoilerChapter": 5,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-5"
+    ],
+    "notes": "Порядок 3 в главе 5 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-doggie-bag",
+    "type": "story-mission",
+    "nameRu": "Собачий пакет",
+    "nameEn": "Doggie Bag",
+    "category": "Сюжетные задания",
+    "summaryRu": "Поиск контрабанды.",
+    "chapterAvailable": 5,
+    "spoilerChapter": 5,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-5"
+    ],
+    "notes": "Порядок 4 в главе 5 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-operation-savage-glory",
+    "type": "story-mission",
+    "nameRu": "Операция Savage Glory",
+    "nameEn": "Operation Savage Glory",
+    "category": "Сюжетные задания",
+    "summaryRu": "Возврат груза. Трофей Snow Storm.",
+    "chapterAvailable": 5,
+    "spoilerChapter": 5,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-5"
+    ],
+    "notes": "Порядок 5 в главе 5 по списку PC Gamer (91 сюжетная миссия).",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-protective-custody",
+    "type": "story-mission",
+    "nameRu": "Защитное заключение",
+    "nameEn": "Protective Custody",
+    "category": "Сюжетные задания",
+    "summaryRu": "Пара работает вместе. Точка невозврата главы 5: дальше две финальные миссии подряд.",
+    "chapterAvailable": 5,
+    "spoilerChapter": 5,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-5"
+    ],
+    "notes": "Порядок 6 в главе 5 по списку PC Gamer (91 сюжетная миссия).",
+    "beforeNextChapter": {
+      "chapter": 5,
+      "group": "must"
+    },
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "mission-the-end-of-the-road",
+    "type": "story-mission",
+    "nameRu": "Конец дороги",
+    "nameEn": "The End of the Road",
+    "category": "Сюжетные задания",
+    "summaryRu": "Финал. PC Gamer скрывает название; gtadb — The End of the Road. Трофей You Gotta Know When to Get Off. После титров — фрироам перед кабинетом Эйба.",
+    "chapterAvailable": 5,
+    "spoilerChapter": 5,
+    "characterRequired": "either",
+    "walkthrough": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "relatedIds": [
+      "chapter-5"
+    ],
+    "notes": "Порядок 7 в главе 5 по списку PC Gamer (91 сюжетная миссия).",
+    "conflicts": "PC Gamer redacted; gtadb приводит The End of the Road.",
+    "features": [
+      "Персонажи: Jason, Lucia"
+    ]
+  },
+  {
+    "id": "side-get-shirleys-rum",
+    "type": "side-mission",
+    "nameRu": "Ром Ширли",
+    "nameEn": "Get Shirley's Rum",
+    "category": "Дополнительные задания",
+    "summaryRu": "Побочное после Gear Up, Lab Fees, Just a Scratch и Unwanted Attention. Пропадает вместе с главой 1. Не нужно для 100% и трофеев.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": true,
+    "canDoLater": false,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "missable"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-steal-the-scooter",
+    "type": "side-mission",
+    "nameRu": "Украсть скутер",
+    "nameEn": "Steal the Scooter",
+    "category": "Дополнительные задания",
+    "summaryRu": "Следом за ромом Ширли. Пропадает в конце главы 1.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": true,
+    "canDoLater": false,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "missable"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-buy-flowers",
+    "type": "side-mission",
+    "nameRu": "Купить цветы",
+    "nameEn": "Buy Flowers",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональная подготовка к возвращению Люсии. Пропуск не ломает 100%: опциональных задач больше 100.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "recommended"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-buy-lucia-a-necklace",
+    "type": "side-mission",
+    "nameRu": "Купить Люсии ожерелье",
+    "nameEn": "Buy Lucia a Necklace",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональный подарок до Coming Home.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "recommended"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-get-lucias-clothes",
+    "type": "side-mission",
+    "nameRu": "Забрать одежду Люсии",
+    "nameEn": "Get Lucia's Clothes",
+    "category": "Дополнительные задания",
+    "summaryRu": "PowerPyx прямо называет сборы одежды до освобождения пропускаемыми и ненужными для 100%.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": true,
+    "canDoLater": false,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "missable"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-get-the-chop",
+    "type": "side-mission",
+    "nameRu": "Стрижка",
+    "nameEn": "Get The Chop",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональная задача главы 1 из чек-листа gtadb.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-pick-up-groceries",
+    "type": "side-mission",
+    "nameRu": "Забрать продукты",
+    "nameEn": "Pick Up Groceries",
+    "category": "Дополнительные задания",
+    "summaryRu": "Бытовая опциональная задача Key Lento.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-find-the-lost-drugs",
+    "type": "side-mission",
+    "nameRu": "Найти потерянные наркотики",
+    "nameEn": "Find the Lost Drugs",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональный поиск. Связан с линией Донни.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "recommended"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-clock-out",
+    "type": "side-mission",
+    "nameRu": "Конец смены",
+    "nameEn": "Clock Out",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональная задача ближе к концу главы 1.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-donnies-lost-drugs",
+    "type": "side-mission",
+    "nameRu": "Потерянный товар Донни",
+    "nameEn": "Donnie's Lost Drugs",
+    "category": "Дополнительные задания",
+    "summaryRu": "Отдельная опциональная задача, не путать с сюжетным Clean Up After Donnie.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "recommended"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-meditate-with-lucia",
+    "type": "side-mission",
+    "nameRu": "Медитация с Люсией",
+    "nameEn": "Meditate with Lucia",
+    "category": "Дополнительные задания",
+    "summaryRu": "Утро после Down to Earth: принять предложение на балконе. Для 100% не обязательно; GamesRadar подтверждает замену звонком позже, если отказались.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "missable": true,
+    "canDoLater": false,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "missable"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-pick-up-a-gun",
+    "type": "side-mission",
+    "nameRu": "Взять пистолет",
+    "nameEn": "Pick Up a Gun",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональная задача Port Gellhorn.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-hit-avery-pawn",
+    "type": "side-mission",
+    "nameRu": "Ударить по Avery Pawn",
+    "nameEn": "Hit Avery Pawn",
+    "category": "Дополнительные задания",
+    "summaryRu": "Ограбление ломбарда в Gellhorn. Ломбарды полностью открываются после Coffee Break.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "recommended"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-hit-kingpin-bowling",
+    "type": "side-mission",
+    "nameRu": "Kingpin Bowling",
+    "nameEn": "Hit Kingpin Bowling",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональное ограбление. Для трофея Let’s Go Bowling нужны трое: часы в юго-восточном офисе, дробовик Gutterball Moreland 850 на столе в северо-восточном углу и сейф 0300. Если не всё взяли, иконка позже респавнится.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "recommended"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-impounded-vehicle",
+    "type": "side-mission",
+    "nameRu": "Машина на штрафстоянке",
+    "nameEn": "Impounded Vehicle",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональный угон со штрафстоянки.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-prepare-for-vice-city",
+    "type": "side-mission",
+    "nameRu": "Подготовка к Vice City",
+    "nameEn": "Prepare for Vice City",
+    "category": "Дополнительные задания",
+    "summaryRu": "gtadb ставит задачу перед Checking Out. Нужно $15 000. Сама Checking Out стартует от двери ванной.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "missable": true,
+    "canDoLater": false,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "must"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-get-your-wheels",
+    "type": "side-mission",
+    "nameRu": "Забрать колёса",
+    "nameEn": "Get Your Wheels",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональная задача Vice City.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-yasmanis-jewelry-jobs",
+    "type": "side-mission",
+    "nameRu": "Ювелирка Ясмани",
+    "nameEn": "Yasmani's Jewelry Jobs",
+    "category": "Дополнительные задания",
+    "summaryRu": "Открывает Smash ’n’ Grabs ювелирок и Snap Gun. Нужна для тихих ограблений и трофея Sneakthief.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "recommended"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-thats-where-the-money-is",
+    "type": "side-mission",
+    "nameRu": "Вот где деньги…",
+    "nameEn": "That's Where The Money Is…",
+    "category": "Дополнительные задания",
+    "summaryRu": "Ждать в кафе. Вводит хранилища крупных банков и засчитывает ограбление инкассаторского. Обязательно для 8/8 vaults.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 4,
+      "group": "recommended"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-bad-driver",
+    "type": "side-mission",
+    "nameRu": "Плохой водитель!",
+    "nameEn": "Bad Driver!",
+    "category": "Дополнительные задания",
+    "summaryRu": "Найти Фелипе после Party Hard. Пропадает со стартом Power Play. Пощада даёт машину вместо $20 000.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "missable": true,
+    "canDoLater": false,
+    "beforeNextChapter": {
+      "chapter": 4,
+      "group": "missable"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-pick-up-shayna",
+    "type": "side-mission",
+    "nameRu": "Бесплатный звонок… / Забрать Шайну",
+    "nameEn": "This Is a Free Call From…",
+    "category": "Дополнительные задания",
+    "summaryRu": "Лимитированная миссия Люсии после Lawyer Up. До ~$6500 на сбыт, если забрать все вещи.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "missable": true,
+    "canDoLater": false,
+    "beforeNextChapter": {
+      "chapter": 4,
+      "group": "missable"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-pool-day",
+    "type": "side-mission",
+    "nameRu": "День бильярда",
+    "nameEn": "Pool Day",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональная задача gtadb.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 4,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "side-its-a-date",
+    "type": "side-mission",
+    "nameRu": "Это свидание!",
+    "nameEn": "It's a Date!",
+    "category": "Дополнительные задания",
+    "summaryRu": "Опциональная задача gtadb.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 4,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-andy-climbing",
+    "type": "stranger",
+    "nameRu": "Восхождение по Cellerichain",
+    "nameEn": "Climbing the Cellerichain",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Первая часть линии Энди. Только Люсия, дом в Belville после звонка в главе 3.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-andy-fee",
+    "type": "stranger",
+    "nameRu": "Плата Cellerica",
+    "nameEn": "Pay the Cellerica Fee",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Вторая часть линии Энди.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-andy-peach",
+    "type": "stranger",
+    "nameRu": "Peach!",
+    "nameEn": "Peach!",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Инициация Cellerica.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-andy-label",
+    "type": "stranger",
+    "nameRu": "Читай этикетку",
+    "nameEn": "Read the Label",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Забрать фургон Cellerica.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-andy-puff",
+    "type": "stranger",
+    "nameRu": "Puff Puff Pass",
+    "nameEn": "Puff Puff Pass",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Финал линии Энди, трофей Road to Rehabilitation. Встреча на складе.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-kenton-dives",
+    "type": "stranger",
+    "nameRu": "Поиск мест погружения",
+    "nameEn": "Search the Dive Sites",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Клады Кентона после Island Dreams. Временно пропадает после главы 1, возвращается. Для 100% 5 из 7 наборов и все 33 подводных находки.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-kenton-checkin",
+    "type": "stranger",
+    "nameRu": "Зайти к Кентону",
+    "nameEn": "Check in with Kenton",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Возврат сокровищ в лавку KR в Key Lento.",
+    "chapterAvailable": 1,
+    "spoilerChapter": 1,
+    "characterRequired": "Jason",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 1,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-kenton-maritime",
+    "type": "stranger",
+    "nameRu": "Морской спор",
+    "nameEn": "Maritime Dispute",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Финал Кентона, трофей This Was No Boat Accident. Похоже, не раньше главы 3.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Jason",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-billy-thrillbillies",
+    "type": "stranger",
+    "nameRu": "Thrillbillies",
+    "nameEn": "Thrillbillies",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "После Coffee Break, Thrillbilly Mudclub, Kelly County.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-billy-twist",
+    "type": "stranger",
+    "nameRu": "Крути запястье, бей, хватай",
+    "nameEn": "Twist Wrist, Smash, Grab",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Работа с Билли.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-billy-mall",
+    "type": "stranger",
+    "nameRu": "Торговые крысы",
+    "nameEn": "Mall Rats",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Ещё одна работа с Билли.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-billy-impaler",
+    "type": "stranger",
+    "nameRu": "Импалер",
+    "nameEn": "The Impaler",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Угнать Impaler.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-billy-hometown",
+    "type": "stranger",
+    "nameRu": "Герои родного города",
+    "nameEn": "Hometown Heroes",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Финал Билли, трофей The Lone Rider.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-randy-wishlist",
+    "type": "stranger",
+    "nameRu": "Список желаний Рэнди",
+    "nameEn": "Randy's Wish List",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "16 машин после Key Cloner. Карта → Robberies → Randy’s Wish List.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-randy-coquette",
+    "type": "stranger",
+    "nameRu": "Угнать Coquette D10",
+    "nameEn": "Steal the Coquette D10",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Продолжение списка Рэнди.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-randy-mamba",
+    "type": "stranger",
+    "nameRu": "Dale Mamba",
+    "nameEn": "Dale Mamba",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Угнать Declasse Mamba GT.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-randy-thrax",
+    "type": "stranger",
+    "nameRu": "Mansion Thrax",
+    "nameEn": "Mansion Thrax",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Угнать Truffade Thrax.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-randy-delivery",
+    "type": "stranger",
+    "nameRu": "День доставки",
+    "nameEn": "Delivery Day",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Финал Рэнди, трофей Supply & Demand.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-tyrone-labs",
+    "type": "stranger",
+    "nameRu": "Крысиный яд",
+    "nameEn": "Take Out Kitty Litter",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Фиолетовые лаборатории Vice City. Только Джейсон.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Jason",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-tyrone-spin",
+    "type": "stranger",
+    "nameRu": "Крути это",
+    "nameEn": "Spin On This",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Финал Тайрона, трофей Spin On This!",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Jason",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-bret-veteran",
+    "type": "stranger",
+    "nameRu": "Охота ветерана",
+    "nameEn": "Veteran Hunted",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "После Coffee Break, Lummox County. Винтовка Killtelligence SM-69. 15 Target Decks для 100%.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "Jason",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-kirk-skunk",
+    "type": "stranger",
+    "nameRu": "Поиск скунсового человека",
+    "nameEn": "Search for the Skunk Ape",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Линия Kirk / Mr. Mangrove. Считается для Strangers & Freaks.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-kirk-effigies",
+    "type": "stranger",
+    "nameRu": "Древесные идолы",
+    "nameEn": "Search for Tree Effigies",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Вторая часть Кирка.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-kirk-mangrove",
+    "type": "stranger",
+    "nameRu": "Помочь Кирку найти мистера Мангроув",
+    "nameEn": "Help Kirk Find Mr. Mangrove",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Финал Кирка, Advanced Skunk Apeonomics.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-kyle-farm",
+    "type": "stranger",
+    "nameRu": "Ферма МакКиттрик",
+    "nameEn": "Check Out McKittrick Farm",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Линия Кайла. Перед миссией отдельный сейв: если пилот погибнет, поздние миссии могут сломаться.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-kyle-chemicals",
+    "type": "stranger",
+    "nameRu": "Химикаты для Кайла",
+    "nameEn": "Collect Chemicals for Kyle",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Вторая часть Кайла.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-kyle-buddy",
+    "type": "stranger",
+    "nameRu": "Приятель?",
+    "nameEn": "Buddy?",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Финал Кайла.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-alvan-tourists",
+    "type": "stranger",
+    "nameRu": "Пропавшие туристы Геллхорна",
+    "nameEn": "Gellhorn's Missing Tourists",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Линия Алвана.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-alvan-missing",
+    "type": "stranger",
+    "nameRu": "Пропавший",
+    "nameEn": "Missing Person",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Вернуться в комнату трофеев.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-yago-street",
+    "type": "stranger",
+    "nameRu": "Уличная гонка",
+    "nameEn": "Join a Street Race",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Первая гонка Яго.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-yago-bumper",
+    "type": "stranger",
+    "nameRu": "Бампер к бамперу",
+    "nameEn": "Bumper to Bumper",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Наставничество Яго.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-yago-race",
+    "type": "stranger",
+    "nameRu": "Гонка против Яго",
+    "nameEn": "Race Against Yago",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Песочные часы, несколько игровых дней после Bumper to Bumper. Влияние на трофей S&F не согласовано.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": true,
+    "canDoLater": false,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "missable"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-yago-brother",
+    "type": "stranger",
+    "nameRu": "Брат к брату",
+    "nameEn": "Brother to Brother",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Прикрыть Яго.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-pete-torch",
+    "type": "stranger",
+    "nameRu": "Последняя миля: факел",
+    "nameEn": "The Last Mile: Passing the Torch",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Самолёт Пилота Пита.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-pete-backseat",
+    "type": "stranger",
+    "nameRu": "Последняя миля: второй пилот",
+    "nameEn": "The Last Mile: Backseat Pilot",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Доставки Пита.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-pete-southpoint",
+    "type": "stranger",
+    "nameRu": "Доставки: Southpoint",
+    "nameEn": "Pete's Deliveries: Southpoint Airfield",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Аэродром Southpoint.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-pete-avery",
+    "type": "stranger",
+    "nameRu": "Доставки: Avery Allen",
+    "nameEn": "Pete's Deliveries: Avery Allen & Co.",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Avery Allen & Co.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-merle-flush",
+    "type": "stranger",
+    "nameRu": "Последний смыв",
+    "nameEn": "The Final Flush",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Доктор Мерл, встреча в Frank’s Waffles. Линия No Flushers.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-freddie-retest",
+    "type": "stranger",
+    "nameRu": "Перепроверить защиту Фредди",
+    "nameEn": "Retest Freddie's Defenses",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Линия Фредди.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-papa-stuntman",
+    "type": "stranger",
+    "nameRu": "Неизвестный каскадёр",
+    "nameEn": "The Unknown Stuntman",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Папа Audacity, часть 1.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-papa-tire",
+    "type": "stranger",
+    "nameRu": "Испытание шиной",
+    "nameEn": "Trial by Tire",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Инженер AudaCity.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-papa-quit",
+    "type": "stranger",
+    "nameRu": "Увольняйся и продавай дом",
+    "nameEn": "Quit Your Job, Sell Your House",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Помощь Папе Audacity.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-papa-stunts",
+    "type": "stranger",
+    "nameRu": "Трюки AudaCity",
+    "nameEn": "AudaCity Stunts",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Серия трюков.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-papa-whale",
+    "type": "stranger",
+    "nameRu": "Поймать кита",
+    "nameEn": "Catching a Whale",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Продолжение линии.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-papa-audacity",
+    "type": "stranger",
+    "nameRu": "The Audacity",
+    "nameEn": "The Audacity",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Вечеринка запуска.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-eddie-party",
+    "type": "stranger",
+    "nameRu": "Вечеринка Эдди Акосты",
+    "nameEn": "Attend Eddie Acosta's Party",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Опциональная вечеринка из списка gtadb.",
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 4,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-ufo",
+    "type": "stranger",
+    "nameRu": "Похищение НЛО",
+    "nameEn": "UFO Abduction",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Случайное ночное событие к северо-западу от Starlet Motel после 2:00. Трофей The Truth Is Out There.",
+    "chapterAvailable": 2,
+    "spoilerChapter": 2,
+    "characterRequired": "either",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "stranger-tyrone-gift",
+    "type": "stranger",
+    "nameRu": "Подарок Тайрона",
+    "nameEn": "Collect Tyrone's Gift",
+    "category": "Незнакомцы и чудаки",
+    "summaryRu": "Финальная опциональная задача списка gtadb.",
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Jason",
+    "missable": false,
+    "canDoLater": true,
+    "beforeNextChapter": {
+      "chapter": 3,
+      "group": "later"
+    },
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "GTA DB",
+        "url": "https://gtadb.io/tools/checklists/gta-6",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  }
+]

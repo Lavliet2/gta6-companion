@@ -1,0 +1,22 @@
+[
+  {
+    "name": "GTA DB interactive map",
+    "url": "https://gtadb.io/tools/checklists/gta-6",
+    "notesRu": "Чек-лист и карта с тысячами точек. Координаты в нашем приложении не выдумываются: если у предмета нет подтверждённых игровых координат, используйте внешнюю карту."
+  },
+  {
+    "name": "Ultimate GTA 6 Guide",
+    "url": "https://ultimategta6guide.com/",
+    "notesRu": "Крупная карта локаций, миссий и секретов. Источники сверялись на конец ноября 2026."
+  },
+  {
+    "name": "The VI Field Guide",
+    "url": "https://vifieldguide.com/",
+    "notesRu": "Пошаговые сюжетные маршруты, трофеи и коллекции."
+  },
+  {
+    "name": "PowerPyx collectibles hub",
+    "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+    "notesRu": "Структура внутриигровой Progress Database и отдельные гайды по каждому набору."
+  }
+]

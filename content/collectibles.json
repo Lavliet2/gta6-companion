@@ -1,0 +1,3513 @@
+[
+  {
+    "id": "card-ed-comics-universe-28-femi-nemesis-bronze",
+    "type": "card",
+    "nameRu": "Femi-Nemesis (Bronze)",
+    "nameEn": "Femi-Nemesis (Bronze)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 28,
+    "color": "Bronze",
+    "variant": "Bronze",
+    "region": "Mariana County",
+    "location": "Maroon Key, башня над дирижаблем",
+    "locationSteps": [
+      "Найдите дирижабль в Maroon Key.",
+      "Поднимитесь на башню с видом на него.",
+      "Карта лежит на верхней площадке."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-34-right-wing-bronze",
+    "type": "card",
+    "nameRu": "Right Wing (Bronze)",
+    "nameEn": "Right Wing (Bronze)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 34,
+    "color": "Bronze",
+    "variant": "Bronze",
+    "region": "Mariana County",
+    "location": "Key Lento, крыша 247 Gas",
+    "locationSteps": [
+      "Найдите 247 Gas в Key Lento.",
+      "За лестницей у Marbles burger поднимитесь на крышу.",
+      "Перепрыгните разрыв над колонками — карта на крыше заправки."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-9-diagnosis-orange",
+    "type": "card",
+    "nameRu": "Diagnosis (Orange)",
+    "nameEn": "Diagnosis (Orange)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 9,
+    "color": "Orange",
+    "variant": "Orange",
+    "region": "Mariana County",
+    "location": "Shoeless Keys, гнездо на Grassrivers Visitor Center",
+    "locationSteps": [
+      "Найдите Grassrivers Visitor Center в Shoeless Keys.",
+      "Лестниц нет — нужен вертолёт.",
+      "Карта в птичьем гнезде на крыше."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-14-vaccerine-pink",
+    "type": "card",
+    "nameRu": "Vaccerine (Pink)",
+    "nameEn": "Vaccerine (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 14,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Mariana County",
+    "location": "Tola Bay, сарай за Lost Mines Souvenirs",
+    "locationSteps": [
+      "Lost Mines Souvenirs в Tola Bay.",
+      "Обойдите здание к открытому сараю сзади.",
+      "Карта внутри сарая."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-15-vaccerine-orange",
+    "type": "card",
+    "nameRu": "Vaccerine (Orange)",
+    "nameEn": "Vaccerine (Orange)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 15,
+    "color": "Orange",
+    "variant": "Orange",
+    "region": "Mariana County",
+    "location": "Capri, крыша Vivi’s Vegan Deli & Bakery",
+    "locationSteps": [
+      "Vivi’s Vegan Deli в Capri.",
+      "В переулке с двумя киосками найдите лестницу.",
+      "Карта на крыше пекарни."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-6-general-surgeon-orange",
+    "type": "card",
+    "nameRu": "General Surgeon (Orange)",
+    "nameEn": "General Surgeon (Orange)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 6,
+    "color": "Orange",
+    "variant": "Orange",
+    "region": "Vice-Dale County",
+    "location": "Hamlet, Leonida Truck Stop, офис",
+    "locationSteps": [
+      "Leonida Truck Stop на Palmetto Ave, севернее Boone Speedway.",
+      "Войдите в здание, найдите служебный офис персонала.",
+      "Карта на деревянной полке в офисе."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-26-funny-bones-pink",
+    "type": "card",
+    "nameRu": "Funny Bones (Pink)",
+    "nameEn": "Funny Bones (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 26,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Vice-Dale County",
+    "location": "Hamlet, Globe Oil Food Center, туалет персонала",
+    "locationSteps": [
+      "Globe Oil Food Center в Hamlet.",
+      "Пройдите в служебный санузел.",
+      "Карта в туалете персонала."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-32-ratface-silver",
+    "type": "card",
+    "nameRu": "Ratface (Silver)",
+    "nameEn": "Ratface (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 32,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Vice-Dale County",
+    "location": "Hamlet, крыша за Layin’ Ink",
+    "locationSteps": [
+      "Найдите Layin’ Ink и Valentin’s Cuban Cuisine в Hamlet.",
+      "Поднимитесь по лестнице за кубинским кафе.",
+      "Карта на соединяющей крыше позади тату-салона."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-13-vaccerine-blue",
+    "type": "card",
+    "nameRu": "Vaccerine (Blue)",
+    "nameEn": "Vaccerine (Blue)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 13,
+    "color": "Blue",
+    "variant": "Blue",
+    "region": "Vice-Dale County",
+    "location": "Hamlet, билборд за Big Shots Ammu-Nation",
+    "locationSteps": [
+      "Big Shots Ammu-Nation в Hamlet.",
+      "За магазином лестница на галерею билборда.",
+      "Карта на площадке билборда."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-8-diagnosis-pink",
+    "type": "card",
+    "nameRu": "Diagnosis (Pink)",
+    "nameEn": "Diagnosis (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 8,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Vice-Dale County",
+    "location": "Билборд на трассе Hamlet — Southside",
+    "locationSteps": [
+      "Трасса между Hamlet и Southside.",
+      "Лестница на галерею билборда.",
+      "Карта на площадке."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-35-right-wing-silver",
+    "type": "card",
+    "nameRu": "Right Wing (Silver)",
+    "nameEn": "Right Wing (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 35,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Vice-Dale County",
+    "location": "Peacock Bay, ящик в переулке за Wells Rosa",
+    "locationSteps": [
+      "Wells Rosa в Peacock Bay.",
+      "Зайдите в переулок позади магазина.",
+      "Карта в ящике."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-1-capsule-blue",
+    "type": "card",
+    "nameRu": "Capsule (Blue)",
+    "nameEn": "Capsule (Blue)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 1,
+    "color": "Blue",
+    "variant": "Blue",
+    "region": "Vice-Dale County",
+    "location": "Tequesta, шахматный столик у Vice Seven Gym",
+    "locationSteps": [
+      "Vice Seven Condominiums Gym в Tequesta.",
+      "Открытая обеденная зона с шахматным столом.",
+      "Карта на столе."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-29-femi-nemesis-silver",
+    "type": "card",
+    "nameRu": "Femi-Nemesis (Silver)",
+    "nameEn": "Femi-Nemesis (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 29,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Vice-Dale County",
+    "location": "VCIA, стиралка в трейлере",
+    "locationSteps": [
+      "Жилой трейлер у VCIA.",
+      "Войдите внутрь.",
+      "Карта на стиральной машине."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-36-right-wing-gold",
+    "type": "card",
+    "nameRu": "Right Wing (Gold)",
+    "nameEn": "Right Wing (Gold)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 36,
+    "color": "Gold",
+    "variant": "Gold",
+    "region": "Vice-Dale County",
+    "location": "VCIA, Park Apartments, стол",
+    "locationSteps": [
+      "Park Apartments у VCIA.",
+      "Зайдите в одну из квартир.",
+      "Карта на столе."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-18-dr-placebo-orange",
+    "type": "card",
+    "nameRu": "Dr. Placebo (Orange)",
+    "nameEn": "Dr. Placebo (Orange)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 18,
+    "color": "Orange",
+    "variant": "Orange",
+    "region": "Vice-Dale County",
+    "location": "Заброшенный гараж у Three Toe Lake",
+    "locationSteps": [
+      "Холм у Three Toe Lake, West Vice-Dale.",
+      "Заброшенный гараж.",
+      "Карта на полке."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-4-general-surgeon-blue",
+    "type": "card",
+    "nameRu": "General Surgeon (Blue)",
+    "nameEn": "General Surgeon (Blue)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 4,
+    "color": "Blue",
+    "variant": "Blue",
+    "region": "Vice-Dale County",
+    "location": "247 Gas Supermarket, доска в подсобке",
+    "locationSteps": [
+      "247 Gas Supermarket, West Vice-Dale.",
+      "Служебная подсобка.",
+      "Карта на доске объявлений."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-25-funny-bones-blue",
+    "type": "card",
+    "nameRu": "Funny Bones (Blue)",
+    "nameEn": "Funny Bones (Blue)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 25,
+    "color": "Blue",
+    "variant": "Blue",
+    "region": "Vice-Dale County",
+    "location": "Balsero, ящик в заброшенном трейлере",
+    "locationSteps": [
+      "Заброшенный трейлер в Balsero.",
+      "Кухня, ящик.",
+      "Карта в кухонном ящике."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-21-mr-i-orange",
+    "type": "card",
+    "nameRu": "MR.I (Orange)",
+    "nameEn": "MR.I (Orange)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 21,
+    "color": "Orange",
+    "variant": "Orange",
+    "region": "Vice-Dale County",
+    "location": "Downtown, крыша Snakepit",
+    "locationSteps": [
+      "The Snakepit, Downtown.",
+      "Северо-западный угол: сломанная стена и лестница.",
+      "Карта на крыше."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-12-side-effect-orange",
+    "type": "card",
+    "nameRu": "Side Effect (Orange)",
+    "nameEn": "Side Effect (Orange)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 12,
+    "color": "Orange",
+    "variant": "Orange",
+    "region": "Vice-Dale County",
+    "location": "Rockridge, туалет Xero Gas Food Mart",
+    "locationSteps": [
+      "Xero Gas Food Mart в Rockridge.",
+      "Служебный туалет.",
+      "Карта на полу."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-30-femi-nemesis-gold",
+    "type": "card",
+    "nameRu": "Femi-Nemesis (Gold)",
+    "nameEn": "Femi-Nemesis (Gold)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 30,
+    "color": "Gold",
+    "variant": "Gold",
+    "region": "Vice-Dale County",
+    "location": "La Perle, крыша у Janjak’s Garage",
+    "locationSteps": [
+      "Janjak’s Garage в La Perle.",
+      "Лестница на соседнюю крышу внутри зоны San4San — не светитесь.",
+      "Карта на крыше."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-16-dr-placebo-blue",
+    "type": "card",
+    "nameRu": "Dr. Placebo (Blue)",
+    "nameEn": "Dr. Placebo (Blue)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 16,
+    "color": "Blue",
+    "variant": "Blue",
+    "region": "Vice-Dale County",
+    "location": "La Perle Coin Laundry, полка в гараже",
+    "locationSteps": [
+      "La Perle Coin Laundry.",
+      "Гараж прачечной.",
+      "Карта на полке."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-31-ratface-bronze",
+    "type": "card",
+    "nameRu": "Ratface (Bronze)",
+    "nameEn": "Ratface (Bronze)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 31,
+    "color": "Bronze",
+    "variant": "Bronze",
+    "region": "Vice-Dale County",
+    "location": "La Perle, диван напротив Pay ’n’ Spray",
+    "locationSteps": [
+      "Пустой дом напротив Pay ’n’ Spray в La Perle.",
+      "Войдите внутрь.",
+      "Карта на диване."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-7-diagnosis-blue",
+    "type": "card",
+    "nameRu": "Diagnosis (Blue)",
+    "nameEn": "Diagnosis (Blue)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 7,
+    "color": "Blue",
+    "variant": "Blue",
+    "region": "Vice-Dale County",
+    "location": "Crosstown, трейлер под эстакадой",
+    "locationSteps": [
+      "Трейлер под трассой в Crosstown.",
+      "Кухонная стойка.",
+      "Карта на столешнице."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-ed-comics-universe-20-mr-i-pink",
+    "type": "card",
+    "nameRu": "MR.I (Pink)",
+    "nameEn": "MR.I (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "ed-comics-universe",
+    "collectionNumber": 20,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Vice-Dale County",
+    "location": "Decor District, строительные леса",
+    "locationSteps": [
+      "Decor District, леса на здании.",
+      "Поднимитесь по лесам.",
+      "Карта на верхней площадке. PowerPyx обрывает описание на «scaffolding» — ориентир подтверждён, точный этаж на странице уточняйте по скриншоту."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-1-gerry-northgate-white",
+    "type": "card",
+    "nameRu": "Gerry Northgate (White)",
+    "nameEn": "Gerry Northgate (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 1,
+    "color": "White",
+    "variant": "White",
+    "region": "Vice-Dale County",
+    "location": "Ocean Beach, зелёная вышка спасателей",
+    "locationSteps": [
+      "Зелёная вышка спасателей на Ocean Beach.",
+      "Войдите внутрь.",
+      "Карта на столе."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-2-lupin-juarez-white",
+    "type": "card",
+    "nameRu": "Lupin Juarez (White)",
+    "nameEn": "Lupin Juarez (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 2,
+    "color": "White",
+    "variant": "White",
+    "region": "Mariana County",
+    "location": "Key Lento, тумба ТВ в трейлере",
+    "locationSteps": [
+      "Жилой трейлер в Key Lento.",
+      "Тумба под телевизором."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-3-ayokunumi-kasimu-white",
+    "type": "card",
+    "nameRu": "Ayokunumi Kasimu (White)",
+    "nameEn": "Ayokunumi Kasimu (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 3,
+    "color": "White",
+    "variant": "White",
+    "region": "Kelly County",
+    "location": "Port Gellhorn, верхняя скамья трибун",
+    "locationSteps": [
+      "Трибуны в Port Gellhorn.",
+      "Верхний ряд рядом с рюкзаком."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-4-oskar-wolff-silver",
+    "type": "card",
+    "nameRu": "Oskar Wolff (Silver)",
+    "nameEn": "Oskar Wolff (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 4,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Vice-Dale County",
+    "location": "Oldby Island, ступени к патио",
+    "locationSteps": [
+      "Квартира первого этажа на Oldby Island.",
+      "Маленькая лестница к патио."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-5-oskar-wolff-white",
+    "type": "card",
+    "nameRu": "Oskar Wolff (White)",
+    "nameEn": "Oskar Wolff (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 5,
+    "color": "White",
+    "variant": "White",
+    "region": "Leonard County",
+    "location": "Belville, палисадник у футбольных ворот",
+    "locationSteps": [
+      "Дом в Belville с воротами в палисаднике.",
+      "Карта у ворот."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-6-oskar-wolff-pink",
+    "type": "card",
+    "nameRu": "Oskar Wolff (Pink)",
+    "nameEn": "Oskar Wolff (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 6,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Mariana County",
+    "location": "Capri, офис склада, 2 этаж",
+    "locationSteps": [
+      "Склад в Capri.",
+      "Офис второго этажа, доска объявлений."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-7-anne-florence-silver",
+    "type": "card",
+    "nameRu": "Anne Florence (Silver)",
+    "nameEn": "Anne Florence (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 7,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Vice-Dale County",
+    "location": "Gloriana Key, полка в спасательной будке",
+    "locationSteps": [
+      "Спасательная будка Gloriana Key.",
+      "Карта на полке."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-8-anne-florence-teal",
+    "type": "card",
+    "nameRu": "Anne Florence (Teal)",
+    "nameEn": "Anne Florence (Teal)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 8,
+    "color": "Teal",
+    "variant": "Teal",
+    "region": "Vice-Dale County",
+    "location": "Downtown, женская раздевалка Zenith",
+    "locationSteps": [
+      "Зал Zenith в Downtown.",
+      "Женская раздевалка, скамейка.",
+      "Дверь открывается только за Люсию."
+    ],
+    "characterRequired": "Lucia",
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-9-anne-florence-pink",
+    "type": "card",
+    "nameRu": "Anne Florence (Pink)",
+    "nameEn": "Anne Florence (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 9,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Vice-Dale County",
+    "location": "Downtown, стойка проката",
+    "locationSteps": [
+      "Прокатный киоск Downtown.",
+      "Карта на прилавке."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-10-ellie-burke-silver",
+    "type": "card",
+    "nameRu": "Ellie Burke (Silver)",
+    "nameEn": "Ellie Burke (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 10,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Kelly County",
+    "location": "Ambrosia, красный дом с политической агитацией",
+    "locationSteps": [
+      "Красный дом в Ambrosia с плакатами во дворе.",
+      "Спальня, книжная полка."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-11-ellie-burke-teal",
+    "type": "card",
+    "nameRu": "Ellie Burke (Teal)",
+    "nameEn": "Ellie Burke (Teal)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 11,
+    "color": "Teal",
+    "variant": "Teal",
+    "region": "Vice-Dale County",
+    "location": "Little Cuba, холодильник квартиры 2 этажа",
+    "locationSteps": [
+      "Единственная открытая квартира второго этажа в Little Cuba.",
+      "Карта на холодильнике."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-12-ellie-burke-pink",
+    "type": "card",
+    "nameRu": "Ellie Burke (Pink)",
+    "nameEn": "Ellie Burke (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 12,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Leonard County",
+    "location": "Belville, заднее крыльцо у Ammu-Nation",
+    "locationSteps": [
+      "Дом рядом с Ammu-Nation в Belville.",
+      "Маленькие деревянные ступени заднего крыльца."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-13-renata-vasquez-silver",
+    "type": "card",
+    "nameRu": "Renata Vasquez (Silver)",
+    "nameEn": "Renata Vasquez (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 13,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Vice-Dale County",
+    "location": "Bluegrass, могила Hermano – Had Zero Game",
+    "locationSteps": [
+      "Кладбище Bluegrass.",
+      "Надгробие «Hermano – Had Zero Game»."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-14-renata-vasquez-teal",
+    "type": "card",
+    "nameRu": "Renata Vasquez (Teal)",
+    "nameEn": "Renata Vasquez (Teal)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 14,
+    "color": "Teal",
+    "variant": "Teal",
+    "region": "Mariana County",
+    "location": "North Mariana, сарай со складным стулом",
+    "locationSteps": [
+      "Маленький сарай в углу North Mariana County.",
+      "Рядом складной стул."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-15-renata-vasquez-pink",
+    "type": "card",
+    "nameRu": "Renata Vasquez (Pink)",
+    "nameEn": "Renata Vasquez (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 15,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Vice-Dale County",
+    "location": "Decor District, травяная крыша",
+    "locationSteps": [
+      "Decor District, северная сторона здания, лестница.",
+      "Карта на озеленённой крыше."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-16-ian-harris-silver",
+    "type": "card",
+    "nameRu": "Ian Harris (Silver)",
+    "nameEn": "Ian Harris (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 16,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Vice-Dale County",
+    "location": "Ocean Beach, деревянная спасательная будка",
+    "locationSteps": [
+      "Деревянная будка спасателей Ocean Beach.",
+      "Карта на полке."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-17-ian-harris-gold",
+    "type": "card",
+    "nameRu": "Ian Harris (Gold)",
+    "nameEn": "Ian Harris (Gold)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 17,
+    "color": "Gold",
+    "variant": "Gold",
+    "region": "Vice-Dale County",
+    "location": "Leaf Links, полка гаража особняка",
+    "locationSteps": [
+      "Особняк Leaf Links.",
+      "Гараж, полка."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-18-ian-harris-pink",
+    "type": "card",
+    "nameRu": "Ian Harris (Pink)",
+    "nameEn": "Ian Harris (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 18,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Vice-Dale County",
+    "location": "Adella Whittaker, 5 этаж, восточная квартира",
+    "locationSteps": [
+      "Adella Whittaker Condominium, Vice Beach.",
+      "Лифт на 5 этаж.",
+      "Восточная квартира, стол."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-19-emma-croydon-silver",
+    "type": "card",
+    "nameRu": "Emma Croydon (Silver)",
+    "nameEn": "Emma Croydon (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 19,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Leonard County",
+    "location": "Waning Sands, комод в гараже",
+    "locationSteps": [
+      "Гараж в Waning Sands.",
+      "Карта на комоде."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-20-emma-croydon-gold",
+    "type": "card",
+    "nameRu": "Emma Croydon (Gold)",
+    "nameEn": "Emma Croydon (Gold)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 20,
+    "color": "Gold",
+    "variant": "Gold",
+    "region": "Vice-Dale County",
+    "location": "Downtown, сфера на крыше Badger",
+    "locationSteps": [
+      "Здание Badger, Downtown.",
+      "Крыша, основание гигантской сферы."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-21-emma-croydon-pink",
+    "type": "card",
+    "nameRu": "Emma Croydon (Pink)",
+    "nameEn": "Emma Croydon (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 21,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Vice-Dale County",
+    "location": "Ocean Beach, скамейка позади Venus Gym",
+    "locationSteps": [
+      "Venus Gym, Ocean Beach.",
+      "Задняя скамейка."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-22-leon-correo-silver",
+    "type": "card",
+    "nameRu": "Leon Correo (Silver)",
+    "nameEn": "Leon Correo (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 22,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Vice-Dale County",
+    "location": "Peacock Bay, доска у квартиры 017",
+    "locationSteps": [
+      "Комплекс в Peacock Bay, квартира 017.",
+      "Доска объявлений снаружи."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-23-leon-correo-gold",
+    "type": "card",
+    "nameRu": "Leon Correo (Gold)",
+    "nameEn": "Leon Correo (Gold)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 23,
+    "color": "Gold",
+    "variant": "Gold",
+    "region": "Mariana County",
+    "location": "Capri, мрамор под огромным ТВ",
+    "locationSteps": [
+      "Особняк Capri, второй этаж.",
+      "Мраморная поверхность под огромным телевизором."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-24-leon-correo-pink",
+    "type": "card",
+    "nameRu": "Leon Correo (Pink)",
+    "nameEn": "Leon Correo (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 24,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Vice-Dale County",
+    "location": "Washington Island, ТВ квартиры 1 этажа",
+    "locationSteps": [
+      "Комплекс на Washington Island, первый этаж.",
+      "Рядом с телевизором."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-25-sue-prettyman-white",
+    "type": "card",
+    "nameRu": "Sue Prettyman (White)",
+    "nameEn": "Sue Prettyman (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 25,
+    "color": "White",
+    "variant": "White",
+    "region": "Vice-Dale County",
+    "location": "Southside, синяя стена у синего дома",
+    "locationSteps": [
+      "Синий дом в Southside.",
+      "Маленькая синяя стенка рядом."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-26-badge-bronze",
+    "type": "card",
+    "nameRu": "Badge (Bronze)",
+    "nameEn": "Badge (Bronze)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-club-de-futbol",
+    "collectionNumber": 26,
+    "color": "Bronze",
+    "variant": "Bronze",
+    "region": "Vice-Dale County",
+    "location": "Tequesta, футбольное поле на фасаде The Place",
+    "locationSteps": [
+      "The Place в Tequesta.",
+      "Поле высоко на стене, не на крыше.",
+      "Вертолёт или парашют с более высокого здания."
+    ],
+    "characterRequired": null,
+    "missable": false,
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-delights-dancers-1-vicki-set",
+    "type": "card",
+    "nameRu": "Vicki (Set)",
+    "nameEn": "Vicki",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": false,
+    "number": 1,
+    "color": "Set",
+    "region": "Kelly County",
+    "location": "Starlet Motel, офисный туалет",
+    "missable": true,
+    "missableUntil": "Конец главы 2",
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "missable"
+    },
+    "locationSteps": [
+      "Офис Starlet Motel, не ваш номер.",
+      "Санузел, карта на полу у унитаза.",
+      "Точка закрывается после Checking Out."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-99-bryson-powers-set",
+    "type": "card",
+    "nameRu": "Bryson Powers (Set)",
+    "nameEn": "Bryson Powers (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "collectionNumber": 99,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Kelly County",
+    "location": "Starlet Motel, стиральная машина",
+    "locationSteps": [
+      "Прачечная Starlet Motel.",
+      "Карта на стиральной машине.",
+      "Подтверждение слабее, чем у Vicki: заберите на всякий случай."
+    ],
+    "characterRequired": null,
+    "missable": true,
+    "missableWarning": "Только Beebom. PowerPyx в обзоре наборов называет две пропускаемые карты мотеля, не три.",
+    "chapterAvailable": 2,
+    "canDoLater": false,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "unconfirmed"
+    },
+    "sources": [
+      {
+        "name": "Leonipedia citing Beebom",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-delights-dancers-4-thelma-set",
+    "type": "card",
+    "nameRu": "Thelma (Set)",
+    "nameEn": "Thelma",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 4,
+    "color": "Set",
+    "region": "Mariana County",
+    "location": "Key Lento, Badger R&D Tower",
+    "locationSteps": [
+      "Найдите Badger R&D Tower в Key Lento.",
+      "Поднимитесь в диспетчерскую наверху.",
+      "Карта рядом с маленьким телевизором."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-18-chip-set",
+    "type": "card",
+    "nameRu": "Chip (Set)",
+    "nameEn": "Chip",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 18,
+    "color": "Set",
+    "region": "Mariana County",
+    "location": "Watson Bay, дом, туалет",
+    "locationSteps": [
+      "Дом в Watson Bay, поднимитесь по лестнице.",
+      "Налево и прямо в ванную.",
+      "Карта на крышке унитаза."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-2-nicole-set",
+    "type": "card",
+    "nameRu": "Nicole (Set)",
+    "nameEn": "Nicole",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 2,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "Hamlet, средний корпус квартир",
+    "locationSteps": [
+      "Средний блок квартир в Hamlet.",
+      "Предпоследняя квартира справа.",
+      "Карта на столике у кровати.",
+      "PowerPyx в одной строке пишет Mariana County > Hamlet; Hamlet относится к Vice-Dale — сверяйте по карте."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-16-mario-set",
+    "type": "card",
+    "nameRu": "Mario (Set)",
+    "nameEn": "Mario",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 16,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "Southside, крыша очистных",
+    "locationSteps": [
+      "Очистные сооружения Southside.",
+      "Лестницы сзади на крышу.",
+      "Карта на уступе у синего пластикового стула."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-14-cyrus-set",
+    "type": "card",
+    "nameRu": "Cyrus (Set)",
+    "nameEn": "Cyrus",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 14,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "Salton, Park Apartments, холодильник",
+    "locationSteps": [
+      "Park Apartments, верхний этаж.",
+      "Предпоследняя квартира.",
+      "Карта на холодильнике на кухне."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-6-kandi-set",
+    "type": "card",
+    "nameRu": "Kandi (Set)",
+    "nameEn": "Kandi",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 6,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "Little Cuba, Farmacia Tu Salud",
+    "locationSteps": [
+      "Farmacia Tu Salud, Little Cuba.",
+      "Первая квартира второго этажа.",
+      "Карта на закрытом унитазе в ванной."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-7-crystal-set",
+    "type": "card",
+    "nameRu": "Crystal (Set)",
+    "nameEn": "Crystal",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 7,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "Downtown, каменный балкон в переулке",
+    "locationSteps": [
+      "Переулок с главной дороги Downtown.",
+      "Snap Gun на дверь, первая дверь справа, затем налево, два пролёта.",
+      "Справа взломайте дверь слева или снова Snap Gun (после Yasmani, глава 3).",
+      "Карта под стулом на каменном балконе."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-8-tracy-set",
+    "type": "card",
+    "nameRu": "Tracy (Set)",
+    "nameEn": "Tracy",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 8,
+    "color": "Set",
+    "region": "Vice City",
+    "location": "Salton, крыша восточнее старта Hit ’n’ Run VC",
+    "locationSteps": [
+      "Здание к востоку от старта гонки Hit ’n’ Run VC — Salton.",
+      "Лестница сзади на комнату на крыше."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-10-perla-set",
+    "type": "card",
+    "nameRu": "Perla (Set)",
+    "nameEn": "Perla",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 10,
+    "color": "Set",
+    "region": "Leonard County",
+    "location": "Northern Balsero, контейнерный кран",
+    "locationSteps": [
+      "Лестницы с земли на контейнерный транспортёр.",
+      "Сзади диспетчерской на электрощитке."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-13-lucky-set",
+    "type": "card",
+    "nameRu": "Lucky (Set)",
+    "nameEn": "Lucky",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 13,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "La Perle, трейлер с синей беседкой",
+    "locationSteps": [
+      "Угол Caldonia Blvd и NW 9th Avenue.",
+      "Трейлер с синей беседкой.",
+      "Спальня, комод."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-12-daisy-set",
+    "type": "card",
+    "nameRu": "Daisy (Set)",
+    "nameEn": "Daisy",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 12,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "La Perle, Xero, доска в подсобке",
+    "locationSteps": [
+      "Заправка Xero в La Perle.",
+      "Служебка в глубине, комната с холодильником и микроволновкой.",
+      "Карта приколота к пробковой доске справа."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-17-lance-set",
+    "type": "card",
+    "nameRu": "Lance (Set)",
+    "nameEn": "Lance",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 17,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "Ocean Beach, спасательная кабина",
+    "locationSteps": [
+      "Спасательная кабина Ocean Beach.",
+      "На столе рядом с ноутбуком."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-15-officer-xxx-set",
+    "type": "card",
+    "nameRu": "Officer XXX (Set)",
+    "nameEn": "Officer XXX",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 2,
+    "canDoLater": true,
+    "number": 15,
+    "color": "Set",
+    "region": "Kelly County",
+    "location": "Delights, туалет, стойка у раковин",
+    "characterRequired": "Jason",
+    "locationSteps": [
+      "Клуб Delights, Port Gellhorn.",
+      "Доступно после Afternoon Delight, затем вернуться в главу 3.",
+      "Туалет, прилавок у раковин.",
+      "В скобках PowerPyx указывает Jason."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-3-harley-set",
+    "type": "card",
+    "nameRu": "Harley (Set)",
+    "nameEn": "Harley",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 3,
+    "color": "Set",
+    "region": "Kelly County",
+    "location": "Delights, восточная кабинка",
+    "locationSteps": [
+      "Delights, маленькая кабинка у восточной стены.",
+      "Если не взяли в главе 2, в клуб можно вернуться позже."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-5-amber-set",
+    "type": "card",
+    "nameRu": "Amber (Set)",
+    "nameEn": "Amber",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 5,
+    "color": "Set",
+    "region": "Kelly County",
+    "location": "Draper Island, жёлтый телефонный ящик",
+    "locations": [
+      {
+        "id": "amber-draper",
+        "place": "Draper Island, северная сторона здания у постов охраны, жёлтый ящик. Это здание с Karin Futo для Мозеса.",
+        "steps": [
+          "Южный край Draper Island, северная сторона здания у постов.",
+          "Жёлтый телефонный ящик."
+        ]
+      },
+      {
+        "id": "amber-ocean",
+        "place": "Ocean Beach, крыша к западу от Cafe Orquidea",
+        "steps": [
+          "Здание сразу к западу от Cafe Orquidea.",
+          "Поднимитесь по лестнице здания ещё западнее и спрыгните.",
+          "Жёлтый ящик на крыше."
+        ]
+      }
+    ],
+    "locationSteps": [
+      "Основная точка: жёлтый ящик на Draper Island.",
+      "Дубликат: крыша к западу от Cafe Orquidea. Второй экземпляр не даёт прогресс набора, только деньги."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-11-cleo-set",
+    "type": "card",
+    "nameRu": "Cleo (Set)",
+    "nameEn": "Cleo",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 11,
+    "color": "Set",
+    "region": "Lummox County",
+    "location": "Kalaga Reservoir, белое здание",
+    "locationSteps": [
+      "Белое здание перед Kalaga Reservoir, Mount Kalaga.",
+      "Карта на большой батарее в дальнем правом углу."
+    ]
+  },
+  {
+    "id": "card-delights-dancers-9-nevaeh-set",
+    "type": "card",
+    "nameRu": "Nevaeh (Set)",
+    "nameEn": "Nevaeh",
+    "category": "Коллекционные карточки",
+    "collectionId": "delights-dancers",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 9,
+    "color": "Set",
+    "region": "Lummox County",
+    "location": "Bonanza, дом на обрыве",
+    "locationSteps": [
+      "К югу от Bonanza.",
+      "Здание, которое наполовину свисает с обрыва.",
+      "PowerPyx обрезает описание внутри — ищите по этому ориентиру."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-10-l-heavy-set",
+    "type": "card",
+    "nameRu": "L.Heavy (Set)",
+    "nameEn": "L.Heavy",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 10,
+    "color": "Set",
+    "region": "Mariana County",
+    "location": "Watson Bay, контейнерный кран",
+    "locationSteps": [
+      "Лестницы на рельсовый контейнерный транспортёр.",
+      "Обойдите, пригнитесь под механической рукой.",
+      "Карта на уступе с другой стороны переходной площадки."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-12-danny-mcclean-set",
+    "type": "card",
+    "nameRu": "Danny McClean (Set)",
+    "nameEn": "Danny McClean",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 12,
+    "color": "Set",
+    "region": "Mariana County",
+    "location": "Watson Bay, задний двор розового дома",
+    "locationSteps": [
+      "Розовый дом в Watson Bay.",
+      "Сзади открытая площадка с тренажёрами.",
+      "Карта на полу у журнала и груши."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-4-cherry-o-glade-set",
+    "type": "card",
+    "nameRu": "Cherry O'Glade (Set)",
+    "nameEn": "Cherry O'Glade",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 4,
+    "color": "Set",
+    "region": "Mariana County",
+    "location": "Seabell Avenue, жёлтый вагон",
+    "locationSteps": [
+      "Заброшенный жёлтый вагон у Seabell Avenue.",
+      "Запрыгните в проём.",
+      "Карта на полу у мусора."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-1-chico-bonez-set",
+    "type": "card",
+    "nameRu": "Chico Bonez (Set)",
+    "nameEn": "Chico Bonez",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 1,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "Hamlet, ринг Backyard American Mania",
+    "locationSteps": [
+      "Зелёно-белый дом в Hamlet.",
+      "Задний двор у реслинг-ринга."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-2-judas-sterling-set",
+    "type": "card",
+    "nameRu": "Judas Sterling (Set)",
+    "nameEn": "Judas Sterling",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 2,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "Gloriana Key, крыша заброшенного стадиона",
+    "locationSteps": [
+      "Заброшенный стадион Gloriana Key.",
+      "Площадка над сиденьями, лестница на крышу.",
+      "Сразу после люка налево у садовых гномов."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-5-katie-k-set",
+    "type": "card",
+    "nameRu": "Katie K (Set)",
+    "nameEn": "Katie K",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 5,
+    "color": "Set",
+    "region": "Vice-Dale County",
+    "location": "Rockridge, крыша Harper Simmons Legal",
+    "locationSteps": [
+      "Harper Simmons Legal Services.",
+      "Лифт справа на крышу, дверь напротив лестницы.",
+      "За выходом на уступе у пластиковых стульев. Можно сесть на вертолёте."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-3-axel-hughes-set",
+    "type": "card",
+    "nameRu": "Axel Hughes (Set)",
+    "nameEn": "Axel Hughes",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 3,
+    "color": "Set",
+    "region": "Leonard County",
+    "location": "Ambrosia, диван у трейлера",
+    "locationSteps": [
+      "Задний двор в Ambrosia.",
+      "Чёрный диван перед зелёно-белым трейлером."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-8-shovel-set",
+    "type": "card",
+    "nameRu": "Shovel (Set)",
+    "nameEn": "Shovel",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 8,
+    "color": "Set",
+    "region": "Kelly County",
+    "location": "Wild Hog Point, трейлер на пляже",
+    "locationSteps": [
+      "Трейлер на пляже Wild Hog Point.",
+      "Гостиная, столик между двумя креслами."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-9-blood-smith-set",
+    "type": "card",
+    "nameRu": "Blood Smith (Set)",
+    "nameEn": "Blood Smith",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 9,
+    "color": "Set",
+    "region": "Kelly County",
+    "location": "Manifest Canyon, дом на дереве",
+    "locationSteps": [
+      "Лагерь с тремя домами на деревьях.",
+      "Лестница в дом с красным тентом.",
+      "Карта на полу у маленького стула."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-11-j-d-wild-set",
+    "type": "card",
+    "nameRu": "J.D. Wild (Set)",
+    "nameEn": "J.D. Wild",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 11,
+    "color": "Set",
+    "region": "Lummox County",
+    "location": "Grayson, жёлтый ящик на задней террасе",
+    "locations": [
+      {
+        "id": "jd-grayson",
+        "place": "Дом к северу от Pay ’n’ Spray — Grayson, жёлтый ящик на задней террасе",
+        "steps": [
+          "Город Grayson, дом сразу к северу от Pay ’n’ Spray.",
+          "Жёлтый ящик на задней колоде."
+        ]
+      },
+      {
+        "id": "jd-grassrivers",
+        "place": "Grassrivers, хижина во рту аллигатора у Manatee Motel",
+        "steps": [
+          "Северо-восток от точки Kingfishers у Manatee Motel.",
+          "Хижина во рту обезглавленного аллигатора."
+        ]
+      }
+    ],
+    "locationSteps": [
+      "Основная точка: жёлтый ящик в Grayson.",
+      "Дубликат: хижина-аллигатор у Grassrivers."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-6-chrissy-deangelo-set",
+    "type": "card",
+    "nameRu": "Chrissy DeAngelo (Set)",
+    "nameEn": "Chrissy DeAngelo",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 6,
+    "color": "Set",
+    "region": "Lummox County",
+    "location": "The Boulder Cabin, крыльцо",
+    "locationSteps": [
+      "The Boulder Cabin, Mount Kalaga National Park.",
+      "Крыльцо, пол у входной двери и рюкзака."
+    ]
+  },
+  {
+    "id": "card-backyard-wrestling-7-luke-x-set",
+    "type": "card",
+    "nameRu": "Luke X (Set)",
+    "nameEn": "Luke X",
+    "category": "Коллекционные карточки",
+    "collectionId": "backyard-wrestling",
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "number": 7,
+    "color": "Set",
+    "region": "Lummox County",
+    "location": "Mount Kalaga, серо-красный трейлер",
+    "locationSteps": [
+      "Серо-красный трейлер в нацпарке.",
+      "Спальня, туалетный столик."
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-1-sammy-woodsworth-white",
+    "type": "card",
+    "nameRu": "Sammy Woodsworth (White)",
+    "nameEn": "Sammy Woodsworth (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 1,
+    "color": "White",
+    "variant": "White",
+    "region": "Kelly County",
+    "location": "Port Gellhorn, отдельно стоящий гараж",
+    "locationSteps": [
+      "Взломайте маленький отдельно стоящий гараж.",
+      "Карта на шкафу слева."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-2-jude-flores-white",
+    "type": "card",
+    "nameRu": "Jude Flores (White)",
+    "nameEn": "Jude Flores (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 2,
+    "color": "White",
+    "variant": "White",
+    "region": "Mariana County",
+    "location": "Key Lento, патио квартиры 13",
+    "locationSteps": [
+      "Apartment #13 в Key Lento.",
+      "Карта на патио."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-3-charlie-spears-white",
+    "type": "card",
+    "nameRu": "Charlie Spears (White)",
+    "nameEn": "Charlie Spears (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 3,
+    "color": "White",
+    "variant": "White",
+    "region": "Vice-Dale County",
+    "location": "Little Cuba, холодильник синего дома",
+    "locationSteps": [
+      "Синий дом в Little Cuba.",
+      "Кухня, холодильник."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-4-bill-norton-white",
+    "type": "card",
+    "nameRu": "Bill Norton (White)",
+    "nameEn": "Bill Norton (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 4,
+    "color": "White",
+    "variant": "White",
+    "region": "Vice-Dale County",
+    "location": "Southside, балкон E-Z Kwik",
+    "locationSteps": [
+      "E-Z Kwik, второй этаж.",
+      "Балкон на кирпичной арке."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-5-thunder-lee-white",
+    "type": "card",
+    "nameRu": "Thunder Lee (White)",
+    "nameEn": "Thunder Lee (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 5,
+    "color": "White",
+    "variant": "White",
+    "region": "Leonard County",
+    "location": "Belville, dugout бейсбольного поля",
+    "locationSteps": [
+      "Бейсбольное поле Belville.",
+      "Скамейка в dugout."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-6-julian-hall-white",
+    "type": "card",
+    "nameRu": "Julian Hall (White)",
+    "nameEn": "Julian Hall (White)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 6,
+    "color": "White",
+    "variant": "White",
+    "region": "Vice-Dale County",
+    "location": "Balsero, микроволновка в комнате отдыха АЗС",
+    "locationSteps": [
+      "АЗС Balsero, комната отдыха.",
+      "Карта на микроволновке."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-7-angel-cienfuegos-silver",
+    "type": "card",
+    "nameRu": "Angel Cienfuegos (Silver)",
+    "nameEn": "Angel Cienfuegos (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 7,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Leonard County",
+    "location": "Belville, гараж дома с зелёным флагом Cellerica",
+    "locationSteps": [
+      "Дом с зелёным флагом Cellerica.",
+      "Гараж, шкаф."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-8-angel-cienfuegos-pink",
+    "type": "card",
+    "nameRu": "Angel Cienfuegos (Pink)",
+    "nameEn": "Angel Cienfuegos (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 8,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Mariana County",
+    "location": "Abismo Key, столб за пляжными домами",
+    "locationSteps": [
+      "Деревянный настил за пляжными домами Abismo Key.",
+      "Карта на столбе ограды."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-9-angel-cienfuegos-blue",
+    "type": "card",
+    "nameRu": "Angel Cienfuegos (Blue)",
+    "nameEn": "Angel Cienfuegos (Blue)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 9,
+    "color": "Blue",
+    "variant": "Blue",
+    "region": "Kelly County",
+    "location": "Buckskin Swamp, комната персонала АЗС",
+    "locationSteps": [
+      "АЗС Buckskin Swamp, нужно взломать.",
+      "Служебка, сверху микроволновки."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-10-elias-delgado-silver",
+    "type": "card",
+    "nameRu": "Elias Delgado (Silver)",
+    "nameEn": "Elias Delgado (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 10,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Mariana County",
+    "location": "Watson Bay, верстак гаража JD’s Fabrication",
+    "locationSteps": [
+      "Отдельный гараж рядом со складом JD’s Fabrication.",
+      "Верстак."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-11-elias-delgado-pink",
+    "type": "card",
+    "nameRu": "Elias Delgado (Pink)",
+    "nameEn": "Elias Delgado (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 11,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Vice-Dale County",
+    "location": "Ocean Beach, диван в переулке жёлтой кондо",
+    "locationSteps": [
+      "Жёлтое кондо Ocean Beach.",
+      "Задний переулок, под диваном."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-12-elias-delgado-blue",
+    "type": "card",
+    "nameRu": "Elias Delgado (Blue)",
+    "nameEn": "Elias Delgado (Blue)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 12,
+    "color": "Blue",
+    "variant": "Blue",
+    "region": "Kelly County",
+    "location": "Emerald Springs, перила хижины над рекой",
+    "locationSteps": [
+      "Небольшая хижина над рекой.",
+      "Карта на перилах."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-13-harold-toye-silver",
+    "type": "card",
+    "nameRu": "Harold Toye (Silver)",
+    "nameEn": "Harold Toye (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 13,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Lummox County",
+    "location": "Grayson, кресло-качалка под флагом США",
+    "locationSteps": [
+      "Деревянный дом с флагом сбоку.",
+      "Под креслом-качалкой."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-14-harold-toye-pink",
+    "type": "card",
+    "nameRu": "Harold Toye (Pink)",
+    "nameEn": "Harold Toye (Pink)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 14,
+    "color": "Pink",
+    "variant": "Pink",
+    "region": "Leonard County",
+    "location": "Vinewood Beach, полка гаража у розового дома",
+    "locationSteps": [
+      "Юг острова, отдельный гараж у розового дома.",
+      "Полка."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-15-harold-toye-blue",
+    "type": "card",
+    "nameRu": "Harold Toye (Blue)",
+    "nameEn": "Harold Toye (Blue)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 15,
+    "color": "Blue",
+    "variant": "Blue",
+    "region": "Vice-Dale County",
+    "location": "Peacock Bay, складной стул у гаража Keep Clear",
+    "locationSteps": [
+      "Гараж с надписью Keep Clear.",
+      "Под складным стулом."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-16-julian-cruz-bronze",
+    "type": "card",
+    "nameRu": "Julian Cruz (Bronze)",
+    "nameEn": "Julian Cruz (Bronze)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 16,
+    "color": "Bronze",
+    "variant": "Bronze",
+    "region": "Kelly County",
+    "location": "Port Gellhorn, книжная полка в трейлере",
+    "locationSteps": [
+      "Трейлер нужно взломать.",
+      "Книжная полка."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-17-julian-cruz-silver",
+    "type": "card",
+    "nameRu": "Julian Cruz (Silver)",
+    "nameEn": "Julian Cruz (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 17,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Mariana County",
+    "location": "Watson Bay, балкон здания с магазинами",
+    "locationSteps": [
+      "Здание с несколькими магазинами.",
+      "Леса, затем балкон сзади."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-18-julian-cruz-gold",
+    "type": "card",
+    "nameRu": "Julian Cruz (Gold)",
+    "nameEn": "Julian Cruz (Gold)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 18,
+    "color": "Gold",
+    "variant": "Gold",
+    "region": "Vice-Dale County",
+    "location": "Little Cuba, офис Spire Theatre",
+    "locationSteps": [
+      "Spire Theatre сразу к югу от лавки Ясмани.",
+      "Маленький офис на северной стороне длинного коридора, доска."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-19-mateo-caballero-bronze",
+    "type": "card",
+    "nameRu": "Mateo Caballero (Bronze)",
+    "nameEn": "Mateo Caballero (Bronze)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 19,
+    "color": "Bronze",
+    "variant": "Bronze",
+    "region": "Kelly County",
+    "location": "Frogswater, клетка #2 у Dino Golf",
+    "locationSteps": [
+      "Битые клетки рядом с Dino Golf.",
+      "Клетка №2."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-20-mateo-caballero-silver",
+    "type": "card",
+    "nameRu": "Mateo Caballero (Silver)",
+    "nameEn": "Mateo Caballero (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 20,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Vice-Dale County",
+    "location": "La Perle, спальня к северу от Ammu-Nation",
+    "locationSteps": [
+      "Дом сразу к северу от Ammu-Nation у Zenon’s Pawn Shop.",
+      "Спальня."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-21-mateo-caballero-gold",
+    "type": "card",
+    "nameRu": "Mateo Caballero (Gold)",
+    "nameEn": "Mateo Caballero (Gold)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 21,
+    "color": "Gold",
+    "variant": "Gold",
+    "region": "Mariana County",
+    "location": "Watson Bay, орлиное гнездо на водонапорной башне",
+    "locationSteps": [
+      "Длинная лестница, затем короткая на вершину водонапорной башни.",
+      "Внутри орлиного гнезда."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-22-ulysses-whitlock-bronze",
+    "type": "card",
+    "nameRu": "Ulysses Whitlock (Bronze)",
+    "nameEn": "Ulysses Whitlock (Bronze)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 22,
+    "color": "Bronze",
+    "variant": "Bronze",
+    "region": "Mariana County",
+    "location": "Capri, строение за Nola and Oscar’s Seafood",
+    "locationSteps": [
+      "Задняя сторона Nola and Oscar’s Seafood.",
+      "Маленькое здание между двумя корпусами."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-23-ulysses-whitlock-silver",
+    "type": "card",
+    "nameRu": "Ulysses Whitlock (Silver)",
+    "nameEn": "Ulysses Whitlock (Silver)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 23,
+    "color": "Silver",
+    "variant": "Silver",
+    "region": "Vice-Dale County",
+    "location": "Tequesta, крыша с вертолётной площадкой",
+    "locationSteps": [
+      "К востоку от Grand Majestic Gym, здание с helipad.",
+      "Лифт на крышу, верх винтовой лестницы."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-vice-city-flamingos-24-ulysses-whitlock-gold",
+    "type": "card",
+    "nameRu": "Ulysses Whitlock (Gold)",
+    "nameEn": "Ulysses Whitlock (Gold)",
+    "category": "Коллекционные карточки",
+    "collectionId": "vice-city-flamingos",
+    "collectionNumber": 24,
+    "color": "Gold",
+    "variant": "Gold",
+    "region": "Kelly County",
+    "location": "Ambrosia, радиовышка над бейсбольным полем",
+    "locationSteps": [
+      "Радиовышка с видом на поле.",
+      "Самый верх."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-15-samuel-buono-set",
+    "type": "card",
+    "nameRu": "Samuel Buono (Set)",
+    "nameEn": "Samuel Buono (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 15,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Mariana County",
+    "location": "Watson Bay, скамейка на переднем крыльце",
+    "locationSteps": [
+      "Второй этаж, переднее крыльцо, скамейка."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-10-jonah-clemmons-set",
+    "type": "card",
+    "nameRu": "Jonah Clemmons (Set)",
+    "nameEn": "Jonah Clemmons (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 10,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Mariana County",
+    "location": "Watson Bay, спальня справа",
+    "locationSteps": [
+      "Проход мимо женщины в коридоре.",
+      "Спальня справа, подставка."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-13-samuel-buono-set",
+    "type": "card",
+    "nameRu": "Samuel Buono (Set)",
+    "nameEn": "Samuel Buono (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 13,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Mariana County",
+    "location": "Grassrivers, радиовышка",
+    "locationSteps": [
+      "Верх радиовышки, распределительная коробка."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-9-terrence-jackson-set",
+    "type": "card",
+    "nameRu": "Terrence Jackson (Set)",
+    "nameEn": "Terrence Jackson (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 9,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Mariana County",
+    "location": "Grassrivers, пол у билетной кассы",
+    "locationSteps": [
+      "Скамейка ближе всего к окну, где продают билеты.",
+      "Карта на полу."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-18-franklin-turner-set",
+    "type": "card",
+    "nameRu": "Franklin Turner (Set)",
+    "nameEn": "Franklin Turner (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 18,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Mariana County",
+    "location": "Capri, стол у лестницы на 3 этаж",
+    "locationSteps": [
+      "Второй этаж, стол у основания лестницы на третий."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-5-xavier-gomez-set",
+    "type": "card",
+    "nameRu": "Xavier Gomez (Set)",
+    "nameEn": "Xavier Gomez (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 5,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice-Dale County",
+    "location": "Hamlet, холодильник офиса автомойки",
+    "locationSteps": [
+      "Офис автомойки, холодильник."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-6-jesus-de-fuente-set",
+    "type": "card",
+    "nameRu": "Jesus De Fuente (Set)",
+    "nameEn": "Jesus De Fuente (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 6,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice-Dale County",
+    "location": "Hamlet, перила второго этажа",
+    "locationSteps": [
+      "Второй этаж, перила."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-12-jonah-clemmons-set",
+    "type": "card",
+    "nameRu": "Jonah Clemmons (Set)",
+    "nameEn": "Jonah Clemmons (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 12,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice-Dale County",
+    "location": "Southside, крыша у стула",
+    "locationSteps": [
+      "Крыши Southside, рядом со стулом."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-1-aoi-watanabe-set",
+    "type": "card",
+    "nameRu": "Aoi Watanabe (Set)",
+    "nameEn": "Aoi Watanabe (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 1,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice-Dale County",
+    "location": "Peacock Bay, перила над торговым центром",
+    "locationSteps": [
+      "Самая высокая точка здания со шезлонгами над молом.",
+      "Карта с перил."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-23-anthony-herndon-set",
+    "type": "card",
+    "nameRu": "Anthony Herndon (Set)",
+    "nameEn": "Anthony Herndon (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 23,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice-Dale County",
+    "location": "VCIA, комната за Lost & Found",
+    "locationSteps": [
+      "Комната за бюро находок, стол.",
+      "Вход вызывает полицию."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-11-jonah-clemmons-set",
+    "type": "card",
+    "nameRu": "Jonah Clemmons (Set)",
+    "nameEn": "Jonah Clemmons (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 11,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice-Dale County",
+    "location": "Salton, шахматный стол",
+    "locationSteps": [
+      "Шахматный стол под навесом."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-24-anthony-herndon-set",
+    "type": "card",
+    "nameRu": "Anthony Herndon (Set)",
+    "nameEn": "Anthony Herndon (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 24,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice-Dale County",
+    "location": "Tequesta, сейф в гараже хранения",
+    "locationSteps": [
+      "Гараж хранения, сейф."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-14-samuel-buono-set",
+    "type": "card",
+    "nameRu": "Samuel Buono (Set)",
+    "nameEn": "Samuel Buono (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 14,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice-Dale County",
+    "location": "Tequesta, скамейка трамвайной станции",
+    "locationSteps": [
+      "Трамвайная станция, скамейка."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-20-carlos-larios-set",
+    "type": "card",
+    "nameRu": "Carlos Larios (Set)",
+    "nameEn": "Carlos Larios (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 20,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice-Dale County",
+    "location": "Balsero, пробковая доска почты",
+    "locationSteps": [
+      "US National Mail Service, пробковая доска."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-21-carlos-larios-set",
+    "type": "card",
+    "nameRu": "Carlos Larios (Set)",
+    "nameEn": "Carlos Larios (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 21,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice-Dale County",
+    "location": "Rockridge, крыша у стульев",
+    "locationSteps": [
+      "Крыша, пол у стульев."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-19-carlos-larios-set",
+    "type": "card",
+    "nameRu": "Carlos Larios (Set)",
+    "nameEn": "Carlos Larios (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 19,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice Beach",
+    "location": "Ocean Beach, навес у холодильника",
+    "locationSteps": [
+      "Под навесом у кулера."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-3-si-woo-choo-set",
+    "type": "card",
+    "nameRu": "Si-Woo Choo (Set)",
+    "nameEn": "Si-Woo Choo (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 3,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Vice Beach",
+    "location": "Washington Beach, закрытая стойка напитков",
+    "locationSteps": [
+      "Закрытая стойка refreshments."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-16-franklin-turner-set",
+    "type": "card",
+    "nameRu": "Franklin Turner (Set)",
+    "nameEn": "Franklin Turner (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 16,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Leonard County",
+    "location": "Belville, гараж, скамейка у биты",
+    "locationSteps": [
+      "Гараж, скамейка рядом с бейсбольной битой."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-8-terrence-jackson-set",
+    "type": "card",
+    "nameRu": "Terrence Jackson (Set)",
+    "nameEn": "Terrence Jackson (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 8,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Leonard County",
+    "location": "Belville, шезлонг у бассейна",
+    "locationSteps": [
+      "Пол рядом с шезлонгом."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-17-franklin-turner-set",
+    "type": "card",
+    "nameRu": "Franklin Turner (Set)",
+    "nameEn": "Franklin Turner (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 17,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Leonard County",
+    "location": "Waning Sands, прилавок в глубине гаража",
+    "locationSteps": [
+      "Гараж, дальний прилавок."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-2-victor-maravilla-set",
+    "type": "card",
+    "nameRu": "Victor Maravilla (Set)",
+    "nameEn": "Victor Maravilla (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 2,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Kelly County",
+    "location": "Ambrosia, скамейка у туалетов",
+    "locationSteps": [
+      "Скамейка сразу снаружи туалетов в Ambrosia."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "conflicts": "Страница набора PowerPyx ставит карту 2 в Ambrosia у туалетов и не помечает её пропускаемой. Completegta6 и часть гайдов пишут, что Victor Maravilla лежит на холодильнике Starlet Motel и пропадает после главы 2. Заберите обе точки, если успеете: Ambrosia точно существует на странице набора от 1 декабря 2026.",
+    "missable": false,
+    "beforeNextChapter": {
+      "chapter": 2,
+      "group": "unconfirmed"
+    }
+  },
+  {
+    "id": "card-los-santos-corkers-22-anthony-herndon-set",
+    "type": "card",
+    "nameRu": "Anthony Herndon (Set)",
+    "nameEn": "Anthony Herndon (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 22,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Kelly County",
+    "location": "Frogswater, скамейка в отдельном гараже",
+    "locationSteps": [
+      "Отдельный гараж, скамейка."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-7-terrence-jackson-set",
+    "type": "card",
+    "nameRu": "Terrence Jackson (Set)",
+    "nameEn": "Terrence Jackson (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 7,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Lummox County",
+    "location": "East Lummox, контейнер с гномами",
+    "locationSteps": [
+      "Участок с садовыми гномами, контейнер."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "card-los-santos-corkers-4-miguel-ayala-set",
+    "type": "card",
+    "nameRu": "Miguel Ayala (Set)",
+    "nameEn": "Miguel Ayala (Set)",
+    "category": "Коллекционные карточки",
+    "collectionId": "los-santos-corkers",
+    "collectionNumber": 4,
+    "color": "Set",
+    "variant": "Set",
+    "region": "Lummox County",
+    "location": "Moreau, бетонная стена за Ranger Station",
+    "locationSteps": [
+      "За Ranger Station, бетонная стена."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  }
+]

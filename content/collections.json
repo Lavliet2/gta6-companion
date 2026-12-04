@@ -1,0 +1,222 @@
+[
+  {
+    "id": "vice-city-flamingos",
+    "nameRu": "Vice City Flamingos",
+    "nameEn": "Vice City Flamingos",
+    "type": "cards",
+    "itemCount": 24,
+    "requiredFor100": true,
+    "notesRu": "Спортивный набор из 24 карточек. Для 100% нужны любые 15 полных наборов из 18.",
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "vice-city-narcos",
+    "nameRu": "Vice City Narcos",
+    "nameEn": "Vice City Narcos",
+    "type": "cards",
+    "itemCount": 24,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "vice-city-manatees",
+    "nameRu": "Vice City Manatees",
+    "nameEn": "Vice City Manatees",
+    "type": "cards",
+    "itemCount": 24,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "vice-city-club-de-futbol",
+    "nameRu": "Vice City Club De Fútbol",
+    "nameEn": "Vice City Club De Fútbol",
+    "type": "cards",
+    "itemCount": 30,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "liberty-city-swingers",
+    "nameRu": "Liberty City Swingers",
+    "nameEn": "Liberty City Swingers",
+    "type": "cards",
+    "itemCount": 24,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "liberty-city-penetrators",
+    "nameRu": "Liberty City Penetrators",
+    "nameEn": "Liberty City Penetrators",
+    "type": "cards",
+    "itemCount": 24,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "liberty-city-wrath",
+    "nameRu": "Liberty City Wrath",
+    "nameEn": "Liberty City Wrath",
+    "type": "cards",
+    "itemCount": 24,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "los-santos-corkers",
+    "nameRu": "Los Santos Corkers",
+    "nameEn": "Los Santos Corkers",
+    "type": "cards",
+    "itemCount": 24,
+    "requiredFor100": true,
+    "notesRu": "Карточка Victor Maravilla на холодильнике Starlet Motel считается пропускаемой после главы 2.",
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "los-santos-panic",
+    "nameRu": "Los Santos Panic",
+    "nameEn": "Los Santos Panic",
+    "type": "cards",
+    "itemCount": 24,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "los-santos-pounders",
+    "nameRu": "Los Santos Pounders",
+    "nameEn": "Los Santos Pounders",
+    "type": "cards",
+    "itemCount": 24,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "backyard-wrestling",
+    "nameRu": "Backyard Wrestling",
+    "nameEn": "Backyard Wrestling",
+    "type": "cards",
+    "itemCount": 12,
+    "requiredFor100": true,
+    "notesRu": "Самый маленький набор — 12 карт. Удобен, если хотите быстрее закрыть 15 наборов для 100%.",
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "americas-next-top-hooker",
+    "nameRu": "America's Next Top Hooker",
+    "nameEn": "America's Next Top Hooker",
+    "type": "cards",
+    "itemCount": 24,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "delights-dancers",
+    "nameRu": "Delights Dancers",
+    "nameEn": "Delights Dancers",
+    "type": "cards",
+    "itemCount": 18,
+    "requiredFor100": true,
+    "notesRu": "Vicki (#1) у унитаза в офисе Starlet Motel пропускается после Checking Out. Harley в клубе Delights можно взять позже. Для 100% набор можно пропустить, закрыв 15 других.",
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/", "checkedAt": "2026-12-05" },
+      { "name": "Vice City Map Guide", "url": "https://vicecitymapguide.com/guides/gta-6-collectible-cards-locations-all-sets/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "jack-of-hearts-dancers",
+    "nameRu": "Jack of Hearts Dancers",
+    "nameEn": "Jack of Hearts Dancers",
+    "type": "cards",
+    "itemCount": 36,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "nine1nine-dancers",
+    "nameRu": "Nine1Nine Dancers",
+    "nameEn": "Nine1Nine Dancers",
+    "type": "cards",
+    "itemCount": 36,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "the-legends-of-ratface",
+    "nameRu": "The Legends of Ratface",
+    "nameEn": "The Legends of Ratface",
+    "type": "cards",
+    "itemCount": 36,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "right-wing-americas-hero",
+    "nameRu": "Right Wing: America's Hero",
+    "nameEn": "Right Wing: America's Hero",
+    "type": "cards",
+    "itemCount": 36,
+    "requiredFor100": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "ed-comics-universe",
+    "nameRu": "Ed Comics Universe",
+    "nameEn": "Ed Comics Universe",
+    "type": "cards",
+    "itemCount": 36,
+    "requiredFor100": true,
+    "notesRu": "36 карт комиксной вселенной, включая цветовые версии Capsule, General Surgeon, Diagnosis, Vaccerine, Funny Bones, Femi-Nemesis, Ratface и Right Wing.",
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "magazines-books-comics",
+    "nameRu": "Журналы, книги и комиксы",
+    "nameEn": "Magazines, Books & Comics",
+    "type": "books",
+    "itemCount": 27,
+    "requiredFor100": true,
+    "notesRu": "27 уникальных изданий. Вместе с 7 Book Swaps дают 34 позиции; для 100% достаточно 30. Игра не показывает удобный список уже прочитанного — отмечайте здесь.",
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-swaps",
+    "nameRu": "Книгообмен",
+    "nameEn": "Book Swaps",
+    "type": "books",
+    "itemCount": 7,
+    "requiredFor100": true,
+    "notesRu": "Отдельная категория в Progress, но входит в требование 30 из 34 чтений.",
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "waink-scans",
+    "nameRu": "Сканы WAiNK",
+    "nameEn": "WAiNK Locations",
+    "type": "waink",
+    "itemCount": 108,
+    "requiredFor100": true,
+    "notesRu": "31 ориентир, 35 curiosities, 23 скульптуры, 4 Peewees и 15 No Flusher. Для 100% и трофея You WAiNKer! достаточно 100. AHOL и 1010 murals в эти 100 не входят.",
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "cocaine-flamingos",
+    "nameRu": "Кокаиновые фламинго",
+    "nameEn": "Cocaine Flamingos",
+    "type": "collectible",
+    "itemCount": 125,
+    "requiredFor100": true,
+    "notesRu": "Розовые фигуры с чёрно-белым клювом. Декоративные с жёлто-чёрным клювом не считаются. Для 100% достаточно 100 из 125.",
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "meditations",
+    "nameRu": "Медитации",
+    "nameEn": "Meditation Spots",
+    "type": "meditation",
+    "itemCount": 18,
+    "requiredFor100": true,
+    "notesRu": "10 локаций. Медитация обоими персонажами даёт +2. Для 100% нужно 15 из 18. Домашняя медитация главы 1 пропускаема, но не обязательна.",
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  }
+]

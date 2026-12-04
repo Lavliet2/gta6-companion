@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-server
+data
+.git
+.gitignore
+*.md
+!README.md
+!AGENTS.md
+.DS_Store
+.env
+.env.local

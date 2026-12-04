@@ -1,0 +1,536 @@
+[
+  {
+    "id": "book-orca-a-whole-different-animal",
+    "type": "book",
+    "nameRu": "Orca: A Whole Different Animal",
+    "nameEn": "Orca A Whole Different Animal",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 1,
+    "region": "Mariana County",
+    "location": "Southwind, Chicky’s Tiki Bar",
+    "locationSteps": [
+      "Найдите Chicky’s Tiki Bar в Southwind, Mariana County.",
+      "Войдите в бар с основной стороны заведения.",
+      "Издание лежит на столе в зале, не в служебке."
+    ],
+    "chapterAvailable": 1,
+    "missable": true,
+    "missableUntil": "Конец главы 1, если брать домашнюю копию на столе у восточного окна дома Джейсона. Мировая копия в Chicky’s Tiki Bar остаётся.",
+    "canDoLater": true,
+    "beforeNextChapter": { "chapter": 1, "group": "recommended" },
+    "summaryRu": "Одна из 27 уникальных книг Progress Database. Домашняя точка в Key Lento закрывается после Tourist Trap, но заголовок есть в мире.",
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "book-remote-strike",
+    "type": "book",
+    "nameRu": "Remote Strike",
+    "nameEn": "Remote Strike",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 2,
+    "region": "Mariana County",
+    "location": "Southwind, причал к северо-востоку от Chicky’s Tiki Bar",
+    "locationSteps": [
+      "От Chicky’s Tiki Bar идите к докам на северо-восток.",
+      "Найдите строение на причале.",
+      "Спуститесь на нижнюю палубу: журнал на столе."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-dicked-down-in-deep-space",
+    "type": "book",
+    "nameRu": "Dicked Down in Deep Space",
+    "nameEn": "Dicked Down in Deep Space",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 3,
+    "region": "Mariana County",
+    "location": "Key Lento, двор дома к востоку от Coastal Auto Care",
+    "locationSteps": [
+      "Найдите Coastal Auto Care в Key Lento.",
+      "Идите к жилому дому сразу к востоку.",
+      "Журнал на столе во дворе, не внутри дома."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-rx-men",
+    "type": "book",
+    "nameRu": "RX Men",
+    "nameEn": "RX Men",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 4,
+    "region": "Mariana County",
+    "location": "247 — Key Lento",
+    "locationSteps": [
+      "Войдите в магазин 247 в Key Lento.",
+      "Подойдите к журнальной стойке у кассы или вдоль стены.",
+      "RX Men стоит на стойке вместе с Off the Hook."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-off-the-hook",
+    "type": "book",
+    "nameRu": "Off the Hook",
+    "nameEn": "Off the Hook",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 5,
+    "region": "Mariana County",
+    "location": "247 — Key Lento; домашняя копия в сарае под домом Джейсона",
+    "locationSteps": [
+      "В 247 Key Lento возьмите журнал со стойки.",
+      "Альтернатива главы 1: спуститесь под дом Джейсона в сарай — там лежит отдельная копия, которая закрывается после Tourist Trap."
+    ],
+    "chapterAvailable": 1,
+    "missable": true,
+    "missableUntil": "Сарай дома Джейсона закрывается в конце главы 1",
+    "canDoLater": true,
+    "beforeNextChapter": { "chapter": 1, "group": "recommended" },
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "book-bombazo",
+    "type": "book",
+    "nameRu": "¡BOMBAZO!",
+    "nameEn": "¡BOMBAZO!",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 6,
+    "region": "Vice-Dale County",
+    "location": "247 — Hamlet",
+    "locationSteps": [
+      "Войдите в 247 в Hamlet.",
+      "Журнал на стойке вместе со Special Friends Force и Body Copy."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-special-friends-force",
+    "type": "book",
+    "nameRu": "Special Friends Force",
+    "nameEn": "Special Friends Force",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 7,
+    "region": "Vice-Dale County",
+    "location": "247 — Hamlet",
+    "locationSteps": ["Тот же 247 Hamlet, журнальная стойка."],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-body-copy",
+    "type": "book",
+    "nameRu": "Body Copy",
+    "nameEn": "Body Copy",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 8,
+    "region": "Vice-Dale County",
+    "location": "247 — Hamlet; домашняя копия на задней террасе дома Джейсона у тренажёров",
+    "locationSteps": [
+      "Мировая копия: стойка 247 Hamlet.",
+      "Копия главы 1: задняя терраса дома Джейсона, рядом с тренировочным инвентарём."
+    ],
+    "chapterAvailable": 1,
+    "missable": true,
+    "missableUntil": "Терраса дома Джейсона закрывается в конце главы 1",
+    "canDoLater": true,
+    "beforeNextChapter": { "chapter": 1, "group": "recommended" },
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "book-law-and-litigation-in-leonida",
+    "type": "book",
+    "nameRu": "Law and Litigation in Leonida",
+    "nameEn": "Law and Litigation in Leonida",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 9,
+    "region": "Vice-Dale County",
+    "location": "Hamlet, средняя многоэтажка к западу от Mariana’s Cafeteria",
+    "locationSteps": [
+      "Найдите Mariana’s Cafeteria в Hamlet.",
+      "Идите к среднему подъезду многоэтажки сразу к западу.",
+      "Поднимитесь на второй этаж.",
+      "Взламывайте левую квартиру.",
+      "Сразу за дверью на столе слева лежит журнал."
+    ],
+    "chapterAvailable": 1,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-two-pricks-in-the-bush",
+    "type": "book",
+    "nameRu": "Two Pricks in the Bush",
+    "nameEn": "Two Pricks in the Bush",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 10,
+    "region": "Mariana County",
+    "location": "Capri; копия главы 3 — квартира Bayside у телевизора",
+    "locationSteps": [
+      "В Capri найдите дом на северо-западной дороге.",
+      "Поднимитесь по лестнице и сверните в спальню справа.",
+      "Журнал на кровати. Жильцы обычно атакуют — можно нейтрализовать и обыскать дом.",
+      "Копия в Bayside после главы 3 недоступна: стол перед телевизором."
+    ],
+    "chapterAvailable": 1,
+    "missable": true,
+    "missableUntil": "Квартира Bayside закрывается в конце главы 3",
+    "canDoLater": true,
+    "beforeNextChapter": { "chapter": 3, "group": "recommended" },
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "book-driveshaft",
+    "type": "book",
+    "nameRu": "Driveshaft",
+    "nameEn": "Driveshaft",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 11,
+    "region": "Vice City",
+    "location": "Xero Food Mart — Southside",
+    "locationSteps": ["Southside, Xero Food Mart, журнальная стойка рядом с PÊCHE."],
+    "chapterAvailable": 3,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-peche",
+    "type": "book",
+    "nameRu": "PÊCHE",
+    "nameEn": "PÊCHE",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 12,
+    "region": "Vice City",
+    "location": "Xero Food Mart — Southside",
+    "locationSteps": ["Та же стойка Xero Food Mart в Southside."],
+    "chapterAvailable": 3,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-high-rollerz",
+    "type": "book",
+    "nameRu": "High Rollerz",
+    "nameEn": "High Rollerz",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 13,
+    "region": "Vice City",
+    "location": "Tequesta Retreat, беседка на северном мысу",
+    "locationSteps": [
+      "Дойдите до северного конца Tequesta Retreat.",
+      "Журнал на столе под беседкой у здания.",
+      "Рядом лежит коллекционная карточка."
+    ],
+    "chapterAvailable": 3,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-passion-bc",
+    "type": "book",
+    "nameRu": "Passion B.C.",
+    "nameEn": "Passion B.C.",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 14,
+    "region": "Vice City",
+    "location": "Little Cuba, мотель к востоку от Fast Cash; копия главы 3 — ванна в Bayside",
+    "locationSteps": [
+      "Найдите ломбард Fast Cash в Little Cuba.",
+      "Мотель сразу к востоку, второй этаж, спальня, стол.",
+      "Копия у ванны в квартире Bayside закрывается в конце главы 3."
+    ],
+    "chapterAvailable": 3,
+    "missable": true,
+    "missableUntil": "Квартира Bayside закрывается в конце главы 3",
+    "canDoLater": true,
+    "beforeNextChapter": { "chapter": 3, "group": "recommended" },
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "book-ratface",
+    "type": "book",
+    "nameRu": "Ratface",
+    "nameEn": "Ratface",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 15,
+    "region": "Vice City",
+    "location": "Ron Stop’n’Snack — Little Cuba",
+    "locationSteps": ["Little Cuba, Ron Stop’n’Snack, журнальная стойка."],
+    "chapterAvailable": 3,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-ashes-of-glory",
+    "type": "book",
+    "nameRu": "Ashes of Glory",
+    "nameEn": "Ashes of Glory",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 16,
+    "region": "Vice City",
+    "location": "La Perle, дом к северу от квартиры Тайрона; домашняя копия главы 1 — стол у кровати Джейсона",
+    "locationSteps": [
+      "От квартиры Тайрона в La Perle идите к дому севернее.",
+      "Журнал на кухонном столе; в доме также есть карточка.",
+      "Копия главы 1: прикроватный стол в доме Key Lento."
+    ],
+    "chapterAvailable": 1,
+    "missable": true,
+    "missableUntil": "Дом Джейсона закрывается в конце главы 1",
+    "canDoLater": true,
+    "beforeNextChapter": { "chapter": 1, "group": "recommended" },
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "book-lights-camera-affirmative-action",
+    "type": "book",
+    "nameRu": "Lights, Camera, Affirmative Action",
+    "nameEn": "Lights, Camera, Affirmative Action",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 17,
+    "region": "Vice City",
+    "location": "Stockyard, здание между Lot6 и Stockyard Speedshop Rentals",
+    "locationSteps": [
+      "Stockyard: найдите Lot6 bar и Stockyard Speedshop Rentals.",
+      "Здание между ними, центральный офис, стол."
+    ],
+    "chapterAvailable": 3,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-children-of-wizard-wang",
+    "type": "book",
+    "nameRu": "Children of Wizard Wang",
+    "nameEn": "Children of Wizard Wang",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 18,
+    "region": "Vice City",
+    "location": "Dr Froogal, Stockyard; копия главы 2 — кафетерий Starlet Motel",
+    "locationSteps": [
+      "Stockyard, магазин одежды Dr Froogal, дальний стол в глубине.",
+      "Копия Wizard Wang в кафетерии Starlet Motel закрывается после Checking Out."
+    ],
+    "chapterAvailable": 2,
+    "missable": true,
+    "missableUntil": "Кафетерий Starlet Motel закрывается в конце главы 2",
+    "canDoLater": true,
+    "beforeNextChapter": { "chapter": 2, "group": "recommended" },
+    "conflicts": "Leonipedia называет мотельную копию Wizard Wang; PowerPyx даёт мировое название Children of Wizard Wang. Это один титул с разными формулировками, либо связанные издания — в игре сверяйте по обложке.",
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "book-lethal-by-design",
+    "type": "book",
+    "nameRu": "Lethal By Design",
+    "nameEn": "Lethal By Design",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 19,
+    "region": "Vice Beach",
+    "location": "Ocean Beach, квадратная многоэтажка у парка; домашняя копия — гостиный стол дома Джейсона",
+    "locationSteps": [
+      "Ocean Beach: квадратный дом на северной стороне парка, юго-западнее WHS — Ocean Beach.",
+      "Третий этаж, северо-восточная квартира, спальня.",
+      "Копия главы 1: стол в гостиной дома Key Lento."
+    ],
+    "chapterAvailable": 1,
+    "missable": true,
+    "missableUntil": "Дом Джейсона закрывается в конце главы 1",
+    "canDoLater": true,
+    "beforeNextChapter": { "chapter": 1, "group": "recommended" },
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "book-endowed",
+    "type": "book",
+    "nameRu": "Endowed",
+    "nameEn": "Endowed",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 20,
+    "region": "Vice Beach",
+    "location": "Leaf Links, самый северный дом, диван у бассейна",
+    "locationSteps": [
+      "Leaf Links: самый северный особняк.",
+      "Зайдите во внутренний двор к бассейну.",
+      "Журнал на диване. Обычно дежурит один охранник — можно быстро схватить и уйти."
+    ],
+    "chapterAvailable": 3,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-help-me-help-you-help-me",
+    "type": "book",
+    "nameRu": "Help Me Help You Help Me",
+    "nameEn": "Help Me Help You Help Me",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 21,
+    "region": "Leonard County",
+    "location": "Belville, дом сразу справа от дома Энди; копия главы 2 — ресепшен Starlet Motel",
+    "locationSteps": [
+      "Belville: Peewees, дом Энди, соседний дом справа.",
+      "Гостиная.",
+      "Копия на ресепшене Starlet Motel закрывается после Checking Out."
+    ],
+    "chapterAvailable": 2,
+    "missable": true,
+    "missableUntil": "Ресепшен Starlet Motel закрывается в конце главы 2",
+    "canDoLater": true,
+    "beforeNextChapter": { "chapter": 2, "group": "recommended" },
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "book-the-johnsons",
+    "type": "book",
+    "nameRu": "The Johnsons",
+    "nameEn": "The Johnsons",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 22,
+    "region": "Kelly County",
+    "location": "Alpha Convenience Store — Gellhorn",
+    "locationSteps": ["Gellhorn, Alpha Convenience Store, журнальная стойка."],
+    "chapterAvailable": 2,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-1159",
+    "type": "book",
+    "nameRu": "11:59",
+    "nameEn": "11:59",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 23,
+    "region": "Kelly County",
+    "location": "Eager Beaver Express — Port Gellhorn",
+    "locationSteps": ["Port Gellhorn, Eager Beaver Express, стойка рядом с Foiled."],
+    "chapterAvailable": 2,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-foiled",
+    "type": "book",
+    "nameRu": "Foiled",
+    "nameEn": "Foiled",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 24,
+    "region": "Kelly County",
+    "location": "Eager Beaver Express — Port Gellhorn",
+    "locationSteps": ["Та же стойка Eager Beaver Express."],
+    "chapterAvailable": 2,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-manly-gaze",
+    "type": "book",
+    "nameRu": "Manly Gaze",
+    "nameEn": "Manly Gaze",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 25,
+    "region": "Kelly County",
+    "location": "Farmer Scrumpy’s Apple Orchard, Manifest Canyon",
+    "locationSteps": [
+      "Manifest Canyon: яблоневый сад Farmer Scrumpy.",
+      "Сзади главного здания заберитесь на трактор к открытой двери.",
+      "В комнате журнал на бочке; там же коллекционная карточка."
+    ],
+    "chapterAvailable": 2,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-the-cowboys-prayer",
+    "type": "book",
+    "nameRu": "The Cowboy’s Prayer is to Die Young",
+    "nameEn": "The Cowboy’s Prayer is to Die Young",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 26,
+    "region": "Lummox County",
+    "location": "Jacob’s Tavern — Millport",
+    "locationSteps": ["Millport, Jacob’s Tavern, стол в зале."],
+    "chapterAvailable": 2,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "book-trigger-happy",
+    "type": "book",
+    "nameRu": "Trigger Happy",
+    "nameEn": "Trigger Happy",
+    "category": "Журналы и книги",
+    "collectionId": "magazines-books-comics",
+    "collectionNumber": 27,
+    "region": "Lummox County",
+    "location": "Лесозаготовка к северу от Millport",
+    "locationSteps": [
+      "К северу от Millport найдите лесной лагерь.",
+      "Небольшой строительный офис, журнал на прилавке."
+    ],
+    "chapterAvailable": 2,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", "checkedAt": "2026-12-05" }]
+  }
+]

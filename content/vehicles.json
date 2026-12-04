@@ -1,0 +1,102 @@
+[
+  {
+    "id": "vehicle-jason-ganado",
+    "type": "vehicle",
+    "nameRu": "Ganado Джейсона",
+    "nameEn": "Jason's Ganado",
+    "category": "Транспорт",
+    "summaryRu": "Личная машина Джейсона в главе 1. Чинится в Just A Scratch. Game Rant пишет, что после Tourist Trap машина и тайник дома недоступны; Gameblog это оспаривает.",
+    "chapterAvailable": 1,
+    "missable": true,
+    "missableUntil": "Tourist Trap",
+    "beforeNextChapter": { "chapter": 1, "group": "unconfirmed" },
+    "conflicts": "Game Rant: машина пропадает с домом. Gameblog: часть тайника под домом можно забрать позже. PowerPyx говорит только о потере дома.",
+    "sources": [{ "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "vehicle-blue-banshee",
+    "type": "vehicle",
+    "nameRu": "Синий Banshee",
+    "nameEn": "Blue Banshee",
+    "category": "Транспорт",
+    "summaryRu": "Конкретный синий Banshee в южном автосалоне Vice City. Для трофея Capital Offense выбейте витрину после Key Cloner. Отсылка к GTA III.",
+    "chapterAvailable": 3,
+    "location": "Автосалон на юге Vice City",
+    "repeatable": false,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "vehicle-rhino",
+    "type": "vehicle",
+    "nameRu": "Rhino",
+    "nameEn": "Rhino",
+    "category": "Транспорт",
+    "summaryRu": "Танк на Mile Zero Air Station, юго-запад карты, южная часть базы. Для Challenging Tank сядьте и постреляйте.",
+    "region": "Mariana County",
+    "location": "Mile Zero Air Station",
+    "repeatable": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "vehicle-vcia-airliner",
+    "type": "vehicle",
+    "nameRu": "Пассажирский лайнер VCIA",
+    "nameEn": "VCIA airliner",
+    "category": "Транспорт",
+    "summaryRu": "Самолёт у телетрапа E3/E4, не стоящий на полосе. Кокпит наверху, вытолкайте назад на полосу и улетите на 1 км.",
+    "location": "VCIA, телетрапы E3/E4",
+    "repeatable": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "vehicle-zorrusso",
+    "type": "vehicle",
+    "nameRu": "Zorrusso / Zorruso",
+    "nameEn": "Zorrusso",
+    "category": "Транспорт",
+    "summaryRu": "Спорткар сюжетного угона для Рэнди. PC Gamer пишет Zorruso, PowerPyx — Zorrusso. Угон открывает Key Cloner.",
+    "chapterAvailable": 3,
+    "conflicts": "Расхождение в одной букве названия между PC Gamer и PowerPyx.",
+    "sources": [
+      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "vehicle-base-models",
+    "type": "vehicle",
+    "nameRu": "Базовые модели (277)",
+    "nameEn": "Base models (277)",
+    "category": "Транспорт",
+    "summaryRu": "Для 100% просканируйте любые 200 из 277. Всего в запуске 557 машин: 277 баз и 280 standout. Standout в это требование не входят.",
+    "totalCount": 277,
+    "requiredFor100": true,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "vehicle-standout",
+    "type": "vehicle",
+    "nameRu": "Standout (280)",
+    "nameEn": "Standout vehicles (280)",
+    "category": "Транспорт",
+    "summaryRu": "Уникальные машины в фиксированных точках. 19 Ultra-Luxe, 16 Street Racer, 30 Leonida Man и другие подкатегории. Для 100% не обязательны.",
+    "totalCount": 280,
+    "requiredFor100": false,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "vehicle-wyman-dominator",
+    "type": "vehicle",
+    "nameRu": "Dominator Ваймана",
+    "nameEn": "Wyman's Dominator",
+    "category": "Транспорт",
+    "summaryRu": "Помощь соседу на парковке Starlet Motel до Checking Out. Beebom; GamesRadar не считает потерю контента в конце главы 2.",
+    "chapterAvailable": 2,
+    "missable": true,
+    "beforeNextChapter": { "chapter": 2, "group": "unconfirmed" },
+    "location": "Парковка Starlet Motel",
+    "sources": [{ "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }]
+  }
+]

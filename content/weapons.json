@@ -1,0 +1,132 @@
+[
+  {
+    "id": "weapon-donnies-hl-38",
+    "type": "weapon",
+    "nameRu": "H&L .38 Донни",
+    "nameEn": "Donnie's H&L .38",
+    "category": "Оружие",
+    "summaryRu": "Уникальный револьвер в багажнике машины Донни во время Don Gone. После главы 1 точка закрывается. Не нужен для 100%.",
+    "chapterAvailable": 1,
+    "missable": true,
+    "missableUntil": "Миссия Don Gone / конец главы 1",
+    "repeatable": false,
+    "beforeNextChapter": { "chapter": 1, "group": "missable" },
+    "location": "Багажник машины Донни",
+    "locationSteps": [
+      "Во время Don Gone подойдите к машине Донни до уничтожения.",
+      "Откройте багажник: внутри уникальный H&L .38."
+    ],
+    "sources": [{ "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "weapon-gutterball-moreland-850",
+    "type": "weapon",
+    "nameRu": "Gutterball Moreland 850",
+    "nameEn": "Gutterball Moreland 850",
+    "category": "Оружие",
+    "summaryRu": "Уникальный дробовик. Точка Kingpin Bowling — стол в северо-восточном углу, золотая иконка. Beebom также ставит дробовик на кровать Starlet Motel перед Checking Out; GamesRadar с этим не согласен как с потерей контента.",
+    "chapterAvailable": 2,
+    "missable": true,
+    "missableUntil": "Номер мотеля закрывается после Checking Out; дробовик на боулинге респавнится с ограблением",
+    "repeatable": true,
+    "beforeNextChapter": { "chapter": 2, "group": "recommended" },
+    "location": "Kingpin Bowling, Port Gellhorn; возможно кровать Starlet Motel",
+    "locationSteps": [
+      "На боулинге найдите золотую иконку на столе в северо-восточном углу зала.",
+      "Перед выселением проверьте кровать в номере Starlet Motel — Beebom называет тот же вариант.",
+      "Если не взяли на миссии, дождитесь респавна ограбления боулинга."
+    ],
+    "conflicts": "Beebom — дробовик на кровати мотеля; PowerPyx описывает Gutterball на боулинге и говорит, что трофей не пропускается из-за респавна.",
+    "sources": [
+      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" },
+      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-killtelligence-sm-69",
+    "type": "weapon",
+    "nameRu": "Killtelligence SM-69",
+    "nameEn": "Killtelligence SM-69",
+    "category": "Оружие",
+    "summaryRu": "Охотничья винтовка Брета после Veteran Hunted. Забирается из оружейного шкафа Ammu-Nation. Нужна для чистых выстрелов по Target Decks.",
+    "chapterAvailable": 2,
+    "characterRequired": "Jason",
+    "repeatable": true,
+    "canDoLater": true,
+    "location": "Оружейный шкаф Ammu-Nation после квеста Брета",
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "weapon-snap-gun",
+    "type": "weapon",
+    "nameRu": "Snap Gun",
+    "nameEn": "Snap Gun",
+    "category": "Снаряжение",
+    "summaryRu": "Тихий отмыкатель сигнализированных дверей. Выдаётся в Yasmani's Jewelry Jobs и остаётся в инвентаре без экипировки.",
+    "chapterAvailable": 3,
+    "repeatable": false,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "weapon-dye-pack-jammer",
+    "type": "weapon",
+    "nameRu": "Dye Pack Jammer",
+    "nameEn": "Dye Pack Jammer",
+    "category": "Снаряжение",
+    "summaryRu": "Глушилка краски для маркированных купюр. Открывается в Credit Check. Без неё нельзя сбывать деньги банков и Payday Loans.",
+    "chapterAvailable": 3,
+    "repeatable": false,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "weapon-key-cloner",
+    "type": "weapon",
+    "nameRu": "Key Cloner",
+    "nameEn": "Key Cloner",
+    "category": "Снаряжение",
+    "summaryRu": "Клонер ключей спорткаров. Открывается в Steal the Zorrusso / Clonin’ Keys. Нужен для списка Рэнди и трофея Capital Offense.",
+    "chapterAvailable": 3,
+    "repeatable": false,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "weapon-category-guns",
+    "type": "weapon",
+    "nameRu": "Стволы (53)",
+    "nameEn": "Guns (53)",
+    "category": "Оружие",
+    "summaryRu": "53 базовых ствола Progress Database. Для 100% считаются вместе с ближним боем и взрывчаткой: 50 из 66. Покупайте в Expanded Ammu-Nation или подбирайте с врагов. 130 вариантов — отдельная категория и в 66 не входят.",
+    "totalCount": 53,
+    "requiredFor100": true,
+    "repeatable": true,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "weapon-category-melee",
+    "type": "weapon",
+    "nameRu": "Ближний бой (9)",
+    "nameEn": "Melee (9)",
+    "category": "Оружие",
+    "summaryRu": "9 единиц ближнего боя в базе Progress. Входят в требование 50/66.",
+    "totalCount": 9,
+    "requiredFor100": true,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/", "checkedAt": "2026-12-05" }]
+  },
+  {
+    "id": "weapon-category-explosives",
+    "type": "weapon",
+    "nameRu": "Взрывчатка (4)",
+    "nameEn": "Explosives (4)",
+    "category": "Оружие",
+    "summaryRu": "4 базовых взрывчатки, включая то, что продаётся в расширенных Ammu-Nation (гранатомёты и РПГ). Sticky bombs удобны для сейфов и инкассаторов.",
+    "totalCount": 4,
+    "requiredFor100": true,
+    "canDoLater": true,
+    "sources": [{ "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/", "checkedAt": "2026-12-05" }]
+  }
+]
