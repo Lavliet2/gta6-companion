@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T01:41:14.133Z",
+  "updatedAt": "2026-12-05T02:40:51.124Z",
   "players": {
     "lavliet": {
       "player": {
@@ -13,7 +13,7 @@
           "hideCompletedBeforeNext": false,
           "cardView": "grid"
         },
-        "createdAt": "2026-12-04T23:26:32.478Z"
+        "createdAt": "2026-12-05T02:35:22.309Z"
       },
       "progress": {
         "minigame-street-trash-iii": {
@@ -173,9 +173,15 @@
           "hideCompletedBeforeNext": false,
           "cardView": "grid"
         },
-        "createdAt": "2026-12-04T23:26:32.478Z"
+        "createdAt": "2026-12-05T02:35:22.310Z"
       },
-      "progress": {},
+      "progress": {
+        "mission-pipework": {
+          "contentId": "mission-pipework",
+          "completed": true,
+          "completedAt": "2026-12-05T02:40:51.116Z"
+        }
+      },
       "favorites": [],
       "notes": {}
     }
