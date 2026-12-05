@@ -41,7 +41,7 @@ export async function loadMapPois(): Promise<MapPoi[]> {
     let lastError: unknown;
     for (const url of urls) {
       try {
-        const response = await fetch(url);
+        const response = await fetch(url, { cache: 'force-cache' });
         if (!response.ok) continue;
         const data = (await response.json()) as MapPoi[];
         if (Array.isArray(data) && data.length) {
@@ -59,6 +59,10 @@ export async function loadMapPois(): Promise<MapPoi[]> {
   } finally {
     pending = null;
   }
+}
+
+export function warmMapData() {
+  void loadMapPois().catch(() => undefined);
 }
 
 export function poiPhoto(poi: MapPoi): string | null {

@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T01:41:14.133Z",
+  "updatedAt": "2026-12-05T02:24:59.595Z",
   "players": {
     "lavliet": {
       "player": {
         "id": "lavliet",
         "name": "Lavliet",
         "avatar": "/images/avatars/lavliet.svg",
-        "currentChapter": 1,
+        "currentChapter": 2,
         "settings": {
           "spoilerMode": "safe",
           "hideCompletedBeforeNext": false,
@@ -16,10 +16,20 @@
         "createdAt": "2026-12-04T23:26:32.478Z"
       },
       "progress": {
+        "card-vice-city-flamingos-7-angel-cienfuegos-silver": {
+          "contentId": "card-vice-city-flamingos-7-angel-cienfuegos-silver",
+          "completed": true,
+          "completedAt": "2026-12-05T01:46:59.858Z"
+        },
         "minigame-street-trash-iii": {
           "contentId": "minigame-street-trash-iii",
           "completed": true,
           "completedAt": "2026-12-05T00:44:53.026Z"
+        },
+        "mission-ambulance-chaser": {
+          "contentId": "mission-ambulance-chaser",
+          "completed": true,
+          "completedAt": "2026-12-05T02:24:30.744Z"
         },
         "mission-buck-me": {
           "contentId": "mission-buck-me",
@@ -31,10 +41,25 @@
           "completed": true,
           "completedAt": "2026-12-05T00:41:50.433Z"
         },
+        "mission-clear-skies": {
+          "contentId": "mission-clear-skies",
+          "completed": true,
+          "completedAt": "2026-12-05T01:55:24.546Z"
+        },
+        "mission-coming-home": {
+          "contentId": "mission-coming-home",
+          "completed": true,
+          "completedAt": "2026-12-05T01:54:38.478Z"
+        },
         "mission-day-release": {
           "contentId": "mission-day-release",
           "completed": true,
           "completedAt": "2026-12-04T23:39:13.960Z"
+        },
+        "mission-discharge-time": {
+          "contentId": "mission-discharge-time",
+          "completed": true,
+          "completedAt": "2026-12-05T01:58:13.899Z"
         },
         "mission-don-gone": {
           "contentId": "mission-don-gone",
@@ -56,10 +81,25 @@
           "completed": true,
           "completedAt": "2026-12-04T23:34:18.301Z"
         },
+        "mission-girls-trip": {
+          "contentId": "mission-girls-trip",
+          "completed": true,
+          "completedAt": "2026-12-05T02:24:59.594Z"
+        },
         "mission-gone-fishing": {
           "contentId": "mission-gone-fishing",
           "completed": true,
           "completedAt": "2026-12-04T23:33:59.813Z"
+        },
+        "mission-hey-arnold": {
+          "contentId": "mission-hey-arnold",
+          "completed": true,
+          "completedAt": "2026-12-05T01:54:30.976Z"
+        },
+        "mission-home-sweet-home": {
+          "contentId": "mission-home-sweet-home",
+          "completed": true,
+          "completedAt": "2026-12-05T01:46:14.736Z"
         },
         "mission-island-dreams": {
           "contentId": "mission-island-dreams",
@@ -70,6 +110,11 @@
           "contentId": "mission-just-a-scratch",
           "completed": true,
           "completedAt": "2026-12-04T23:34:30.683Z"
+        },
+        "mission-just-moved-in": {
+          "contentId": "mission-just-moved-in",
+          "completed": true,
+          "completedAt": "2026-12-05T02:24:50.068Z"
         },
         "mission-lab-fees": {
           "contentId": "mission-lab-fees",
@@ -86,10 +131,30 @@
           "completed": true,
           "completedAt": "2026-12-04T23:33:48.886Z"
         },
+        "mission-recalibration": {
+          "contentId": "mission-recalibration",
+          "completed": true,
+          "completedAt": "2026-12-05T01:57:47.039Z"
+        },
+        "mission-swamped": {
+          "contentId": "mission-swamped",
+          "completed": true,
+          "completedAt": "2026-12-05T01:55:36.244Z"
+        },
+        "mission-tourist-trap": {
+          "contentId": "mission-tourist-trap",
+          "completed": true,
+          "completedAt": "2026-12-05T01:45:50.221Z"
+        },
         "mission-unwanted-attention": {
           "contentId": "mission-unwanted-attention",
           "completed": true,
           "completedAt": "2026-12-04T23:35:01.606Z"
+        },
+        "mission-what-s-in-the-bag": {
+          "contentId": "mission-what-s-in-the-bag",
+          "completed": true,
+          "completedAt": "2026-12-05T02:23:06.538Z"
         },
         "side-buy-flowers": {
           "contentId": "side-buy-flowers",
@@ -155,6 +220,16 @@
           "contentId": "stranger-kenton-dives",
           "completed": true,
           "completedAt": "2026-12-05T00:46:22.459Z"
+        },
+        "vehicle-jason-ganado": {
+          "contentId": "vehicle-jason-ganado",
+          "completed": true,
+          "completedAt": "2026-12-05T02:11:12.659Z"
+        },
+        "weapon-donnies-hl-38": {
+          "contentId": "weapon-donnies-hl-38",
+          "completed": true,
+          "completedAt": "2026-12-05T01:42:05.995Z"
         }
       },
       "favorites": [

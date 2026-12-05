@@ -100,6 +100,7 @@ export interface ContentItem {
   nameRu: string;
   nameEn: string;
   category: string;
+  summaryEn?: string;
   summaryRu?: string;
   collectionId?: string;
   collectionNumber?: number;

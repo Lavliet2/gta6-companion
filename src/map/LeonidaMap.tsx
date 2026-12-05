@@ -4,9 +4,11 @@ import { Link, useSearchParams } from 'react-router-dom';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { ContentItem } from '@shared/types';
+import { translateCategory, translatePoiName, translatePoiText, needsCompanionTranslation } from '@shared/map-i18n';
 import { isDone } from '../lib';
 import { useActive } from '../state';
-import { ProgressCheckbox } from '../ui';
+import { useUiPref } from '../prefs';
+import { HideFoundSwitch, ProgressCheckbox, SourceThenTranslation } from '../ui';
 import {
   MAP_ASSET_BASE,
   MAP_LAYERS,
@@ -27,12 +29,13 @@ const WORLD: L.LatLngBoundsExpression = [
   [-1024, 1024]
 ];
 
-function ResizeFix() {
+function ResizeFix({ active }: { active: boolean }) {
   const map = useMap();
   useEffect(() => {
-    const id = window.setTimeout(() => map.invalidateSize(), 80);
+    if (!active) return;
+    const id = window.setTimeout(() => map.invalidateSize(), 40);
     return () => window.clearTimeout(id);
-  }, [map]);
+  }, [map, active]);
   return null;
 }
 
@@ -56,11 +59,11 @@ function FlyTo({ poi, cluster }: { poi: MapPoi | null; cluster: MapPoi[] }) {
   const key = `${poi?.id || ''}:${cluster.map((p) => p.id).join(',')}`;
   useEffect(() => {
     if (poi) {
-      map.flyTo([-poi.y, poi.x], 5, { duration: 0.8 });
+      map.flyTo([-poi.y, poi.x], 5, { duration: 0.35 });
       return;
     }
     if (cluster.length === 1) {
-      map.flyTo([-cluster[0].y, cluster[0].x], 5, { duration: 0.6 });
+      map.flyTo([-cluster[0].y, cluster[0].x], 5, { duration: 0.3 });
       return;
     }
     if (cluster.length > 1 && cluster.length <= 24) {
@@ -81,6 +84,7 @@ function FlyTo({ poi, cluster }: { poi: MapPoi | null; cluster: MapPoi[] }) {
 export function LeonidaMap({
   items,
   embedded = false,
+  active: shown = true,
   focusId: focusProp,
   initialQuery,
   initialLayers,
@@ -88,6 +92,7 @@ export function LeonidaMap({
 }: {
   items: ContentItem[];
   embedded?: boolean;
+  active?: boolean;
   focusId?: string;
   initialQuery?: string;
   initialLayers?: MapLayerId[];
@@ -98,7 +103,7 @@ export function LeonidaMap({
   const [pois, setPois] = useState<MapPoi[]>([]);
   const [error, setError] = useState('');
   const [night, setNight] = useState(true);
-  const [hideFound, setHideFound] = useState(false);
+  const [hideFound] = useUiPref('hideFound');
   const [query, setQuery] = useState(initialQuery || (!embedded ? params.get('q') || '' : ''));
   const [layers, setLayers] = useState<MapLayerId[]>(initialLayers || ['card', 'magazine', 'weapon']);
   const focusId = focusProp || (!embedded ? params.get('focus') || params.get('id') || undefined : undefined);
@@ -108,6 +113,13 @@ export function LeonidaMap({
       .then(setPois)
       .catch((err: unknown) => setError(err instanceof Error ? err.message : 'Карта не загрузилась'));
   }, []);
+
+  const layerKey = initialLayers?.join(',') ?? '';
+  useEffect(() => {
+    if (!shown) return;
+    if (typeof initialQuery === 'string') setQuery(initialQuery);
+    if (layerKey) setLayers(layerKey.split(',') as MapLayerId[]);
+  }, [shown, initialQuery, layerKey]);
 
   const focus = useMemo(() => pois.find((poi) => poi.id === focusId) || null, [pois, focusId]);
   const focusLayer = focus ? poiLayer(focus) : null;
@@ -178,9 +190,7 @@ export function LeonidaMap({
         <button type="button" className="chip" onClick={() => setNight((v) => !v)}>
           {night ? 'День' : 'Ночь'}
         </button>
-        <button type="button" className={`chip ${hideFound ? 'on' : ''}`} onClick={() => setHideFound((v) => !v)}>
-          {hideFound ? 'Найденные скрыты' : 'Найденные видны'}
-        </button>
+        <HideFoundSwitch />
       </div>
       <div className="leonida-layers">
         {MAP_LAYERS.map((layer) => (
@@ -201,37 +211,40 @@ export function LeonidaMap({
         {filtered.length > MARKER_CAP ? ' · сузьте слой или поиск, чтобы увидеть остальные' : ''}
       </p>
       <div className="leonida-map">
-        {pois.length === 0 ? (
-          <div className="leonida-loading">Загрузка Леониды…</div>
-        ) : (
-          <MapContainer
-            crs={L.CRS.Simple}
-            center={[-480, 420]}
-            zoom={2}
-            minZoom={0}
-            maxZoom={7}
-            maxBounds={WORLD}
-            maxBoundsViscosity={0.8}
-            attributionControl
-            style={{ height: '100%', width: '100%', background: '#0b1020' }}
-          >
-            <TileLayer
-              key={night ? 'night' : 'day'}
-              url={night ? NIGHT_TILES : DAY_TILES}
-              tileSize={256}
-              noWrap
-              maxNativeZoom={5}
-              attribution='Карта: <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noreferrer">Open GTA 6 Map</a> (CC BY 4.0)'
-            />
-            <ResizeFix />
-            <FitLand skip={Boolean(focus) || query.trim().length > 0} />
-            <FlyTo poi={focus} cluster={query.trim() ? visible : []} />
-            {visible.map((poi) => {
+        <MapContainer
+          crs={L.CRS.Simple}
+          center={[-480, 420]}
+          zoom={2}
+          minZoom={0}
+          maxZoom={7}
+          maxBounds={WORLD}
+          maxBoundsViscosity={0.8}
+          preferCanvas
+          attributionControl
+          style={{ height: '100%', width: '100%', background: '#0b1020' }}
+        >
+          <TileLayer
+            key={night ? 'night' : 'day'}
+            url={night ? NIGHT_TILES : DAY_TILES}
+            tileSize={256}
+            noWrap
+            maxNativeZoom={5}
+            keepBuffer={6}
+            updateWhenZooming={false}
+            crossOrigin="anonymous"
+            attribution='Карта: <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noreferrer">Open GTA 6 Map</a> (CC BY 4.0)'
+          />
+          <ResizeFix active={shown} />
+          <FitLand skip={Boolean(focus) || query.trim().length > 0} />
+          <FlyTo poi={focus} cluster={query.trim() ? visible : []} />
+          {visible.map((poi) => {
               const color = poiColor(poi);
               const photo = poiPhoto(poi);
               const progressId = progressIdFor.get(poi.id);
               const match = items.find((item) => item.id === progressId);
               const found = Boolean(progressId && isDone(active, progressId));
+              const nameRu = translatePoiName(poi.name, poi.type);
+              const typeRu = translateCategory(poi.type) || poi.type;
               return (
                 <CircleMarker
                   key={poi.id}
@@ -247,13 +260,16 @@ export function LeonidaMap({
                 >
                   <Popup maxWidth={280}>
                     {photo && <img className="map-photo" src={photo} alt="" />}
-                    <b>{poi.name}</b>
+                    <b>{nameRu}</b>
+                    {needsCompanionTranslation(poi.name, nameRu) && <p className="meta">{poi.name}</p>}
                     <p className="meta">
-                      {poi.type}
+                      {typeRu}
                       {poi.area ? ` · ${poi.area}` : ''}
                       {found ? ' · найдено' : ''}
                     </p>
-                    {poi.description && <p>{poi.description}</p>}
+                    {poi.description && (
+                      <SourceThenTranslation en={poi.description} ru={translatePoiText(poi.description)} />
+                    )}
                     <div className="map-popup-actions">
                       {progressId && <ProgressCheckbox id={progressId} />}
                       {match && (
@@ -270,8 +286,8 @@ export function LeonidaMap({
                 </CircleMarker>
               );
             })}
-          </MapContainer>
-        )}
+        </MapContainer>
+        {pois.length === 0 && !error && <div className="leonida-loading">Загрузка точек…</div>}
       </div>
     </div>
   );
