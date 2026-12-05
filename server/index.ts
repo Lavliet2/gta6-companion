@@ -16,7 +16,7 @@ import {
   setProgress,
   updatePlayer
 } from './database.ts';
-import { contentIndex } from './content.ts';
+import { contentIndex, getMapLocations, hydrateMapWorld } from './content.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 3000);
@@ -165,12 +165,38 @@ app.get('/api/compare', (_req, res) => {
   });
 });
 
+app.get('/api/map/locations', async (_req, res) => {
+  try {
+    const data = await getMapLocations();
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.json(data);
+  } catch {
+    res.status(502).json({ error: 'Карта временно недоступна' });
+  }
+});
+
 const distDir = path.resolve(__dirname, '../dist');
 if (fs.existsSync(distDir)) {
-  app.use(express.static(distDir));
+  app.use(
+    express.static(distDir, {
+      setHeaders(res, filePath) {
+        if (filePath.endsWith('.html')) {
+          res.setHeader('Cache-Control', 'no-store');
+        }
+      }
+    })
+  );
   app.get('/{*splat}', (_req, res) => {
+    res.setHeader('Cache-Control', 'no-store');
     res.sendFile(path.join(distDir, 'index.html'));
   });
+}
+
+try {
+  const added = await hydrateMapWorld();
+  console.log(`Open GTA 6 Map world items: +${added}`);
+} catch (error) {
+  console.warn('Open GTA 6 Map world hydrate failed', error);
 }
 
 app.listen(PORT, HOST, () => {

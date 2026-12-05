@@ -1,0 +1,518 @@
+[
+  {
+    "id": "weapon-montys-1922",
+    "type": "weapon",
+    "nameRu": "Monty's 1922 Pistol",
+    "nameEn": "Monty's 1922 Pistol",
+    "category": "Уникальное оружие",
+    "summaryRu": "Именной пистолет Монти в миссии The Missing Link. PowerPyx: падает на пол после нокаута. Beebom и Vice: заберите до выхода из фотокомнаты, иначе потеряете. Не нужен для 100%.",
+    "whyHuntRu": "Пропускаемый именной пистолет главы 3. Миссии нельзя переиграть.",
+    "huntPriority": "must",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "missable", "one-of-kind", "unique-look"],
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "characterRequired": "Lucia",
+    "missable": true,
+    "missableUntil": "The Missing Link — до выхода из фотокомнаты",
+    "repeatable": false,
+    "beforeNextChapter": { "chapter": 3, "group": "missable" },
+    "location": "Фотокомната Pollia Negra, миссия The Missing Link",
+    "locationSteps": [
+      "После сцены с фото нокаутируйте Монти в ближнем бою.",
+      "Побейте первого врага и вернитесь в комнату, где была Андреа.",
+      "Поднимите пистолет с пола до того, как уйдёте дальше по миссии."
+    ],
+    "conflicts": "GTA Top пишет Monty's 1992; PowerPyx в карточке персонажа — Monty's 1922. Три Duke Arms 1922 в Moreau — другие пистолеты.",
+    "relatedIds": ["weapon-donnies-hl-38"],
+    "sources": [
+      { "name": "PowerPyx — Monty", "url": "https://www.powerpyx.com/gta-6-monty-monterossa-character/", "checkedAt": "2026-12-05" },
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-gils-kalinga",
+    "type": "weapon",
+    "nameRu": "Gil's Kalinga .50",
+    "nameEn": "Gil's Kalinga .50",
+    "category": "Уникальное оружие",
+    "summaryRu": "Именной .50 в учебном сейфе миссии Safe Word на базе Рауля. Beebom и Vice: если уйти с полигона, не открыв сейф, пистолет пропадает.",
+    "whyHuntRu": "Пропускаемый именной .50 главы 3. Не путать с Black Eagle Import Kalinga со склада в Balsero.",
+    "huntPriority": "must",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "missable", "one-of-kind"],
+    "chapterAvailable": 3,
+    "spoilerChapter": 3,
+    "missable": true,
+    "missableUntil": "Safe Word — учебный сейф до ухода с полигона",
+    "repeatable": false,
+    "beforeNextChapter": { "chapter": 3, "group": "missable" },
+    "location": "Учебный сейф на базе Рауля, миссия Safe Word",
+    "locationSteps": [
+      "Во время Safe Word откройте учебный сейф на полигоне.",
+      "Заберите пистолет до ухода с упражнения."
+    ],
+    "conflicts": "Beebom пишет, что в сейфе также около $1,500. Это не тот Kalinga, что в сейфе склада Black Eagle.",
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-franciscos-lmg6",
+    "type": "weapon",
+    "nameRu": "Francisco's LMG-6",
+    "nameEn": "Francisco's LMG-6",
+    "category": "Уникальное оружие",
+    "summaryRu": "Именной пулемёт в финальной перестрелке VCIA Takedown. Vice: подберите до посадки в фургон. PowerPyx: можно взять с земли, пока Джейсон прикрывает Андреа.",
+    "whyHuntRu": "Пропускаемый именной пулемёт главы 4. Что с ним после миссии, гайды не пишут.",
+    "huntPriority": "must",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "missable", "one-of-kind"],
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "characterRequired": "Jason",
+    "missable": true,
+    "missableUntil": "VCIA Takedown — до посадки в фургон",
+    "repeatable": false,
+    "beforeNextChapter": { "chapter": 4, "group": "missable" },
+    "location": "Финальная перестрелка VCIA Takedown",
+    "locationSteps": [
+      "В финальной перестрелке ищите именной LMG на земле.",
+      "Поднимите его до того, как сядете в фургон."
+    ],
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" },
+      { "name": "PowerPyx — трофеи", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-swamp-bait-akulus",
+    "type": "weapon",
+    "nameRu": "Swamp Bait Akulus",
+    "nameEn": "Scorpio Swamp Bait Akulus",
+    "category": "Уникальное оружие",
+    "summaryRu": "Именной револьвер на полу полуразрушенной хижины в болотах Pelican Valley. KeenGamer: доступен с главы 1, нужна лодка.",
+    "whyHuntRu": "Бесплатный именной револьвер рядом со второй винтовкой на тех же мостках.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "unique-look"],
+    "chapterAvailable": 1,
+    "region": "Mariana County",
+    "location": "Хижина на болотах Pelican Valley, юго-западнее Hamlet",
+    "locationSteps": [
+      "На лодке дойдите до охотничьих хижин в болотах юго-западнее Hamlet.",
+      "Револьвер на полу полуразрушенной хижины.",
+      "На мостках между постройками рядом лежит Cruel Huntsman's SM-69."
+    ],
+    "relatedIds": ["weapon-cruel-huntsman-sm69"],
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-cruel-huntsman-sm69",
+    "type": "weapon",
+    "nameRu": "Cruel Huntsman's SM-69",
+    "nameEn": "Shrewsbury Cruel Huntsman's SM-69",
+    "category": "Уникальное оружие",
+    "summaryRu": "Снайперка на мостках между охотничьими хижинами Pelican Valley, рядом с тушами аллигаторов.",
+    "whyHuntRu": "Бесплатный именной SM-69 в той же точке, что и Swamp Bait Akulus.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "unique-look"],
+    "chapterAvailable": 1,
+    "region": "Mariana County",
+    "location": "Мостки между хижинами Pelican Valley",
+    "relatedIds": ["weapon-swamp-bait-akulus"],
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-crabshack-vf5",
+    "type": "weapon",
+    "nameRu": "Crabshack VF5",
+    "nameEn": "Vom Feuer Crabshack VF5",
+    "category": "Уникальное оружие",
+    "summaryRu": "SMG в заброшенном крабовом сарае Pelican Valley. Дверь с клавиатурой: сначала рубильник, подсказка на компьютере, код сейфа открывает дверь.",
+    "whyHuntRu": "Бесплатный именной SMG за небольшую головоломку с кодами. KeenGamer ещё пишет про сумку с деньгами рядом — сумму вторым источником не подтверждаем.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "secret-reward"],
+    "chapterAvailable": 1,
+    "region": "Mariana County",
+    "location": "Крабовый сарай, Pelican Valley",
+    "locationSteps": [
+      "У причала найдите дверь с клавиатурой.",
+      "Включите рубильник, с компьютера возьмите подсказку к сейфу, кодом сейфа откройте дверь.",
+      "SMG внутри сарая."
+    ],
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-hunters-laird-350",
+    "type": "weapon",
+    "nameRu": "Hunter's Laird 350",
+    "nameEn": "Fortune & Son Hunter's Laird 350",
+    "category": "Уникальное оружие",
+    "summaryRu": "Награда случайной встречи: раненый охотник на дороге Grassrivers — Hamlet. Довезите до больницы.",
+    "whyHuntRu": "Именная снайперка за помощь, не точка на земле. Не путать с Kingfishers Laird 350 в Manatee Motel.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "secret-reward"],
+    "location": "Дорога Grassrivers — Hamlet, случайная встреча",
+    "conflicts": "KeenGamer ставит событие южнее Hamlet, другой гайд — западнее, третий упоминает мотель. Общее: дорога Grassrivers — Hamlet. Бонус +3% Focus есть только у KeenGamer, вторым источником не подтверждаем.",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-kingfishers-laird-350",
+    "type": "weapon",
+    "nameRu": "Kingfishers Laird 350",
+    "nameEn": "Fortune & Son Kingfishers Laird 350",
+    "category": "Уникальное оружие",
+    "summaryRu": "Снайперка в кейсе в номере Manatee Motel к югу от Hamlet. Бандитская точка, в номерах тигр. GTABoom: после Gone Fishing в главе 1.",
+    "whyHuntRu": "Именная Laird 350 в мотеле, не на рыболовной базе Kingfishers.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free"],
+    "chapterAvailable": 1,
+    "location": "Manatee Motel, южнее Hamlet",
+    "locationSteps": [
+      "Мотель к югу от Hamlet и северо-восточнее Cottonmouth Lake — Illegal Operation.",
+      "Кейс в номере с внешнего балкона."
+    ],
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-marabunta-hobo",
+    "type": "weapon",
+    "nameRu": "Marabunta Grande Hobo",
+    "nameEn": "Shrewsbury Marabunta Grande Hobo",
+    "category": "Уникальное оружие",
+    "summaryRu": "Дробовик в промышленном складе у шоссе южнее Hamlet. Ищите по комнатам; рядом кэш на столе и в жёлтом ящике.",
+    "whyHuntRu": "Бесплатный именной дробовик на складе у шоссе.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free"],
+    "location": "Склад у шоссе южнее Hamlet",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-kingfishers-w22",
+    "type": "weapon",
+    "nameRu": "Kingfishers W-22",
+    "nameEn": "Wortham Kingfishers W-22",
+    "category": "Уникальное оружие",
+    "summaryRu": "Малокалиберная винтовка с оптикой и глушителем в коробке на столе здания у воды на базе Kingfishers, Wetman Bay. Точка открывается, когда Донни рассказывает об ограблении.",
+    "whyHuntRu": "Глушёный именной карабин на рыболовной базе. Заходите с воды.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "unique-stats"],
+    "location": "Kingfishers, Wetman Bay, здание у воды",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-conspiracist-type9",
+    "type": "weapon",
+    "nameRu": "Conspiracist Type 9",
+    "nameEn": "Zhang Wu Conspiracist Type 9",
+    "category": "Уникальное оружие",
+    "summaryRu": "SMG в бункере под трейлером в Balsero. Синий трейлер с антеннами, люк в полу перед плитой. KeenGamer: после Building a Life.",
+    "whyHuntRu": "Именной Type 9 в бункере заговорщика. Рядом H-AT — гайды не уверены, именной ли это вариант.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "easter-egg"],
+    "chapterAvailable": 1,
+    "location": "Бункер под трейлером, юго-западнее Griffin Shooting Range, Balsero",
+    "locationSteps": [
+      "Огороженный двор с синим трейлером и антеннами.",
+      "Люк в полу перед плитой.",
+      "Внизу Type 9; у сейфов лежит H-AT — статус варианта неясен."
+    ],
+    "conflicts": "Один гайд описывает место как трейлер-парк напротив Ammu-Nation на юго-западе Vice City.",
+    "relatedIds": ["weapon-hauners-hat"],
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-hauners-hat",
+    "type": "weapon",
+    "nameRu": "Hauners H-AT",
+    "nameEn": "Hauners H-AT",
+    "category": "Уникальное оружие",
+    "summaryRu": "РПГ рядом с сейфами в том же бункере, что Conspiracist Type 9. Гайды не сходятся, именной ли это вариант или обычный пуск.",
+    "whyHuntRu": "Бесплатный РПГ с ракетами в бункере. Статус уникального варианта не подтверждён.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["free"],
+    "location": "Тот же бункер в Balsero",
+    "conflicts": "GTA Top: непонятно, именной ли H-AT или обычный.",
+    "relatedIds": ["weapon-conspiracist-type9"],
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-black-eagle-kalinga",
+    "type": "weapon",
+    "nameRu": "Black Eagle Import Kalinga",
+    "nameEn": "Fairview Black Eagle Import Kalinga",
+    "category": "Уникальное оружие",
+    "summaryRu": "Пистолет .50 в сейфе офиса склада Black Eagle в Balsero. Код на экране входа офисного компьютера — подбирать не нужно.",
+    "whyHuntRu": "Бесплатный именной .50. Не путать с Gil's Kalinga из миссии Safe Word.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free"],
+    "location": "Склад Black Eagle, Balsero, офис в переднем углу",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-assassin-nipper",
+    "type": "weapon",
+    "nameRu": "Assassin Nipper .38",
+    "nameEn": "Scorpio Assassin Nipper .38",
+    "category": "Уникальное оружие",
+    "summaryRu": "Пистолет с глушителем под люком палубы деревянной «шпионской» лодки на южной оконечности юго-восточного острова Permit Keys. Нужны лодка или гидроцикл.",
+    "whyHuntRu": "Глушёный именной пистолет на островах. Рядом WAiNK Curiosity.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "unique-stats"],
+    "region": "Leonida Keys",
+    "location": "Permit Keys, южный кончик юго-восточного острова, лодка на берегу",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-smuggler-gorse",
+    "type": "weapon",
+    "nameRu": "Smuggler Gorse 425",
+    "nameEn": "Fortune & Son Smuggler Gorse 425",
+    "category": "Уникальное оружие",
+    "summaryRu": "Дробовик у заброшенной контрабандистской лодки на самом северном островке Permit Keys.",
+    "whyHuntRu": "Бесплатный именной дробовик на северном Permit Keys.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free"],
+    "region": "Leonida Keys",
+    "location": "Северный островок Permit Keys, лодка контрабандистов",
+    "conflicts": "GTABase — внутри лодки; games.gg — на песке рядом. Проверьте оба места.",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-drug-mule-kz59",
+    "type": "weapon",
+    "nameRu": "Drug Mule KZ-59",
+    "nameEn": "Kozlov Drug Mule KZ-59",
+    "category": "Уникальное оружие",
+    "summaryRu": "Штурмовая винтовка на дне у затонувшей лодки у северного берега Riquezas Keys. С поверхности видны плавающие тюки.",
+    "whyHuntRu": "Подводный именной автомат. Нужно снаряжение для погружения.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free"],
+    "region": "Leonida Keys",
+    "location": "Северный берег Riquezas Keys, дно у затонувшей лодки",
+    "locationSteps": [
+      "С воды ищите тюки на поверхности северо-западнее Mile Zero Air Station.",
+      "Ныряйте к затонувшей лодке: винтовка на дне рядом."
+    ],
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-deadringer-1922",
+    "type": "weapon",
+    "nameRu": "Deadringer 1922",
+    "nameEn": "Duke Arms Deadringer 1922",
+    "category": "Уникальное оружие",
+    "summaryRu": "Тяжёлый пистолет на полу одного из двух трейлеров на южном берегу Moreau River.",
+    "whyHuntRu": "Один из трёх Duke Arms 1922 в Moreau. Не путать с пистолетом Монти.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "collectible"],
+    "region": "Lummox County",
+    "location": "Трейлер на южном берегу Moreau River",
+    "relatedIds": ["weapon-money-bag-1922", "weapon-marthas-1922"],
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-money-bag-1922",
+    "type": "weapon",
+    "nameRu": "Money Bag 1922",
+    "nameEn": "Duke Arms Money Bag 1922",
+    "category": "Уникальное оружие",
+    "summaryRu": "Тяжёлый пистолет на диване соседнего трейлера в Moreau.",
+    "whyHuntRu": "Второй Duke Arms 1922 в паре трейлеров Moreau.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "collectible"],
+    "region": "Lummox County",
+    "location": "Соседний трейлер, южный берег Moreau River",
+    "relatedIds": ["weapon-deadringer-1922", "weapon-marthas-1922"],
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-marthas-1922",
+    "type": "weapon",
+    "nameRu": "Martha's 1922",
+    "nameEn": "Duke Arms Martha's 1922",
+    "category": "Уникальное оружие",
+    "summaryRu": "В камине заброшенной Outlaw's Cabin. Вход через подвал с юго-востока.",
+    "whyHuntRu": "Третий именной 1922 в Moreau, в камине хижины.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "collectible"],
+    "region": "Lummox County",
+    "location": "Outlaw's Cabin, Moreau, камин",
+    "locationSteps": [
+      "Заходите в хижину через подвал с юго-восточной стороны.",
+      "Пистолет в камине."
+    ],
+    "relatedIds": ["weapon-deadringer-1922", "weapon-money-bag-1922"],
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-couch-potato-357",
+    "type": "weapon",
+    "nameRu": "Couch Potato Mustang .357",
+    "nameEn": "Duke Arms Couch Potato Mustang .357",
+    "category": "Уникальное оружие",
+    "summaryRu": "Револьвер на диване, который висит на дереве у трейлера близ Tanglewood Ln в Port Gellhorn. Перестреляйте верёвки и сядьте.",
+    "whyHuntRu": "Пасхальный именной револьвер: диван на дереве.",
+    "huntPriority": "explore",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "easter-egg"],
+    "region": "Kelly County",
+    "location": "Port Gellhorn, диван на дереве у трейлера близ Tanglewood Ln",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-stoner-k17",
+    "type": "weapon",
+    "nameRu": "Stoner K17 MCD",
+    "nameEn": "Klose Stoner K17 MCD",
+    "category": "Уникальное оружие",
+    "summaryRu": "Пистолет на тумбочке справа от кровати в номере 115 Big Day Motel у US-35, сразу севернее Ambrosia.",
+    "whyHuntRu": "Именной пистолет в конкретном номере мотеля.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free"],
+    "location": "Big Day Motel, номер 115, тумбочка",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-cargo-hl38",
+    "type": "weapon",
+    "nameRu": "Cargo H&L .38",
+    "nameEn": "Hawk & Little Cargo H&L .38",
+    "category": "Уникальное оружие",
+    "summaryRu": "Револьвер в жёлтом контейнере Scoop в портовой зоне Port Vice City. Заберитесь на штабель и вскройте верхний.",
+    "whyHuntRu": "Именной H&L .38 в порту, не путать с револьвером Донни.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free"],
+    "location": "Port Vice City, жёлтый контейнер Scoop на штабеле",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-unpacked-comshot",
+    "type": "weapon",
+    "nameRu": "Unpacked Comshot 12",
+    "nameEn": "Goodwin Unpacked Comshot 12",
+    "category": "Уникальное оружие",
+    "summaryRu": "Дробовик в задней спальне дома на северо-западном берегу Key Lento: внешняя лестница на второй этаж, за дверью ванной.",
+    "whyHuntRu": "Именной дробовик ещё в главе 1, у дома Джейсона.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free"],
+    "chapterAvailable": 1,
+    "region": "Key Lento",
+    "location": "Дом на северо-западном берегу Key Lento, вторая спальня",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-turnt-nipper",
+    "type": "weapon",
+    "nameRu": "Turnt Nipper .38",
+    "nameEn": "Scorpio Turnt Nipper .38",
+    "category": "Уникальное оружие",
+    "summaryRu": "Пистолет падает, если перестрелять стропы разбитого парамотора в кроне сосны.",
+    "whyHuntRu": "Пасхальный пистолет на дереве. Точка на карте спорная.",
+    "huntPriority": "explore",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free", "easter-egg"],
+    "location": "Парамотор в сосне: GTABase — север Bobcat Bight; KeenGamer — Capri Island",
+    "conflicts": "GTABase ставит северный край Bobcat Bight, KeenGamer — Capri Island в Mariana County. Координаты не выдумываем: ищите по описанию или слой оружия на карте.",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "weapon-polilla-negra-kz59",
+    "type": "weapon",
+    "nameRu": "La Polilla Negra KZ-59",
+    "nameEn": "Kozlov La Polilla Negra KZ-59",
+    "category": "Уникальное оружие",
+    "summaryRu": "Штурмовая винтовка в кейсе наверху рыбного склада Palmer на юго-восточном конце косы Bobcat Key, к Watson Bay. Бандитская точка.",
+    "whyHuntRu": "Именной автомат банды на косе. Рядом склад с кокаином.",
+    "huntPriority": "worth",
+    "huntGroup": "weapon",
+    "huntTags": ["exclusive", "free"],
+    "location": "Palmer fish warehouse, юго-восток Bobcat Key",
+    "canDoLater": true,
+    "sources": [
+      { "name": "GTA Top — уникальное оружие", "url": "https://gta-top.com/ru/gta-6/unique-weapons", "checkedAt": "2026-12-05" }
+    ]
+  }
+]

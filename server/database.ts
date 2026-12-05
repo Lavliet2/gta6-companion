@@ -1,10 +1,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Database from 'better-sqlite3';
-import type { PlayerId, PlayerRecord, PlayerSettings, PlayerState, ProgressRecord } from '../shared/types.ts';
+import { PLAYER_IDS, type PlayerId, type PlayerRecord, type PlayerSettings, type PlayerState, type ProgressRecord, type ProgressSnapshot } from '../shared/types.ts';
 
 const DATA_DIR = process.env.DATA_DIR || path.resolve(process.cwd(), 'data');
 const DB_PATH = path.join(DATA_DIR, 'progress.db');
+const JSON_PATH = path.join(DATA_DIR, 'progress.json');
+
+let hydrating = false;
 
 const DEFAULT_SETTINGS: PlayerSettings = {
   spoilerMode: 'safe',
@@ -85,6 +88,76 @@ export function initDatabase(): void {
     }
   });
   seed();
+  hydrateFromSnapshot();
+  writeProgressSnapshot();
+}
+
+function sortRecord<T>(record: Record<string, T>): Record<string, T> {
+  return Object.fromEntries(
+    Object.keys(record)
+      .sort((a, b) => a.localeCompare(b))
+      .map((key) => [key, record[key]])
+  );
+}
+
+export function writeProgressSnapshot(): void {
+  if (hydrating) return;
+  const players = {} as ProgressSnapshot['players'];
+  for (const id of PLAYER_IDS) {
+    const state = getPlayerState(id);
+    if (!state) continue;
+    players[id] = {
+      ...state,
+      progress: sortRecord(state.progress),
+      favorites: [...state.favorites].sort((a, b) => a.localeCompare(b)),
+      notes: sortRecord(state.notes)
+    };
+  }
+  if (fs.existsSync(JSON_PATH)) {
+    try {
+      const previous = JSON.parse(fs.readFileSync(JSON_PATH, 'utf8')) as ProgressSnapshot;
+      if (JSON.stringify(previous.players) === JSON.stringify(players)) return;
+    } catch {
+      /* rewrite a broken file */
+    }
+  }
+  const snapshot: ProgressSnapshot = {
+    version: 1,
+    updatedAt: new Date().toISOString(),
+    players
+  };
+  const tmp = `${JSON_PATH}.tmp`;
+  fs.writeFileSync(tmp, `${JSON.stringify(snapshot, null, 2)}\n`);
+  fs.renameSync(tmp, JSON_PATH);
+}
+
+function hydrateFromSnapshot(): void {
+  if (!fs.existsSync(JSON_PATH)) return;
+  let raw: unknown;
+  try {
+    raw = JSON.parse(fs.readFileSync(JSON_PATH, 'utf8'));
+  } catch (error) {
+    console.error('progress.json повреждён, оставляю SQLite как есть:', error);
+    return;
+  }
+  if (!raw || typeof raw !== 'object' || (raw as { version?: unknown }).version !== 1) {
+    console.error('progress.json: неизвестный формат, пропускаю');
+    return;
+  }
+  const players = (raw as ProgressSnapshot).players;
+  if (!players) return;
+
+  hydrating = true;
+  try {
+    for (const id of PLAYER_IDS) {
+      const state = players[id];
+      if (state) importPlayer(id, state);
+    }
+  } catch (error) {
+    console.error('Не удалось загрузить progress.json:', error);
+  } finally {
+    hydrating = false;
+  }
 }
 
 function parseSettings(raw: string): PlayerSettings {
@@ -140,7 +213,9 @@ export function updatePlayer(
   getDb()
     .prepare('UPDATE players SET current_chapter = ?, settings = ? WHERE id = ?')
     .run(nextChapter, JSON.stringify(nextSettings), id);
-  return getPlayer(id)!;
+  const next = getPlayer(id)!;
+  writeProgressSnapshot();
+  return next;
 }
 
 export function getPlayerState(id: string): PlayerState | null {
@@ -192,10 +267,12 @@ export function setProgress(playerId: string, contentId: string, completed: bool
          DO UPDATE SET completed = 1, completed_at = excluded.completed_at`
       )
       .run(playerId, contentId, completedAt);
+    writeProgressSnapshot();
     return { contentId, completed: true, completedAt };
   }
 
   getDb().prepare('DELETE FROM progress WHERE player_id = ? AND content_id = ?').run(playerId, contentId);
+  writeProgressSnapshot();
   return { contentId, completed: false, completedAt: null };
 }
 
@@ -204,24 +281,26 @@ export function setFavorite(playerId: string, contentId: string, favorite: boole
     getDb()
       .prepare('INSERT OR IGNORE INTO favorites (player_id, content_id) VALUES (?, ?)')
       .run(playerId, contentId);
-    return;
+  } else {
+    getDb().prepare('DELETE FROM favorites WHERE player_id = ? AND content_id = ?').run(playerId, contentId);
   }
-  getDb().prepare('DELETE FROM favorites WHERE player_id = ? AND content_id = ?').run(playerId, contentId);
+  writeProgressSnapshot();
 }
 
 export function setNote(playerId: string, contentId: string, text: string): void {
   if (!text.trim()) {
     getDb().prepare('DELETE FROM notes WHERE player_id = ? AND content_id = ?').run(playerId, contentId);
-    return;
+  } else {
+    getDb()
+      .prepare(
+        `INSERT INTO notes (player_id, content_id, text, updated_at)
+         VALUES (?, ?, ?, ?)
+         ON CONFLICT(player_id, content_id)
+         DO UPDATE SET text = excluded.text, updated_at = excluded.updated_at`
+      )
+      .run(playerId, contentId, text, new Date().toISOString());
   }
-  getDb()
-    .prepare(
-      `INSERT INTO notes (player_id, content_id, text, updated_at)
-       VALUES (?, ?, ?, ?)
-       ON CONFLICT(player_id, content_id)
-       DO UPDATE SET text = excluded.text, updated_at = excluded.updated_at`
-    )
-    .run(playerId, contentId, text, new Date().toISOString());
+  writeProgressSnapshot();
 }
 
 export function resetPlayer(playerId: string): void {
@@ -234,6 +313,7 @@ export function resetPlayer(playerId: string): void {
       .run(JSON.stringify(DEFAULT_SETTINGS), playerId);
   });
   tx();
+  writeProgressSnapshot();
 }
 
 export function exportPlayer(playerId: string): PlayerState {
@@ -279,6 +359,6 @@ export function importPlayer(playerId: string, payload: Partial<PlayerState> & {
     }
   });
   tx();
-
+  writeProgressSnapshot();
   return getPlayerState(playerId)!;
 }

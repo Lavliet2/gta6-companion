@@ -1,0 +1,272 @@
+[
+  {
+    "id": "stopgame-hub",
+    "nameRu": "StopGame — прохождения всех глав",
+    "lang": "ru",
+    "url": "https://stopgame.ru/game/grand_theft_auto_vi/solutions",
+    "topics": ["story-mission", "chapter"],
+    "notesRu": "Пошаговые прохождения сюжета на русском: все пять глав, решения и что сделать до точек невозврата.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "stopgame-ch1",
+    "nameRu": "StopGame — глава 1 «Как в раю»",
+    "lang": "ru",
+    "url": "https://stopgame.ru/show/168184/grand_theft_auto_vi_prohozhdenie_vseh_missiy_glava_1_kak_v_rayu",
+    "topics": ["story-mission", "chapter"],
+    "notesRu": "Пролог и первая глава: подготовка к переезду, Family Savings, что пропадает после Tourist Trap.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "stopgame-ch2",
+    "nameRu": "StopGame — глава 2 «Потерянный рай»",
+    "lang": "ru",
+    "url": "https://stopgame.ru/show/168479/grand_theft_auto_vi_prohozhdenie_vseh_missiy_glava_2_poteryannyy_ray",
+    "topics": ["story-mission", "chapter"],
+    "notesRu": "Port Gellhorn и мотель Starlet: сюжетные миссии второй главы.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "stopgame-ch3",
+    "nameRu": "StopGame — глава 3 «Сиськи, жопы, наркоденьги»",
+    "lang": "ru",
+    "url": "https://stopgame.ru/show/168480/grand_theft_auto_vi_grand_theft_auto_vi_prohozhdenie_vseh_missiy_glava_3_siski_zhopy_narkodengi",
+    "topics": ["story-mission", "chapter"],
+    "notesRu": "Переезд в Vice City и сюжет до ограбления картеля.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "stopgame-ch4",
+    "nameRu": "StopGame — глава 4 «Вайс-Сити, детка»",
+    "lang": "ru",
+    "url": "https://stopgame.ru/show/168849/grand_theft_auto_vi_prohozhdenie_vseh_missiy_glava_4_vays_siti_detka",
+    "topics": ["story-mission", "chapter"],
+    "notesRu": "Ocean Beach, VCIA и переход в финальную главу.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "stopgame-ch5",
+    "nameRu": "StopGame — глава 5 и концовки",
+    "lang": "ru",
+    "url": "https://stopgame.ru/show/169131/grand_theft_auto_vi_prohozhdenie_vseh_missiy_i_koncovki_glava_5_ya_na_vershine_mira_mam",
+    "topics": ["story-mission", "chapter"],
+    "notesRu": "Финальная глава, развилки и концовки.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "libertycity-missions",
+    "nameRu": "LibertyCity — все миссии и задания",
+    "lang": "ru",
+    "url": "https://libertycity.ru/guides/gta-6/10367-prokhozhdenie-gta-6-vse-missii-zadanija.html",
+    "topics": ["story-mission", "side-mission"],
+    "notesRu": "Список основных миссий по главам на русском, с отдельными страницами прохождения.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "igromania-challenges",
+    "nameRu": "Игромания — все 80 испытаний",
+    "lang": "ru",
+    "url": "https://www.igromania.ru/article/34402/gta-6-vse-ispyitaniya-i-kak-ih-vyipolnit/",
+    "topics": ["challenge"],
+    "notesRu": "Категории испытаний и условия. Для 100% достаточно 70 из 80.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "gtals-100",
+    "nameRu": "GTA LS — прохождение на 100%",
+    "lang": "ru",
+    "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+    "topics": ["completion"],
+    "notesRu": "35 пунктов официального чек-листа, сколько нужно собрать и что можно пропустить.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "gtals-hub",
+    "nameRu": "GTA LS — хаб и карта",
+    "lang": "ru",
+    "url": "https://gtals.ru/gta-6",
+    "topics": ["map", "collectible", "vehicle"],
+    "notesRu": "Русский справочник по Леониде: регионы, гайды, места и ссылки на карту.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "battlepass-trophies",
+    "nameRu": "Battlepass — все 55 трофеев",
+    "lang": "ru",
+    "url": "https://battlepass.ru/gta6/trofei",
+    "topics": ["achievement"],
+    "notesRu": "Платина, скрытые трофеи и где условие трофея жёстче, чем официальные 100%.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "playground-guides",
+    "nameRu": "PlayGround — гайды по GTA 6",
+    "lang": "ru",
+    "url": "https://www.playground.ru/gta_6/guide",
+    "topics": ["secret", "side-mission"],
+    "notesRu": "Подборки гайдов и новостей на русском: секреты, старт игры, коллекции.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "paradrew-cards",
+    "nameRu": "Paradrew — коллекционные карточки с картой",
+    "lang": "ru",
+    "url": "https://paradrew.com/ru/gta-6/guides/collectible-cards/",
+    "topics": ["card", "map"],
+    "notesRu": "18 наборов и 480 карточек, карта меток и как искать фокусом.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "vicecitydb-cards",
+    "nameRu": "Vice City DB — чек-лист карточек",
+    "lang": "ru",
+    "url": "https://vicecitydb.org/ru/collectibles/collectible-cards",
+    "topics": ["card"],
+    "notesRu": "Поштучные места карточек по наборам, с оговорками где гайды расходятся.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "gtatop-cards",
+    "nameRu": "GTA Top — коллекционные карточки",
+    "lang": "ru",
+    "url": "https://gta-top.com/ru/gta-6/collectibles/collectible-cards",
+    "topics": ["card"],
+    "notesRu": "Как искать карточки в интерьерах, жёлтых щитках и ящиках.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "progta6-books",
+    "nameRu": "PROGTA6 — журналы, книги и комиксы",
+    "lang": "ru",
+    "url": "https://progta6.ru/gaidy/zhurnaly-knigi-i-komiksy-gta-6",
+    "topics": ["book"],
+    "notesRu": "27 изданий и пропускаемые точки в доме Джейсона, Starlet и Bayside.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "showgamer-books",
+    "nameRu": "ShowGamer — все журналы, книги и комиксы",
+    "lang": "ru",
+    "url": "https://showgamer.com/guides/7816-vse-zhurnaly-knigi-i-komiksy-v-gta-6-gde-nayti-kollekcionnye-predmety",
+    "topics": ["book"],
+    "notesRu": "Сводка 30 из 34 чтений для 100%.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "gtatop-weapons",
+    "nameRu": "GTA Top — уникальное оружие",
+    "lang": "ru",
+    "url": "https://gta-top.com/ru/gta-6/unique-weapons",
+    "topics": ["weapon"],
+    "notesRu": "Именные варианты в мире, жёлтая иконка и таблица точек.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "gta6notebook-weapons",
+    "nameRu": "GTA 6 Notebook — секретное оружие",
+    "lang": "ru",
+    "url": "https://gta6notebook.com/ru/weapons/where-to-find-unique-and-secret-weapons-in-gta-6/",
+    "topics": ["weapon"],
+    "notesRu": "Где лежат уникальные стволы и как их отличить в меню.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "gamesgg-gold-weapons",
+    "nameRu": "Games.gg — золотое оружие",
+    "lang": "ru",
+    "url": "https://games.gg/ru/grand-theft-auto-vi/guides/gta-6-%D0%B3%D0%B4%D0%B5-%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-%D0%B2%D1%81%D0%B5-%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%D0%B5-%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5/",
+    "topics": ["weapon"],
+    "notesRu": "Таблица золотых вариантов и локаций.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "buckme-secrets",
+    "nameRu": "BuckMe — секреты Леониды",
+    "lang": "ru",
+    "url": "https://buckme.pro/ru/secrets",
+    "topics": ["secret", "weapon"],
+    "notesRu": "НЛО, бункеры Руссо и уникальное оружие с привязкой к главам.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "dtf-length",
+    "nameRu": "DTF — сколько часов занимает сюжет",
+    "lang": "ru",
+    "url": "https://dtf.ru/games/5436767-prokhozhdenie-gta-6-skolko-chasov-na-syuzhet-i-100",
+    "topics": ["story-mission", "completion"],
+    "notesRu": "Оценки длины: сюжет около 49 часов, с побочным ~70, 100% — 100–120.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "powerpyx-walkthrough",
+    "nameRu": "PowerPyx — полное прохождение (англ.)",
+    "lang": "en",
+    "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+    "topics": ["story-mission"],
+    "notesRu": "Английский пошаговый walkthrough всех сюжетных миссий.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "pcgamer-missions",
+    "nameRu": "PC Gamer — список 91 миссии (англ.)",
+    "lang": "en",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+    "topics": ["story-mission"],
+    "notesRu": "Нумерованный список сюжетных миссий, по которому сверстан раздел «Сюжет».",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "powerpyx-100",
+    "nameRu": "PowerPyx — чек-лист 100% (англ.)",
+    "lang": "en",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+    "topics": ["completion"],
+    "notesRu": "Официальный внутриигровой чек-лист. Это не процент этого приложения.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "powerpyx-trophies",
+    "nameRu": "PowerPyx — трофеи (англ.)",
+    "lang": "en",
+    "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "topics": ["achievement"],
+    "notesRu": "Roadmap платины и условия всех 55 трофеев.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "open-gta6-map",
+    "nameRu": "Open GTA 6 Map — тайлы и скриншоты (англ.)",
+    "lang": "en",
+    "url": "https://github.com/fbritoferreira/gta6",
+    "topics": ["map", "collectible"],
+    "notesRu": "CC BY 4.0: тайлы Леониды, JSON точек и скриншоты. Встроены в раздел Карта; файлы у нас не хранятся.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "gtadb",
+    "nameRu": "GTA DB — карта и чек-листы (англ.)",
+    "lang": "en",
+    "url": "https://gtadb.io/tools/checklists/gta-6",
+    "topics": ["map", "collectible"],
+    "notesRu": "Интерактивная карта с тысячами точек. Координаты в нашем приложении не выдумываются.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "leonipedia-missables",
+    "nameRu": "Leonipedia — что можно пропустить (англ.)",
+    "lang": "en",
+    "url": "https://leonipedia.com/guides/missables/",
+    "topics": ["chapter"],
+    "notesRu": "Сводка пропускаемого контента по главам.",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "gtatop-unique-weapons",
+    "nameRu": "GTA Top — уникальное оружие",
+    "lang": "ru",
+    "url": "https://gta-top.com/ru/gta-6/unique-weapons",
+    "topics": ["weapon", "secret"],
+    "notesRu": "27 именных вариантов, которые хотя бы два гайда ставят в одну точку. Не полный список из 130 вариантов Ammu-Nation.",
+    "checkedAt": "2026-12-05"
+  }
+]

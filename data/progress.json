@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-05T01:41:14.133Z",
+  "players": {
+    "lavliet": {
+      "player": {
+        "id": "lavliet",
+        "name": "Lavliet",
+        "avatar": "/images/avatars/lavliet.svg",
+        "currentChapter": 1,
+        "settings": {
+          "spoilerMode": "safe",
+          "hideCompletedBeforeNext": false,
+          "cardView": "grid"
+        },
+        "createdAt": "2026-12-04T23:26:32.478Z"
+      },
+      "progress": {
+        "minigame-street-trash-iii": {
+          "contentId": "minigame-street-trash-iii",
+          "completed": true,
+          "completedAt": "2026-12-05T00:44:53.026Z"
+        },
+        "mission-buck-me": {
+          "contentId": "mission-buck-me",
+          "completed": true,
+          "completedAt": "2026-12-04T23:32:44.533Z"
+        },
+        "mission-clean-up-after-donnie": {
+          "contentId": "mission-clean-up-after-donnie",
+          "completed": true,
+          "completedAt": "2026-12-05T00:41:50.433Z"
+        },
+        "mission-day-release": {
+          "contentId": "mission-day-release",
+          "completed": true,
+          "completedAt": "2026-12-04T23:39:13.960Z"
+        },
+        "mission-don-gone": {
+          "contentId": "mission-don-gone",
+          "completed": true,
+          "completedAt": "2026-12-04T23:43:12.330Z"
+        },
+        "mission-down-to-earth": {
+          "contentId": "mission-down-to-earth",
+          "completed": true,
+          "completedAt": "2026-12-05T00:42:06.706Z"
+        },
+        "mission-feng-shui": {
+          "contentId": "mission-feng-shui",
+          "completed": true,
+          "completedAt": "2026-12-05T00:42:18.923Z"
+        },
+        "mission-gear-up": {
+          "contentId": "mission-gear-up",
+          "completed": true,
+          "completedAt": "2026-12-04T23:34:18.301Z"
+        },
+        "mission-gone-fishing": {
+          "contentId": "mission-gone-fishing",
+          "completed": true,
+          "completedAt": "2026-12-04T23:33:59.813Z"
+        },
+        "mission-island-dreams": {
+          "contentId": "mission-island-dreams",
+          "completed": true,
+          "completedAt": "2026-12-05T00:42:32.958Z"
+        },
+        "mission-just-a-scratch": {
+          "contentId": "mission-just-a-scratch",
+          "completed": true,
+          "completedAt": "2026-12-04T23:34:30.683Z"
+        },
+        "mission-lab-fees": {
+          "contentId": "mission-lab-fees",
+          "completed": true,
+          "completedAt": "2026-12-04T23:34:59.641Z"
+        },
+        "mission-pipework": {
+          "contentId": "mission-pipework",
+          "completed": true,
+          "completedAt": "2026-12-04T23:32:05.804Z"
+        },
+        "mission-prologue": {
+          "contentId": "mission-prologue",
+          "completed": true,
+          "completedAt": "2026-12-04T23:33:48.886Z"
+        },
+        "mission-unwanted-attention": {
+          "contentId": "mission-unwanted-attention",
+          "completed": true,
+          "completedAt": "2026-12-04T23:35:01.606Z"
+        },
+        "side-buy-flowers": {
+          "contentId": "side-buy-flowers",
+          "completed": true,
+          "completedAt": "2026-12-05T00:52:27.708Z"
+        },
+        "side-buy-lucia-a-necklace": {
+          "contentId": "side-buy-lucia-a-necklace",
+          "completed": true,
+          "completedAt": "2026-12-05T00:52:29.723Z"
+        },
+        "side-clock-out": {
+          "contentId": "side-clock-out",
+          "completed": true,
+          "completedAt": "2026-12-05T00:52:52.790Z"
+        },
+        "side-donnies-lost-drugs": {
+          "contentId": "side-donnies-lost-drugs",
+          "completed": true,
+          "completedAt": "2026-12-05T00:52:50.458Z"
+        },
+        "side-find-the-lost-drugs": {
+          "contentId": "side-find-the-lost-drugs",
+          "completed": true,
+          "completedAt": "2026-12-05T00:52:54.990Z"
+        },
+        "side-get-lucias-clothes": {
+          "contentId": "side-get-lucias-clothes",
+          "completed": true,
+          "completedAt": "2026-12-05T00:52:31.207Z"
+        },
+        "side-get-shirleys-rum": {
+          "contentId": "side-get-shirleys-rum",
+          "completed": true,
+          "completedAt": "2026-12-05T00:45:50.653Z"
+        },
+        "side-get-the-chop": {
+          "contentId": "side-get-the-chop",
+          "completed": true,
+          "completedAt": "2026-12-05T00:52:33.705Z"
+        },
+        "side-meditate-with-lucia": {
+          "contentId": "side-meditate-with-lucia",
+          "completed": true,
+          "completedAt": "2026-12-05T00:46:03.768Z"
+        },
+        "side-pick-up-groceries": {
+          "contentId": "side-pick-up-groceries",
+          "completed": true,
+          "completedAt": "2026-12-05T00:52:37.673Z"
+        },
+        "side-steal-the-scooter": {
+          "contentId": "side-steal-the-scooter",
+          "completed": true,
+          "completedAt": "2026-12-05T00:52:25.127Z"
+        },
+        "stranger-kenton-checkin": {
+          "contentId": "stranger-kenton-checkin",
+          "completed": true,
+          "completedAt": "2026-12-05T00:52:45.922Z"
+        },
+        "stranger-kenton-dives": {
+          "contentId": "stranger-kenton-dives",
+          "completed": true,
+          "completedAt": "2026-12-05T00:46:22.459Z"
+        }
+      },
+      "favorites": [
+        "mission-prologue"
+      ],
+      "notes": {}
+    },
+    "aliskagrace": {
+      "player": {
+        "id": "aliskagrace",
+        "name": "AliskaGrace",
+        "avatar": "/images/avatars/aliskagrace.svg",
+        "currentChapter": 1,
+        "settings": {
+          "spoilerMode": "safe",
+          "hideCompletedBeforeNext": false,
+          "cardView": "grid"
+        },
+        "createdAt": "2026-12-04T23:26:32.478Z"
+      },
+      "progress": {},
+      "favorites": [],
+      "notes": {}
+    }
+  }
+}

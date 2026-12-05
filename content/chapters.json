@@ -5,8 +5,23 @@
     "nameRu": "Как в раю",
     "nameEn": "Just Like Paradise",
     "summaryRu": "Джейсон живёт в Key Lento, занимается мелкой контрабандой с Донни и готовит дом к возвращению Люсии. Глава заканчивается арестом и переездом из дома, который больше нельзя использовать как базу.",
-    "characters": ["Jason", "Lucia", "Donnie", "Cal", "Brian", "Lorrie", "Kenton", "Mattia"],
-    "territories": ["Key Lento", "Southwind", "Hamlet", "Mariana County", "Shoeless Keys"],
+    "characters": [
+      "Jason",
+      "Lucia",
+      "Donnie",
+      "Cal",
+      "Brian",
+      "Lorrie",
+      "Kenton",
+      "Mattia"
+    ],
+    "territories": [
+      "Key Lento",
+      "Southwind",
+      "Hamlet",
+      "Mariana County",
+      "Shoeless Keys"
+    ],
     "features": [
       "Дом Джейсона в Key Lento — единственная постоянная база главы",
       "BuckMe Family Savings сохраняет деньги при потере остального кэша",
@@ -36,9 +51,26 @@
       "Домашние видеоигры на телевизоре недоступны в главе 2 и возвращаются с главы 3."
     ],
     "sources": [
-      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
-      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" },
-      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+      {
+        "name": "StopGame — глава 1",
+        "url": "https://stopgame.ru/show/168184/grand_theft_auto_vi_prohozhdenie_vseh_missiy_glava_1_kak_v_rayu",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
     ]
   },
   {
@@ -47,8 +79,21 @@
     "nameRu": "Потерянный рай",
     "nameEn": "Paradise Lost",
     "summaryRu": "Люсия и Джейсон обустраиваются в Port Gellhorn, живут в Starlet Motel и готовят деньги на переезд в Vice City. Глава короче первой, но закрывает мотель как дом.",
-    "characters": ["Jason", "Lucia", "Dunk", "Moses", "Billy", "Wyman", "Bret"],
-    "territories": ["Port Gellhorn", "Kelly County", "Ambrosia", "Starlet Motel"],
+    "characters": [
+      "Jason",
+      "Lucia",
+      "Dunk",
+      "Moses",
+      "Billy",
+      "Wyman",
+      "Bret"
+    ],
+    "territories": [
+      "Port Gellhorn",
+      "Kelly County",
+      "Ambrosia",
+      "Starlet Motel"
+    ],
     "features": [
       "Starlet Motel — временный дом, сейв и гардероб",
       "После Moses открывается сдача машин без трекера",
@@ -78,9 +123,26 @@
       "Охота Брета тоже стартует после Coffee Break и доступна Джейсону после истории."
     ],
     "sources": [
-      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
-      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" },
-      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/", "checkedAt": "2026-12-05" }
+      {
+        "name": "StopGame — глава 2",
+        "url": "https://stopgame.ru/show/168479/grand_theft_auto_vi_prohozhdenie_vseh_missiy_glava_2_poteryannyy_ray",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+        "checkedAt": "2026-12-05"
+      }
     ]
   },
   {
@@ -89,8 +151,27 @@
     "nameRu": "Сиськи, жопа, наркотики, деньги",
     "nameEn": "Tits Ass Drug Money",
     "summaryRu": "Пара оседает в Vice City: знакомства с Dre'Quan, семьёй Люсии, Раулем, Бооби и Тайроном. Открываются ограбления ломбардов, ювелирок и Payday Loans, а также крупное ограбление Sinfrontera.",
-    "characters": ["Jason", "Lucia", "Dre'Quan", "Tyrone", "Raul", "Boobie", "Yasmani", "Randy", "Andy", "Nicole"],
-    "territories": ["Vice City", "Little Cuba", "Bayside", "Downtown", "La Perle", "Ocean Beach", "VCIA"],
+    "characters": [
+      "Jason",
+      "Lucia",
+      "Dre'Quan",
+      "Tyrone",
+      "Raul",
+      "Boobie",
+      "Yasmani",
+      "Randy",
+      "Andy",
+      "Nicole"
+    ],
+    "territories": [
+      "Vice City",
+      "Little Cuba",
+      "Bayside",
+      "Downtown",
+      "La Perle",
+      "Ocean Beach",
+      "VCIA"
+    ],
     "features": [
       "После Credit Check открываются Dye Pack Jammer, банки и Payday Loans",
       "После Yasmani's Jewelry Jobs — ювелирные Smash 'n' Grabs и Snap Gun",
@@ -111,9 +192,26 @@
       "Кентон точно возвращается не позже этой главы."
     ],
     "sources": [
-      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
-      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", "checkedAt": "2026-12-05" },
-      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+      {
+        "name": "StopGame — глава 3",
+        "url": "https://stopgame.ru/show/168480/grand_theft_auto_vi_grand_theft_auto_vi_prohozhdenie_vseh_missiy_glava_3_siski_zhopy_narkodengi",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
     ]
   },
   {
@@ -122,8 +220,22 @@
     "nameRu": "Vice City, детка",
     "nameEn": "Vice City, Baby",
     "summaryRu": "Жизнь на Ocean Beach, клуб VYB, подготовка и проведение VCIA Takedown. Ближе к концу открываются крупные банковские хранилища. После Starting From Zero сюжет уходит в главу 5.",
-    "characters": ["Jason", "Lucia", "Dre'Quan", "Cisco", "Abe", "Valentina", "Nate"],
-    "territories": ["Ocean Beach", "Vice Beach", "VCIA", "Downtown", "Leaf Links"],
+    "characters": [
+      "Jason",
+      "Lucia",
+      "Dre'Quan",
+      "Cisco",
+      "Abe",
+      "Valentina",
+      "Nate"
+    ],
+    "territories": [
+      "Ocean Beach",
+      "Vice Beach",
+      "VCIA",
+      "Downtown",
+      "Leaf Links"
+    ],
     "features": [
       "После That's Where The Money Is открываются 8 крупных хранилищ",
       "Совместный фрироам и ограбления с напарником",
@@ -147,9 +259,26 @@
       "Чек-лист 100% открывается только после сюжета, но прогресс копится заранее."
     ],
     "sources": [
-      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
-      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" },
-      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }
+      {
+        "name": "StopGame — глава 4",
+        "url": "https://stopgame.ru/show/168849/grand_theft_auto_vi_prohozhdenie_vseh_missiy_glava_4_vays_siti_detka",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+        "checkedAt": "2026-12-05"
+      }
     ]
   },
   {
@@ -158,8 +287,15 @@
     "nameRu": "На вершине мира, ма",
     "nameEn": "Top of the World, Ma",
     "summaryRu": "Короткая финальная глава. После прохождения вас возвращают к моменту перед кабинетом Эйба: открытый мир, альтернативные концовки и полный чек-лист 100% остаются доступны.",
-    "characters": ["Jason", "Lucia", "Abe"],
-    "territories": ["Vice City", "Leonida"],
+    "characters": [
+      "Jason",
+      "Lucia",
+      "Abe"
+    ],
+    "territories": [
+      "Vice City",
+      "Leonida"
+    ],
     "features": [
       "После финала процент сохранения переключается со «сюжет» на «весь контент»",
       "Миссии по-прежнему нельзя переиграть",
@@ -182,9 +318,26 @@
       "Чит-коды отключают трофеи и сохранение."
     ],
     "sources": [
-      { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", "checkedAt": "2026-12-05" },
-      { "name": "PowerPyx", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" },
-      { "name": "Leonipedia", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" }
+      {
+        "name": "StopGame — глава 5 и концовки",
+        "url": "https://stopgame.ru/show/169131/grand_theft_auto_vi_prohozhdenie_vseh_missiy_i_koncovki_glava_5_ya_na_vershine_mira_mam",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "Leonipedia",
+        "url": "https://leonipedia.com/guides/missables/",
+        "checkedAt": "2026-12-05"
+      }
     ]
   }
 ]

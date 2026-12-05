@@ -1,7 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Chapter, CollectionSet, ContentItem, GameContent } from '../shared/types.ts';
+import type { Chapter, CollectionSet, ContentItem, GameContent, SourceGuide } from '../shared/types.ts';
+import { isTrackablePoi, poiToContentItem, type WorldPoi } from '../shared/poi-items.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CONTENT_DIR = path.resolve(__dirname, '../content');
@@ -18,6 +19,16 @@ function mergeById<T extends { id: string }>(base: T[], extra: T[]): T[] {
     map.set(item.id, item);
   }
   return [...map.values()];
+}
+
+function extraMarkId(itemId: string, mark: 'garage' | 'sold'): string {
+  return `${itemId}:${mark}`;
+}
+
+function registerProgressIds(ids: Set<string>, item: ContentItem) {
+  ids.add(item.id);
+  for (const stage of item.stages || []) ids.add(stage.id);
+  for (const mark of item.extraMarks || []) ids.add(extraMarkId(item.id, mark));
 }
 
 export function loadGameContent(): GameContent {
@@ -51,6 +62,7 @@ export function loadGameContent(): GameContent {
   }
 
   const mapLinks = readJson<GameContent['mapLinks']>('map-links.json', []);
+  const sourceGuides = readJson<SourceGuide[]>('sources.json', []);
 
   return {
     generatedAt: new Date().toISOString(),
@@ -60,13 +72,59 @@ export function loadGameContent(): GameContent {
     chapters,
     collections,
     items,
-    mapLinks
+    mapLinks,
+    sourceGuides
   };
 }
 
 export const contentIndex = (() => {
   const content = loadGameContent();
-  const ids = new Set(content.items.map((item) => item.id));
+  const ids = new Set<string>();
+  for (const item of content.items) registerProgressIds(ids, item);
   for (const chapter of content.chapters) ids.add(chapter.id);
   return { content, ids };
 })();
+
+const MAP_LOCATIONS_URL = 'https://fbritoferreira.github.io/gta6/data/locations.json';
+let mapLocationsCache: WorldPoi[] | null = null;
+
+function normName(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/['’]/g, '')
+    .replace(/[^a-z0-9а-яё]+/gi, ' ')
+    .trim();
+}
+
+export async function getMapLocations(): Promise<WorldPoi[]> {
+  if (mapLocationsCache) return mapLocationsCache;
+  const response = await fetch(MAP_LOCATIONS_URL, {
+    headers: { 'User-Agent': 'GTA6-Companion/1.0' }
+  });
+  if (!response.ok) throw new Error('Карта временно недоступна');
+  const data = (await response.json()) as WorldPoi[];
+  if (!Array.isArray(data)) throw new Error('Карта временно недоступна');
+  mapLocationsCache = data;
+  return data;
+}
+
+export async function hydrateMapWorld(): Promise<number> {
+  const pois = await getMapLocations();
+  const existingNames = [...contentIndex.content.items.map((item) => normName(item.nameEn || item.nameRu))].filter(
+    (name) => name.length >= 4
+  );
+  let added = 0;
+  for (const poi of pois) {
+    if (!isTrackablePoi(poi) || contentIndex.ids.has(poi.id)) continue;
+    const poiName = normName(poi.name);
+    if (existingNames.some((name) => poiName.includes(name) || name.includes(poiName))) continue;
+    const item = poiToContentItem(poi);
+    if (!item) continue;
+    contentIndex.content.items.push(item);
+    registerProgressIds(contentIndex.ids, item);
+    const addedName = normName(item.nameEn);
+    if (addedName.length >= 4) existingNames.push(addedName);
+    added += 1;
+  }
+  return added;
+}

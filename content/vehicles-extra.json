@@ -1,0 +1,66 @@
+[
+  {
+    "id": "vehicle-felipe-reward",
+    "type": "vehicle",
+    "nameRu": "Награда Bad Driver! (Фелипе)",
+    "nameEn": "Bad Driver! vehicle reward",
+    "category": "Редкий транспорт",
+    "summaryRu": "Опциональная миссия Bad Driver! (Find Felipe) от Андреа в главе 4. Закрывается, когда начинается Power Play. PowerPyx/Leonipedia: пощадить Фелипе — транспорт вместо $20,000. Какую именно модель дают, гайды не называют.",
+    "whyHuntRu": "Пропускаемая награда главы 4: машина или $20,000. После старта Power Play миссии уже нет.",
+    "huntPriority": "must",
+    "huntGroup": "vehicle",
+    "huntTags": ["missable", "secret-reward", "exclusive"],
+    "extraMarks": ["garage"],
+    "chapterAvailable": 4,
+    "spoilerChapter": 4,
+    "missable": true,
+    "missableUntil": "До старта Power Play",
+    "beforeNextChapter": { "chapter": 4, "group": "missable" },
+    "location": "Миссия Bad Driver! после Party Hard",
+    "relatedIds": ["vehicle-zorrusso"],
+    "sources": [
+      { "name": "Leonipedia — пропускаемое", "url": "https://leonipedia.com/guides/missables/", "checkedAt": "2026-12-05" },
+      { "name": "PowerPyx — Bad Driver", "url": "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "vehicle-wyman-classics",
+    "type": "vehicle",
+    "nameRu": "Классика Ваймана (Ultimate Edition)",
+    "nameEn": "Wyman's Classic Car Collection",
+    "category": "Редкий транспорт",
+    "summaryRu": "Пять ребилдов только в Ultimate Edition: ’64 Mamba GT, ’67 Transgressor, ’70 Riata, ’72 Deviant и Reynolds Kit Car. В Progress — 5 Wyman’s Cars. Квест Find Cars for Wyman с фиолетовой иконкой W. Точки машин Leonipedia ещё не публикует.",
+    "whyHuntRu": "Эксклюзив издания и опциональные задачи 100%. Координаты машин пока не подтверждены — не выдумываем.",
+    "huntPriority": "worth",
+    "huntGroup": "vehicle",
+    "huntTags": ["exclusive", "collectible", "secret-reward"],
+    "extraMarks": ["garage"],
+    "totalCount": 5,
+    "requiredFor100": false,
+    "canDoLater": true,
+    "relatedIds": ["vehicle-wyman-dominator"],
+    "sources": [
+      { "name": "Leonipedia — Wyman", "url": "https://leonipedia.com/guides/wyman-classic-car-collection/", "checkedAt": "2026-12-05" }
+    ]
+  },
+  {
+    "id": "vehicle-randy-wishlist",
+    "type": "vehicle",
+    "nameRu": "Список Рэнди (спорткары)",
+    "nameEn": "Randy's Wish List",
+    "category": "Редкий транспорт",
+    "summaryRu": "После Clonin’ Keys Рэнди даёт список спорткаров. PowerPyx в трофеях считает 16 машин, в гайде по деньгам — 18, Push Square — 22. Карта: Robberies → Randy’s Wish List. Нужен Key Cloner. Трофей Supply & Demand после Delivery Day.",
+    "whyHuntRu": "Дорогие спорткары можно сдать Рэнди вместо покупки. Список гайды считают по-разному.",
+    "huntPriority": "worth",
+    "huntGroup": "vehicle",
+    "huntTags": ["free", "secret-reward", "collectible"],
+    "extraMarks": ["garage"],
+    "chapterAvailable": 3,
+    "conflicts": "PowerPyx trophy guide — 16 машин, money guide — 18, Push Square — 22. Не считаем список полным.",
+    "relatedIds": ["vehicle-zorrusso", "weapon-key-cloner"],
+    "canDoLater": true,
+    "sources": [
+      { "name": "PowerPyx — трофеи", "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", "checkedAt": "2026-12-05" }
+    ]
+  }
+]

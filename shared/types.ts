@@ -26,7 +26,8 @@ export type ContentType =
   | 'stunt'
   | 'robbery'
   | 'completion'
-  | 'style';
+  | 'style'
+  | 'place';
 
 export type CharacterRequired = 'Jason' | 'Lucia' | 'both' | 'either' | null;
 
@@ -38,9 +39,33 @@ export type BeforeGroup =
   | 'locked'
   | 'unconfirmed';
 
+export type HuntPriority = 'must' | 'worth' | 'explore';
+export type HuntGroup = 'weapon' | 'vehicle' | 'treasure' | 'quest' | 'mystic' | 'location' | 'reward';
+export type HuntTag =
+  | 'exclusive'
+  | 'one-of-kind'
+  | 'unique-look'
+  | 'unique-stats'
+  | 'missable'
+  | 'free'
+  | 'secret-reward'
+  | 'collectible'
+  | 'easter-egg'
+  | 'permanent-bonus';
+
 export interface SourceRef {
   name: string;
   url: string;
+  checkedAt: string;
+}
+
+export interface SourceGuide {
+  id: string;
+  nameRu: string;
+  lang: 'ru' | 'en';
+  url: string;
+  topics: string[];
+  notesRu: string;
   checkedAt: string;
 }
 
@@ -92,7 +117,12 @@ export interface ContentItem {
   characterRequired?: CharacterRequired;
   prerequisites?: string[];
   walkthrough?: string[];
-  stages?: { id: string; nameRu: string; nameEn?: string }[];
+  stages?: { id: string; nameRu: string; nameEn?: string; detailRu?: string; chapterAvailable?: number }[];
+  huntPriority?: HuntPriority;
+  huntGroup?: HuntGroup;
+  huntTags?: HuntTag[];
+  whyHuntRu?: string;
+  extraMarks?: Array<'garage' | 'sold'>;
   rewards?: string[];
   alternatives?: string[];
   missable?: boolean;
@@ -182,6 +212,12 @@ export interface PlayerState {
   notes: Record<string, string>;
 }
 
+export interface ProgressSnapshot {
+  version: 1;
+  updatedAt: string;
+  players: Record<PlayerId, PlayerState>;
+}
+
 export interface GameContent {
   generatedAt: string;
   sourcesCheckedAt: string;
@@ -190,4 +226,5 @@ export interface GameContent {
   collections: CollectionSet[];
   items: ContentItem[];
   mapLinks: { name: string; url: string; notesRu: string }[];
+  sourceGuides: SourceGuide[];
 }

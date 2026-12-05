@@ -1,38 +1,868 @@
 [
-  {"id":"completion-official-100","type":"completion","nameRu":"Официальные 100%","nameEn":"100% Completion Checklist","category":"Прохождение на 100%","summaryRu":"Чек-лист открывается после сюжета: Progress → Stats → 100% Completion. Ничего из него не пропускается. Это не «весь контент игры» и не процент этого приложения.","officialPercent":true,"requiredFor100":true,"walkthrough":["Доведите сюжет до титров — чек-лист появится в меню.","Прогресс, накопленный во время сюжета, уже засчитывается.","Добивайте остаток в свободном мире. Чит-коды отключают сохранения и трофеи."],"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-story","type":"completion","nameRu":"Завершить сюжет","nameEn":"Story Completion","category":"Прохождение на 100%","summaryRu":"Пройти основную историю. 5 глав, 91 сюжетная миссия по PC Gamer.","requiredFor100":true,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-optional-100","type":"completion","nameRu":"100 опциональных задач","nameEn":"100 Optional Tasks","category":"Прохождение на 100%","summaryRu":"Чёрные иконки с розовыми буквами и фиолетовые маркеры. Задач 200–300, поэтому пропуск ранних бытовых дел не критичен. Каждая сдача машины Мозесу и Рэнди, каждая лаборатория Тайрона, медитации и рыбалка Кэла тоже считаются.","requiredFor100":true,"requiredCount":100,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-gang-ops","type":"completion","nameRu":"39 операций банд","nameEn":"39 of 39 Gang Operations","category":"Прохождение на 100%","summaryRu":"Жёлтые иконки. Нужно вынести все ключевые ценности. 19 отмечаются сюжетом. Респавн долгий, но возможен.","requiredFor100":true,"requiredCount":39,"totalCount":39,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-bank-jobs","type":"completion","nameRu":"22 банковских дела","nameEn":"22 of 22 Bank Jobs","category":"Прохождение на 100%","summaryRu":"После Credit Check. Мелкий банк: касса и сейф. Крупный: ещё и хранилище после That's Where The Money Is.","requiredFor100":true,"chapterAvailable":3,"requiredCount":22,"totalCount":22,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-payday","type":"completion","nameRu":"7 Payday Loans","nameEn":"7 of 7 Payday Loan Jobs","category":"Прохождение на 100%","summaryRu":"После Credit Check. Касса и сейф в подсобке.","requiredFor100":true,"chapterAvailable":3,"requiredCount":7,"totalCount":7,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-smash","type":"completion","nameRu":"34 из 35 Smash 'n' Grabs","nameEn":"34 of 35 Smash 'N' Grabs","category":"Прохождение на 100%","summaryRu":"Ломбарды после Coffee Break, ювелирки после Yasmani. Заходите в подсобку и сейф.","requiredFor100":true,"requiredCount":34,"totalCount":35,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-stickups","type":"completion","nameRu":"50 из 91 ограбления магазинов","nameEn":"50 of 91 Stick Ups","category":"Прохождение на 100%","summaryRu":"Магазины, фастфуд, алкомаркеты. Угрожать кассиру и забрать кассу.","requiredFor100":true,"requiredCount":50,"totalCount":91,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-narcotics","type":"completion","nameRu":"$100 000 наркотиков скупщику","nameEn":"$100,000 Narcotics Fenced","category":"Прохождение на 100%","summaryRu":"С бандитских точек и из кокаиновых фламинго.","requiredFor100":true,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-jewelry","type":"completion","nameRu":"$100 000 украшений скупщику","nameEn":"$100,000 Jewelry Fenced","category":"Прохождение на 100%","summaryRu":"После Yasmani, витрины и сейфы ювелирок.","requiredFor100":true,"chapterAvailable":3,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-marked-bills","type":"completion","nameRu":"$250 000 маркированных купюр","nameEn":"$250,000 Marked Bills Fenced","category":"Прохождение на 100%","summaryRu":"После Dye Pack Jammer. Одно крупное хранилище даёт до $205 000.","requiredFor100":true,"chapterAvailable":3,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-vaults","type":"completion","nameRu":"8 из 8 хранилищ","nameEn":"8 of 8 Vaults Hit","category":"Прохождение на 100%","summaryRu":"Крупные банки после That's Where The Money Is. Несите напарника: сумки передаются удержанием кнопки.","requiredFor100":true,"chapterAvailable":4,"requiredCount":8,"totalCount":8,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-vehicles-fenced","type":"completion","nameRu":"$200 000 машин скупщику","nameEn":"$200,000 Vehicles Fenced","category":"Прохождение на 100%","summaryRu":"Сначала Мозес без трекеров, затем Pay ’n’ Spray со стандартным трекером и список Рэнди.","requiredFor100":true,"chapterAvailable":2,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-kenton","type":"completion","nameRu":"5 из 7 наборов Кентона","nameEn":"5 of 7 Kenton Sets","category":"Прохождение на 100%","summaryRu":"Дайвинг с металлоискателем. Временно пропадает после главы 1.","requiredFor100":true,"chapterAvailable":1,"requiredCount":5,"totalCount":7,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-card-sets","type":"completion","nameRu":"15 из 18 наборов карт","nameEn":"15 of 18 Collectible Card Sets","category":"Прохождение на 100%","summaryRu":"480 уникальных карт. Минимум 372, если закрывать самые маленькие наборы. Цвета считаются отдельно, дубликаты — только на продажу.","requiredFor100":true,"requiredCount":15,"totalCount":18,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-waink","type":"completion","nameRu":"100 сканов WAiNK","nameEn":"100 WAiNK Locations Scanned","category":"Прохождение на 100%","summaryRu":"Около 108 точек, достаточно 100. Пешком, не из машины.","requiredFor100":true,"requiredCount":100,"totalCount":108,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-underwater","type":"completion","nameRu":"33 подводные находки","nameEn":"33 of 33 Underwater Discoveries","category":"Прохождение на 100%","summaryRu":"Связаны с линией Кентона. Нужны все.","requiredFor100":true,"requiredCount":33,"totalCount":33,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-reading","type":"completion","nameRu":"30 из 34 чтений","nameEn":"30 of 34 Magazines, Books & Comics","category":"Прохождение на 100%","summaryRu":"27 изданий + 7 книгообменов. Игра плохо показывает, что уже прочитано — ведите список здесь.","requiredFor100":true,"requiredCount":30,"totalCount":34,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-meditations","type":"completion","nameRu":"15 из 18 медитаций","nameEn":"15 of 18 Meditation Spots","category":"Прохождение на 100%","summaryRu":"10 мест, оба персонажа дают +2.","requiredFor100":true,"requiredCount":15,"totalCount":18,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-flamingos","type":"completion","nameRu":"100 из 125 кокаиновых фламинго","nameEn":"100 of 125 Cocaine Flamingos","category":"Прохождение на 100%","summaryRu":"Чёрно-белый клюв, не жёлто-чёрный. Стреляйте в туловище.","requiredFor100":true,"requiredCount":100,"totalCount":125,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-playlists","type":"completion","nameRu":"2 уникальных плейлиста","nameEn":"2 of 2 Unique Playlists","category":"Прохождение на 100%","summaryRu":"Сканируйте постеры WAiNK. Нужны оба.","requiredFor100":true,"requiredCount":2,"totalCount":2,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-styles","type":"completion","nameRu":"70 из 79 стилей","nameEn":"70 of 79 Discovered Styles","category":"Прохождение на 100%","summaryRu":"13 стилей Джейсона, 15 Люсии, 17 тату из журналов, 34 часы. Часы — золотые иконки, часто на бандитских точках.","requiredFor100":true,"requiredCount":70,"totalCount":79,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-races","type":"completion","nameRu":"30 из 40 гонок","nameEn":"30 of 40 Unique Races Won","category":"Прохождение на 100%","summaryRu":"Синие иконки в радиусе ~100 м.","requiredFor100":true,"requiredCount":30,"totalCount":40,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-race-golds","type":"completion","nameRu":"10 из 13 золотых медалей гонок","nameEn":"10 of 13 Race Challenge Gold Medals","category":"Прохождение на 100%","summaryRu":"Можно пропустить три самых сложных.","requiredFor100":true,"requiredCount":10,"totalCount":13,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-range-golds","type":"completion","nameRu":"42 золота тира","nameEn":"42 of 42 Shooting Range Gold Medals","category":"Прохождение на 100%","summaryRu":"Нужны все. PowerPyx в одном месте пишет 14 площадок, в другом — 2 тира с 6 челленджами. Сверяйте по иконкам в Progress.","requiredFor100":true,"requiredCount":42,"totalCount":42,"officialPercent":true,"conflicts":"PowerPyx: «14 Shooting Ranges (42 Gold)» в базе и «2 ranges: Griffin и Rodgers Ranch» в гайде 100%. 42 золота совпадают.","sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-games","type":"completion","nameRu":"4 видеоигры","nameEn":"4 of 4 Video Games Played","category":"Прохождение на 100%","summaryRu":"Три на домашнем ТВ, Bang For Your Buck на автоматах. Для 100% достаточно запустить и выйти. ТВ недоступен в главе 2.","requiredFor100":true,"requiredCount":4,"totalCount":4,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-pool","type":"completion","nameRu":"5 из 7 соперников в пул","nameEn":"5 of 7 Pool Opponents","category":"Прохождение на 100%","summaryRu":"Фиксированные соперники в барах.","requiredFor100":true,"requiredCount":5,"totalCount":7,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-minigolf","type":"completion","nameRu":"2 из 3 мини-гольфов","nameEn":"2 of 3 Mini Golf Locations","category":"Прохождение на 100%","summaryRu":"King Gator, Frontier Adventure Golf, Dino Golf. Большие поля не считаются.","requiredFor100":true,"requiredCount":2,"totalCount":3,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-hoops","type":"completion","nameRu":"90 из 100 колец","nameEn":"90 of 100 Basketball Hoops","category":"Прохождение на 100%","summaryRu":"Разные площадки, не 90 попаданий в одно кольцо.","requiredFor100":true,"requiredCount":90,"totalCount":100,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-drones","type":"completion","nameRu":"42 дрон-триала","nameEn":"42 of 42 Drone Time Trials","category":"Прохождение на 100%","summaryRu":"14 точек по 3 гонки. На первых двух нужен par time, на третьей достаточно финиша.","requiredFor100":true,"requiredCount":42,"totalCount":42,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-stunts","type":"completion","nameRu":"300 из 397 трюков","nameEn":"300 of 397 Stunts","category":"Прохождение на 100%","summaryRu":"Для трофея достаточно 250, для 100% — 300. Под мостами быстрее всего.","requiredFor100":true,"requiredCount":300,"totalCount":397,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-challenges","type":"completion","nameRu":"70 из 80 испытаний","nameEn":"70 of 80 Challenges","category":"Прохождение на 100%","summaryRu":"8 категорий по 10. 10 лишних можно пропустить.","requiredFor100":true,"requiredCount":70,"totalCount":80,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-bret","type":"completion","nameRu":"15 колод Брета","nameEn":"15 of 15 Bret's Target Decks","category":"Прохождение на 100%","summaryRu":"Только Джейсон, после Coffee Break. Животных нужно в good/pristine.","requiredFor100":true,"chapterAvailable":2,"characterRequired":"Jason","requiredCount":15,"totalCount":15,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-scan-vehicles","type":"completion","nameRu":"200 из 277 базовых машин","nameEn":"200 of 277 Base Model Vehicles","category":"Прохождение на 100%","summaryRu":"Скан WAiNK. 280 standout не входят. Лодки и самолёты считаются.","requiredFor100":true,"requiredCount":200,"totalCount":277,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-weapons","type":"completion","nameRu":"50 из 66 стандартного оружия","nameEn":"50 of 66 Standard Issue Weapons","category":"Прохождение на 100%","summaryRu":"53 ствола, 9 ближнего, 4 взрывчатки. Хватит Expanded Ammu-Nation. Варианты в эти 66 не входят.","requiredFor100":true,"requiredCount":50,"totalCount":66,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]},
-  {"id":"completion-animals","type":"completion","nameRu":"100 из 255 животных","nameEn":"100 of 255 Animals studied","category":"Прохождение на 100%","summaryRu":"Бинокль, без свежевания. Породы кошек и собак считаются отдельно, рыба — вплавь.","requiredFor100":true,"requiredCount":100,"totalCount":255,"officialPercent":true,"sources":[{"name":"PowerPyx","url":"https://www.powerpyx.com/gta-6-100-completion-checklist-guide/","checkedAt":"2026-12-05"}]}
+  {
+    "id": "completion-official-100",
+    "type": "completion",
+    "nameRu": "Официальные 100%",
+    "nameEn": "100% Completion Checklist",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Чек-лист открывается после сюжета: Progress → Stats → 100% Completion. Ничего из него не пропускается. Это не «весь контент игры» и не процент этого приложения.",
+    "officialPercent": true,
+    "requiredFor100": true,
+    "walkthrough": [
+      "Доведите сюжет до титров — чек-лист появится в меню.",
+      "Прогресс, накопленный во время сюжета, уже засчитывается.",
+      "Добивайте остаток в свободном мире. Чит-коды отключают сохранения и трофеи."
+    ],
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-story",
+    "type": "completion",
+    "nameRu": "Завершить сюжет",
+    "nameEn": "Story Completion",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Пройти основную историю. 5 глав, 91 сюжетная миссия по PC Gamer.",
+    "requiredFor100": true,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-optional-100",
+    "type": "completion",
+    "nameRu": "100 опциональных задач",
+    "nameEn": "100 Optional Tasks",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Чёрные иконки с розовыми буквами и фиолетовые маркеры. Задач 200–300, поэтому пропуск ранних бытовых дел не критичен. Каждая сдача машины Мозесу и Рэнди, каждая лаборатория Тайрона, медитации и рыбалка Кэла тоже считаются.",
+    "requiredFor100": true,
+    "requiredCount": 100,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-gang-ops",
+    "type": "completion",
+    "nameRu": "39 операций банд",
+    "nameEn": "39 of 39 Gang Operations",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Жёлтые иконки. Нужно вынести все ключевые ценности. 19 отмечаются сюжетом. Респавн долгий, но возможен.",
+    "requiredFor100": true,
+    "requiredCount": 39,
+    "totalCount": 39,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-bank-jobs",
+    "type": "completion",
+    "nameRu": "22 банковских дела",
+    "nameEn": "22 of 22 Bank Jobs",
+    "category": "Прохождение на 100%",
+    "summaryRu": "После Credit Check. Мелкий банк: касса и сейф. Крупный: ещё и хранилище после That's Where The Money Is.",
+    "requiredFor100": true,
+    "chapterAvailable": 3,
+    "requiredCount": 22,
+    "totalCount": 22,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-payday",
+    "type": "completion",
+    "nameRu": "7 Payday Loans",
+    "nameEn": "7 of 7 Payday Loan Jobs",
+    "category": "Прохождение на 100%",
+    "summaryRu": "После Credit Check. Касса и сейф в подсобке.",
+    "requiredFor100": true,
+    "chapterAvailable": 3,
+    "requiredCount": 7,
+    "totalCount": 7,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-smash",
+    "type": "completion",
+    "nameRu": "34 из 35 Smash 'n' Grabs",
+    "nameEn": "34 of 35 Smash 'N' Grabs",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Ломбарды после Coffee Break, ювелирки после Yasmani. Заходите в подсобку и сейф.",
+    "requiredFor100": true,
+    "requiredCount": 34,
+    "totalCount": 35,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-stickups",
+    "type": "completion",
+    "nameRu": "50 из 91 ограбления магазинов",
+    "nameEn": "50 of 91 Stick Ups",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Магазины, фастфуд, алкомаркеты. Угрожать кассиру и забрать кассу.",
+    "requiredFor100": true,
+    "requiredCount": 50,
+    "totalCount": 91,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-narcotics",
+    "type": "completion",
+    "nameRu": "$100 000 наркотиков скупщику",
+    "nameEn": "$100,000 Narcotics Fenced",
+    "category": "Прохождение на 100%",
+    "summaryRu": "С бандитских точек и из кокаиновых фламинго.",
+    "requiredFor100": true,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-jewelry",
+    "type": "completion",
+    "nameRu": "$100 000 украшений скупщику",
+    "nameEn": "$100,000 Jewelry Fenced",
+    "category": "Прохождение на 100%",
+    "summaryRu": "После Yasmani, витрины и сейфы ювелирок.",
+    "requiredFor100": true,
+    "chapterAvailable": 3,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-marked-bills",
+    "type": "completion",
+    "nameRu": "$250 000 маркированных купюр",
+    "nameEn": "$250,000 Marked Bills Fenced",
+    "category": "Прохождение на 100%",
+    "summaryRu": "После Dye Pack Jammer. Одно крупное хранилище даёт до $205 000.",
+    "requiredFor100": true,
+    "chapterAvailable": 3,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-vaults",
+    "type": "completion",
+    "nameRu": "8 из 8 хранилищ",
+    "nameEn": "8 of 8 Vaults Hit",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Крупные банки после That's Where The Money Is. Несите напарника: сумки передаются удержанием кнопки.",
+    "requiredFor100": true,
+    "chapterAvailable": 4,
+    "requiredCount": 8,
+    "totalCount": 8,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-vehicles-fenced",
+    "type": "completion",
+    "nameRu": "$200 000 машин скупщику",
+    "nameEn": "$200,000 Vehicles Fenced",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Сначала Мозес без трекеров, затем Pay ’n’ Spray со стандартным трекером и список Рэнди.",
+    "requiredFor100": true,
+    "chapterAvailable": 2,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-kenton",
+    "type": "completion",
+    "nameRu": "5 из 7 наборов Кентона",
+    "nameEn": "5 of 7 Kenton Sets",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Дайвинг с металлоискателем. Временно пропадает после главы 1.",
+    "requiredFor100": true,
+    "chapterAvailable": 1,
+    "requiredCount": 5,
+    "totalCount": 7,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-card-sets",
+    "type": "completion",
+    "nameRu": "15 из 18 наборов карт",
+    "nameEn": "15 of 18 Collectible Card Sets",
+    "category": "Прохождение на 100%",
+    "summaryRu": "480 уникальных карт. Минимум 372, если закрывать самые маленькие наборы. Цвета считаются отдельно, дубликаты — только на продажу.",
+    "requiredFor100": true,
+    "requiredCount": 15,
+    "totalCount": 18,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-waink",
+    "type": "completion",
+    "nameRu": "100 сканов WAiNK",
+    "nameEn": "100 WAiNK Locations Scanned",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Около 108 точек, достаточно 100. Пешком, не из машины.",
+    "requiredFor100": true,
+    "requiredCount": 100,
+    "totalCount": 108,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-underwater",
+    "type": "completion",
+    "nameRu": "33 подводные находки",
+    "nameEn": "33 of 33 Underwater Discoveries",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Связаны с линией Кентона. Нужны все.",
+    "requiredFor100": true,
+    "requiredCount": 33,
+    "totalCount": 33,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-reading",
+    "type": "completion",
+    "nameRu": "30 из 34 чтений",
+    "nameEn": "30 of 34 Magazines, Books & Comics",
+    "category": "Прохождение на 100%",
+    "summaryRu": "27 изданий + 7 книгообменов. Игра плохо показывает, что уже прочитано — ведите список здесь.",
+    "requiredFor100": true,
+    "requiredCount": 30,
+    "totalCount": 34,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-meditations",
+    "type": "completion",
+    "nameRu": "15 из 18 медитаций",
+    "nameEn": "15 of 18 Meditation Spots",
+    "category": "Прохождение на 100%",
+    "summaryRu": "10 мест, оба персонажа дают +2.",
+    "requiredFor100": true,
+    "requiredCount": 15,
+    "totalCount": 18,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-flamingos",
+    "type": "completion",
+    "nameRu": "100 из 125 кокаиновых фламинго",
+    "nameEn": "100 of 125 Cocaine Flamingos",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Чёрно-белый клюв, не жёлто-чёрный. Стреляйте в туловище.",
+    "requiredFor100": true,
+    "requiredCount": 100,
+    "totalCount": 125,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-playlists",
+    "type": "completion",
+    "nameRu": "2 уникальных плейлиста",
+    "nameEn": "2 of 2 Unique Playlists",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Сканируйте постеры WAiNK. Нужны оба.",
+    "requiredFor100": true,
+    "requiredCount": 2,
+    "totalCount": 2,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-styles",
+    "type": "completion",
+    "nameRu": "70 из 79 стилей",
+    "nameEn": "70 of 79 Discovered Styles",
+    "category": "Прохождение на 100%",
+    "summaryRu": "13 стилей Джейсона, 15 Люсии, 17 тату из журналов, 34 часы. Часы — золотые иконки, часто на бандитских точках.",
+    "requiredFor100": true,
+    "requiredCount": 70,
+    "totalCount": 79,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-races",
+    "type": "completion",
+    "nameRu": "30 из 40 гонок",
+    "nameEn": "30 of 40 Unique Races Won",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Синие иконки в радиусе ~100 м.",
+    "requiredFor100": true,
+    "requiredCount": 30,
+    "totalCount": 40,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-race-golds",
+    "type": "completion",
+    "nameRu": "10 из 13 золотых медалей гонок",
+    "nameEn": "10 of 13 Race Challenge Gold Medals",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Можно пропустить три самых сложных.",
+    "requiredFor100": true,
+    "requiredCount": 10,
+    "totalCount": 13,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-range-golds",
+    "type": "completion",
+    "nameRu": "42 золота тира",
+    "nameEn": "42 of 42 Shooting Range Gold Medals",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Нужны все. PowerPyx в одном месте пишет 14 площадок, в другом — 2 тира с 6 челленджами. Сверяйте по иконкам в Progress.",
+    "requiredFor100": true,
+    "requiredCount": 42,
+    "totalCount": 42,
+    "officialPercent": true,
+    "conflicts": "PowerPyx: «14 Shooting Ranges (42 Gold)» в базе и «2 ranges: Griffin и Rodgers Ranch» в гайде 100%. 42 золота совпадают.",
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-games",
+    "type": "completion",
+    "nameRu": "4 видеоигры",
+    "nameEn": "4 of 4 Video Games Played",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Три на домашнем ТВ, Bang For Your Buck на автоматах. Для 100% достаточно запустить и выйти. ТВ недоступен в главе 2.",
+    "requiredFor100": true,
+    "requiredCount": 4,
+    "totalCount": 4,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-pool",
+    "type": "completion",
+    "nameRu": "5 из 7 соперников в пул",
+    "nameEn": "5 of 7 Pool Opponents",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Фиксированные соперники в барах.",
+    "requiredFor100": true,
+    "requiredCount": 5,
+    "totalCount": 7,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-minigolf",
+    "type": "completion",
+    "nameRu": "2 из 3 мини-гольфов",
+    "nameEn": "2 of 3 Mini Golf Locations",
+    "category": "Прохождение на 100%",
+    "summaryRu": "King Gator, Frontier Adventure Golf, Dino Golf. Большие поля не считаются.",
+    "requiredFor100": true,
+    "requiredCount": 2,
+    "totalCount": 3,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-hoops",
+    "type": "completion",
+    "nameRu": "90 из 100 колец",
+    "nameEn": "90 of 100 Basketball Hoops",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Разные площадки, не 90 попаданий в одно кольцо.",
+    "requiredFor100": true,
+    "requiredCount": 90,
+    "totalCount": 100,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-drones",
+    "type": "completion",
+    "nameRu": "42 дрон-триала",
+    "nameEn": "42 of 42 Drone Time Trials",
+    "category": "Прохождение на 100%",
+    "summaryRu": "14 точек по 3 гонки. На первых двух нужен par time, на третьей достаточно финиша.",
+    "requiredFor100": true,
+    "requiredCount": 42,
+    "totalCount": 42,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-stunts",
+    "type": "completion",
+    "nameRu": "300 из 397 трюков",
+    "nameEn": "300 of 397 Stunts",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Для трофея достаточно 250, для 100% — 300. Под мостами быстрее всего.",
+    "requiredFor100": true,
+    "requiredCount": 300,
+    "totalCount": 397,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-challenges",
+    "type": "completion",
+    "nameRu": "70 из 80 испытаний",
+    "nameEn": "70 of 80 Challenges",
+    "category": "Прохождение на 100%",
+    "summaryRu": "8 категорий по 10. 10 лишних можно пропустить.",
+    "requiredFor100": true,
+    "requiredCount": 70,
+    "totalCount": 80,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-bret",
+    "type": "completion",
+    "nameRu": "15 колод Брета",
+    "nameEn": "15 of 15 Bret's Target Decks",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Только Джейсон, после Coffee Break. Животных нужно в good/pristine.",
+    "requiredFor100": true,
+    "chapterAvailable": 2,
+    "characterRequired": "Jason",
+    "requiredCount": 15,
+    "totalCount": 15,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-scan-vehicles",
+    "type": "completion",
+    "nameRu": "200 из 277 базовых машин",
+    "nameEn": "200 of 277 Base Model Vehicles",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Скан WAiNK. 280 standout не входят. Лодки и самолёты считаются.",
+    "requiredFor100": true,
+    "requiredCount": 200,
+    "totalCount": 277,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-weapons",
+    "type": "completion",
+    "nameRu": "50 из 66 стандартного оружия",
+    "nameEn": "50 of 66 Standard Issue Weapons",
+    "category": "Прохождение на 100%",
+    "summaryRu": "53 ствола, 9 ближнего, 4 взрывчатки. Хватит Expanded Ammu-Nation. Варианты в эти 66 не входят.",
+    "requiredFor100": true,
+    "requiredCount": 50,
+    "totalCount": 66,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "completion-animals",
+    "type": "completion",
+    "nameRu": "100 из 255 животных",
+    "nameEn": "100 of 255 Animals studied",
+    "category": "Прохождение на 100%",
+    "summaryRu": "Бинокль, без свежевания. Породы кошек и собак считаются отдельно, рыба — вплавь.",
+    "requiredFor100": true,
+    "requiredCount": 100,
+    "totalCount": 255,
+    "officialPercent": true,
+    "sources": [
+      {
+        "name": "GTA LS — 100%",
+        "url": "https://gtals.ru/gta-6/guides/100-percent-completion",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "name": "PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "checkedAt": "2026-12-05"
+      }
+    ]
+  }
 ]
