@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 import { useApp } from '../state';
 import { LeonidaMap } from './LeonidaMap';
-import type { MapLayerId } from './pois';
+import { warmMapData, type MapLayerId } from './pois';
 
 export type MapOpenOpts = {
   focus?: string;
@@ -25,14 +25,23 @@ export function useMapDialog(): MapDialogState {
 export function MapDialogProvider({ children }: { children: ReactNode }) {
   const { content } = useApp();
   const [open, setOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const [opts, setOpts] = useState<MapOpenOpts>({});
 
   const openMap = useCallback((next?: MapOpenOpts) => {
     setOpts(next || {});
+    setMounted(true);
     setOpen(true);
   }, []);
 
   const closeMap = useCallback(() => setOpen(false), []);
+
+  useEffect(() => {
+    if (!content) return;
+    warmMapData();
+    const idle = window.setTimeout(() => setMounted(true), 1200);
+    return () => window.clearTimeout(idle);
+  }, [content]);
 
   useEffect(() => {
     if (!open) return;
@@ -51,8 +60,15 @@ export function MapDialogProvider({ children }: { children: ReactNode }) {
   return (
     <MapDialogCtx.Provider value={{ openMap, closeMap }}>
       {children}
-      {open && content && (
-        <div className="map-modal" role="dialog" aria-modal="true" aria-label="Карта Леониды">
+      {content && mounted && (
+        <div
+          className={`map-modal${open ? '' : ' is-dormant'}`}
+          role="dialog"
+          aria-modal={open}
+          aria-hidden={!open}
+          aria-label="Карта Леониды"
+          inert={!open}
+        >
           <button type="button" className="map-modal-scrim" aria-label="Закрыть карту" onClick={closeMap} />
           <div className="map-modal-panel">
             <header className="map-modal-bar">
@@ -64,6 +80,7 @@ export function MapDialogProvider({ children }: { children: ReactNode }) {
             <LeonidaMap
               items={content.items}
               embedded
+              active={open}
               focusId={opts.focus}
               initialQuery={opts.q}
               initialLayers={opts.layers}

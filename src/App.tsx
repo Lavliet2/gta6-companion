@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { Map, Search } from 'lucide-react';
-import { NavLink, Navigate, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Map as MapIcon, Search } from 'lucide-react';
+import { NavLink, Navigate, Route, Routes, useLocation, useNavigate, useNavigationType, useParams } from 'react-router-dom';
 import type { ContentItem, ContentType, HuntGroup, HuntPriority, PlayerId } from '@shared/types';
 import { layerForContent } from '@shared/poi-items';
 import {
@@ -15,17 +15,50 @@ import {
   chapterByNumber,
   collectionProgress,
   isDone,
+  itemChapter,
   percent,
   searchHaystack,
   usesCollectibleFace,
   visibleChapter
 } from './lib';
 import { useActive, useApp } from './state';
-import { Bar, CollectibleFace, CompareDots, DualBars, FaceTile, FavoriteButton, ItemRow, Notes, PhotoGuideLinks, ProgressCheckbox, SourceLinks, Toasts, countDone } from './ui';
+import { FaceLinkGrid, FilterBar, useListFilters } from './filters';
+import { useUiPref } from './prefs';
+import { Bar, CollectibleFace, CompareDots, DualBars, FavoriteButton, HideFoundSwitch, ItemRow, Notes, PhotoGuideLinks, ProgressCheckbox, SourceLinks, SourceThenTranslation, Toasts, countDone } from './ui';
 import { LeonidaMap } from './map/LeonidaMap';
 import { MapDialogProvider, useMapDialog } from './map/MapDialog';
 import { PoiMedia } from './map/PoiMedia';
 import { api } from './api';
+
+const mainScroll = new Map<string, number>();
+const SCROLL_STORE = 'gta6-companion-scroll';
+
+function pathKey(loc: { pathname: string; search: string }) {
+  return `${loc.pathname}${loc.search}`;
+}
+
+function readScrollStore(): Record<string, number> {
+  try {
+    return JSON.parse(sessionStorage.getItem(SCROLL_STORE) || '{}') as Record<string, number>;
+  } catch {
+    return {};
+  }
+}
+
+function writeScrollStore(key: string, y: number) {
+  const all = readScrollStore();
+  all[key] = Math.max(0, Math.round(y));
+  sessionStorage.setItem(SCROLL_STORE, JSON.stringify(all));
+}
+
+function rememberedScroll(key: string): number {
+  return mainScroll.get(key) ?? readScrollStore()[key] ?? 0;
+}
+
+function rememberScroll(key: string, y: number) {
+  mainScroll.set(key, y);
+  writeScrollStore(key, y);
+}
 
 function ProfileGate() {
   const { setActiveId, players } = useApp();
@@ -51,17 +84,70 @@ function ProfileGate() {
 }
 
 function Layout({ children }: { children: React.ReactNode }) {
-  const { activeId, setActiveId } = useApp();
+  const { activeId, setActiveId, saveChapter } = useApp();
   const { openMap } = useMapDialog();
   const [open, setOpen] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
+  const navType = useNavigationType();
   const active = useActive();
   const mainBodyRef = useRef<HTMLDivElement>(null);
+  const currentPath = pathKey(location);
+  const prevPath = useRef(currentPath);
+  const suppressScrollSave = useRef(false);
+  const restoreGen = useRef(0);
 
   useEffect(() => {
-    mainBodyRef.current?.scrollTo(0, 0);
-  }, [location.pathname, location.search]);
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  }, []);
+
+  useEffect(() => {
+    const el = mainBodyRef.current;
+    if (!el) return;
+    const onScroll = () => {
+      if (suppressScrollSave.current) return;
+      rememberScroll(currentPath, el.scrollTop);
+    };
+    el.addEventListener('scroll', onScroll, { passive: true });
+    return () => el.removeEventListener('scroll', onScroll);
+  }, [currentPath]);
+
+  useLayoutEffect(() => {
+    const el = mainBodyRef.current;
+    if (!el) return;
+    const leaving = prevPath.current;
+    const live = el.scrollTop;
+    rememberScroll(leaving, live > 0 ? live : rememberedScroll(leaving));
+    const gen = ++restoreGen.current;
+    const apply = (y: number) => {
+      suppressScrollSave.current = true;
+      el.scrollTo(0, y);
+      requestAnimationFrame(() => {
+        if (gen !== restoreGen.current) return;
+        el.scrollTo(0, y);
+      });
+      window.setTimeout(() => {
+        if (gen !== restoreGen.current) return;
+        el.scrollTo(0, y);
+        suppressScrollSave.current = false;
+      }, 280);
+    };
+    if (leaving !== currentPath) {
+      apply(navType === 'POP' ? rememberedScroll(currentPath) : 0);
+    }
+    prevPath.current = currentPath;
+  }, [currentPath, navType]);
+
+  useEffect(() => {
+    const onPageShow = (event: PageTransitionEvent) => {
+      if (!event.persisted) return;
+      const el = mainBodyRef.current;
+      if (!el) return;
+      el.scrollTo(0, rememberedScroll(currentPath));
+    };
+    window.addEventListener('pageshow', onPageShow);
+    return () => window.removeEventListener('pageshow', onPageShow);
+  }, [currentPath]);
 
   return (
     <div className="app">
@@ -102,9 +188,20 @@ function Layout({ children }: { children: React.ReactNode }) {
               <option value="lavliet">Lavliet</option>
               <option value="aliskagrace">AliskaGrace</option>
             </select>
-            <span className="chip chapter-chip">Гл. {active?.player.currentChapter ?? 1}</span>
+            <select
+              className="chip chapter-chip"
+              aria-label="Текущая глава"
+              value={active?.player.currentChapter ?? 1}
+              onChange={(event) => saveChapter(Number(event.target.value))}
+            >
+              {[1, 2, 3, 4, 5].map((n) => (
+                <option key={n} value={n}>
+                  Гл. {n}
+                </option>
+              ))}
+            </select>
             <button type="button" className="icon-btn map-btn" onClick={() => openMap()} aria-label="Карта">
-              <Map size={18} aria-hidden />
+              <MapIcon size={18} aria-hidden />
               <span>Карта</span>
             </button>
           </div>
@@ -180,6 +277,7 @@ function Dashboard() {
           {countDone(items, active)} из {items.length} записей справочника
         </p>
       </div>
+      <NextChapterCard />
       <div className="grid stats">
         <Stat title="Сюжет" done={countDone(story, active)} total={story.length} />
         <Stat title="Дополнительно" done={countDone(side, active)} total={side.length} />
@@ -256,108 +354,73 @@ function Stat({ title, done, total }: { title: string; done: number; total: numb
 
 function Catalog({ types, title, lede }: { types: ContentType[]; title: string; lede: string }) {
   const { content } = useApp();
-  const active = useActive();
-  const [q, setQ] = useState('');
-  const [chapter, setChapter] = useState('all');
-  const [region, setRegion] = useState('all');
-  const [status, setStatus] = useState('all');
   const [collection, setCollection] = useState('all');
   const [character, setCharacter] = useState('all');
   const [missable, setMissable] = useState('all');
-  const [now, setNow] = useState(false);
-
-  const items = useMemo(() => {
-    if (!content || !active) return [];
+  const source = useMemo(() => {
+    if (!content) return [];
     return content.items.filter((item) => {
       if (!types.includes(item.type)) return false;
-      if (!visibleChapter(item, active.player.currentChapter, active.player.settings.spoilerMode)) return false;
-      if (q && !searchHaystack(item).includes(q.toLowerCase())) return false;
-      if (chapter !== 'all' && String(item.chapterAvailable || item.spoilerChapter || '') !== chapter) return false;
-      if (region !== 'all' && item.region !== region) return false;
       if (collection !== 'all' && item.collectionId !== collection) return false;
       if (character !== 'all' && item.characterRequired !== character) return false;
       if (missable === 'yes' && !item.missable) return false;
-      if (status === 'done' && !isDone(active, item.id)) return false;
-      if (status === 'todo' && isDone(active, item.id)) return false;
-      if (now && ((item.chapterAvailable || 1) > active.player.currentChapter || isDone(active, item.id))) return false;
       return true;
     });
-  }, [content, active, types, q, chapter, region, status, collection, character, missable, now]);
-
-  if (!content || !active) return null;
-  const regions = [...new Set(content.items.map((i) => i.region).filter(Boolean))] as string[];
+  }, [character, collection, content, missable, types]);
+  const list = useListFilters(source);
+  if (!content) return null;
   const guides = content.sourceGuides.filter((guide) => guide.topics.some((topic) => types.includes(topic as ContentType)));
+  const shown = list.filtered.length > 120 && !list.narrowed ? list.filtered.slice(0, 120) : list.filtered;
 
   return (
     <div className="page">
       <h1>{title}</h1>
       <p className="lede">{lede}</p>
-      {guides.length > 0 && (
-        <div className="source-list catalog-sources">
-          {guides.slice(0, 4).map((guide) => (
-            <a key={guide.id} className="source-link" href={guide.url} target="_blank" rel="noreferrer">
-              <span className={`lang-pill ${guide.lang === 'ru' ? 'ru' : 'en'}`}>{guide.lang === 'ru' ? 'RU' : 'EN'}</span>
-              <span className="source-link-copy">
-                <b>{guide.nameRu}</b>
-              </span>
-            </a>
-          ))}
-        </div>
-      )}
-      <div className="filters">
-        <input placeholder="Фильтр" value={q} onChange={(e) => setQ(e.target.value)} />
-        <select value={chapter} onChange={(e) => setChapter(e.target.value)}>
-          <option value="all">Все главы</option>
-          {[1, 2, 3, 4, 5].map((n) => (
-            <option key={n} value={String(n)}>
-              Глава {n}
-            </option>
-          ))}
-        </select>
-        <select value={region} onChange={(e) => setRegion(e.target.value)}>
-          <option value="all">Все регионы</option>
-          {regions.map((r) => (
-            <option key={r}>{r}</option>
-          ))}
-        </select>
-        <select value={collection} onChange={(e) => setCollection(e.target.value)}>
-          <option value="all">Все коллекции</option>
-          {content.collections.map((c) => (
-            <option key={c.id} value={c.id}>
-              {c.nameEn}
-            </option>
-          ))}
-        </select>
+      <FilterBar {...list.barProps}>
+        {content.collections.some((col) => source.some((item) => item.collectionId === col.id)) && (
+          <select value={collection} onChange={(e) => setCollection(e.target.value)}>
+            <option value="all">Все коллекции</option>
+            {content.collections
+              .filter((col) => source.some((item) => item.collectionId === col.id) || collection === col.id)
+              .map((col) => (
+                <option key={col.id} value={col.id}>
+                  {col.nameEn}
+                </option>
+              ))}
+          </select>
+        )}
         <select value={character} onChange={(e) => setCharacter(e.target.value)}>
           <option value="all">Любой персонаж</option>
           <option value="Jason">Jason</option>
           <option value="Lucia">Lucia</option>
         </select>
-        <select value={status} onChange={(e) => setStatus(e.target.value)}>
-          <option value="all">Все статусы</option>
-          <option value="todo">Не найдено</option>
-          <option value="done">Найдено</option>
-        </select>
         <select value={missable} onChange={(e) => setMissable(e.target.value)}>
           <option value="all">Пропуск: любой</option>
           <option value="yes">Только пропускаемые</option>
         </select>
-        <label className="chip toggle-chip">
-          <input type="checkbox" checked={now} onChange={(e) => setNow(e.target.checked)} />
-          <span className="switch" aria-hidden="true" />
-          доступно и не найдено
-        </label>
-      </div>
-      <p className="meta">{items.length} записей</p>
-      {items.length > 120 && !q && chapter === 'all' && region === 'all' && status === 'all' && collection === 'all' && (
-        <p className="meta">Показаны первые 120. Введите фильтр, чтобы найти нужную точку.</p>
-      )}
-      {(items.length > 120 && !q && chapter === 'all' && region === 'all' && status === 'all' && collection === 'all'
-        ? items.slice(0, 120)
-        : items
-      ).map((item) => (
+      </FilterBar>
+      <p className="meta">
+        {list.filtered.length} записей · глава {list.currentChapter}
+        {shown.length < list.filtered.length ? ` · показаны первые ${shown.length}, сузьте регион или место` : ''}
+      </p>
+      {shown.map((item) => (
         <ItemRow key={item.id} item={item} />
       ))}
+      {guides.length > 0 && (
+        <div className="card" style={{ marginTop: 24 }}>
+          <h2>Источники</h2>
+          <div className="source-list catalog-sources" style={{ marginBottom: 0 }}>
+            {guides.slice(0, 4).map((guide) => (
+              <a key={guide.id} className="source-link" href={guide.url} target="_blank" rel="noreferrer">
+                <span className={`lang-pill ${guide.lang === 'ru' ? 'ru' : 'en'}`}>{guide.lang === 'ru' ? 'RU' : 'EN'}</span>
+                <span className="source-link-copy">
+                  <b>{guide.nameRu}</b>
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -451,7 +514,7 @@ function ChapterPage() {
 function Before() {
   const { content } = useApp();
   const active = useActive();
-  const [hide, setHide] = useState(active?.player.settings.hideCompletedBeforeNext || false);
+  const [hideFound] = useUiPref('hideFound');
   if (!content || !active) return null;
   const groups = ['must', 'missable', 'recommended', 'later', 'locked', 'unconfirmed'] as const;
   const labels: Record<(typeof groups)[number], string> = {
@@ -469,16 +532,14 @@ function Before() {
       <p className="lede">
         Список для главы {chapter}. Предупреждения текущей главы видны даже в режиме без спойлеров.
       </p>
-      <label className="chip toggle-chip">
-        <input type="checkbox" checked={hide} onChange={(e) => setHide(e.target.checked)} />
-        <span className="switch" aria-hidden="true" />
-        скрыть выполненное
-      </label>
+      <div className="filters">
+        <HideFoundSwitch />
+      </div>
       {groups.map((group) => {
         const list = content.items.filter((item) => {
           const match = item.beforeNextChapter?.chapter === chapter && item.beforeNextChapter.group === group;
           if (!match) return false;
-          if (hide && isDone(active, item.id)) return false;
+          if (hideFound && isDone(active, item.id)) return false;
           return true;
         });
         if (!list.length) return null;
@@ -502,6 +563,41 @@ function Before() {
           </div>
         );
       })}
+      <NextChapterCard />
+    </div>
+  );
+}
+
+function NextChapterCard() {
+  const { content, saveChapter } = useApp();
+  const active = useActive();
+  if (!content || !active) return null;
+  const current = active.player.currentChapter;
+  if (current >= 5) return null;
+  const next = chapterByNumber(content, current + 1);
+  const here = chapterByNumber(content, current);
+  const storyHere = content.items.filter(
+    (item) => item.type === 'story-mission' && itemChapter(item) === current
+  );
+  const storyDone = storyHere.length > 0 && storyHere.every((item) => isDone(active, item.id));
+  const gate = here?.pointOfNoReturn;
+  return (
+    <div className={`card ${storyDone ? 'warn' : ''}`} style={{ marginTop: 16, marginBottom: 16 }}>
+      <h2>{storyDone ? 'Сюжет главы отмечен' : 'Следующая глава'}</h2>
+      <p className="lede">
+        Галочки миссий сами главу не переключают. Когда в игре прошли
+        {gate ? ` «${gate.nameRu}» / ${gate.nameEn}` : ' финал текущей главы'} и началась
+        {next ? ` «${next.nameRu}»` : ' следующая'}, поставьте её здесь — откроется фильтр «доступно сейчас» и снимется блюр спойлеров.
+      </p>
+      {storyHere.length > 0 && (
+        <p className="meta">
+          Сюжет главы {current}: {countDone(storyHere, active)}/{storyHere.length}
+        </p>
+      )}
+      <button type="button" className="btn primary" onClick={() => saveChapter(current + 1)}>
+        Открыть главу {current + 1}
+        {next ? `: ${next.nameRu}` : ''}
+      </button>
     </div>
   );
 }
@@ -520,12 +616,14 @@ function setCoverItem(id: string, nameEn: string, type: ContentItem['type'] = 'c
 
 function CardsHome() {
   const { content, players } = useApp();
+  const cards = useMemo(() => content?.items.filter((item) => item.type === 'card') || [], [content]);
+  const list = useListFilters(cards);
   if (!content) return null;
   const cols = content.collections.filter((c) => c.type === 'cards');
   return (
     <div className="page">
       <h1>Коллекционные карточки</h1>
-      <p className="lede">18 наборов, 480 карт. Для 100% достаточно любых 15 полных наборов. Цвета считаются отдельно.</p>
+      <p className="lede">18 наборов, 480 карт. Для 100% достаточно любых 15 полных наборов. Отфильтруйте главу, округ и город — останется то, что можно собирать сейчас.</p>
       <div className="face-grid" style={{ marginTop: 16 }}>
         {cols.map((col) => {
           const lav = collectionProgress(content.items, col.id, players.lavliet);
@@ -542,6 +640,10 @@ function CardsHome() {
           );
         })}
       </div>
+      <h2 style={{ marginTop: 28 }}>Карты по главе и месту</h2>
+      <FilterBar {...list.barProps} />
+      <p className="meta">{list.filtered.length} карт · глава {list.currentChapter}</p>
+      <FaceLinkGrid items={list.filtered} />
     </div>
   );
 }
@@ -551,35 +653,28 @@ function CardSet() {
   const { collectionId } = useParams();
   const active = useActive();
   const [view, setView] = useState<'grid' | 'list'>('grid');
+  const cards = useMemo(
+    () => content?.items.filter((item) => item.collectionId === collectionId) || [],
+    [collectionId, content]
+  );
+  const list = useListFilters(cards);
   if (!content || !active) return null;
   const col = content.collections.find((c) => c.id === collectionId);
-  const cards = content.items.filter((i) => i.collectionId === collectionId);
   if (!col) return <p className="page">Набор не найден</p>;
   return (
     <div className="page">
       <h1>{col.nameRu}</h1>
       <p className="lede">{col.notesRu || col.nameEn}</p>
-      <button className="chip" onClick={() => setView(view === 'grid' ? 'list' : 'grid')}>
-        Вид: {view === 'grid' ? 'карточки' : 'список'}
-      </button>
+      <FilterBar {...list.barProps}>
+        <button type="button" className="chip" onClick={() => setView(view === 'grid' ? 'list' : 'grid')}>
+          Вид: {view === 'grid' ? 'карточки' : 'список'}
+        </button>
+      </FilterBar>
+      <p className="meta">{list.filtered.length} карт</p>
       {view === 'grid' ? (
-        <div className="face-grid" style={{ marginTop: 16 }}>
-          {cards.map((item) => (
-            <NavLink
-              key={item.id}
-              to={`/item/${item.id}`}
-              className={`face-link ${!visibleChapter(item, active.player.currentChapter, active.player.settings.spoilerMode) ? 'spoiler' : ''}`}
-            >
-              <FaceTile item={item} />
-              <div className="face-link-meta">
-                <b>{item.nameRu}</b>
-                <span className="meta">{item.location || item.region || item.nameEn}</span>
-              </div>
-            </NavLink>
-          ))}
-        </div>
+        <FaceLinkGrid items={list.filtered} />
       ) : (
-        cards.map((item) => (
+        list.filtered.map((item) => (
           <ItemRow key={item.id} item={item} blur={!visibleChapter(item, active.player.currentChapter, active.player.settings.spoilerMode)} />
         ))
       )}
@@ -590,63 +685,55 @@ function CardSet() {
 
 function BooksHome() {
   const { content } = useApp();
-  const active = useActive();
-  if (!content || !active) return null;
-  const items = content.items.filter((i) => i.type === 'book' || i.type === 'book-swap');
+  const source = useMemo(
+    () => content?.items.filter((item) => item.type === 'book' || item.type === 'book-swap') || [],
+    [content]
+  );
+  const list = useListFilters(source);
+  if (!content) return null;
   return (
     <div className="page">
       <h1>Книги, журналы и комиксы</h1>
-      <p className="lede">27 изданий и книгообмен. Игра не ведёт удобный список прочитанного — отмечайте здесь. Обложки стилизованные: скриншоты игры не храним.</p>
-      <div className="face-grid" style={{ marginTop: 16 }}>
-        {items.map((item) => (
-          <NavLink key={item.id} to={`/item/${item.id}`} className="face-link">
-            <FaceTile item={item} />
-            <div className="face-link-meta">
-              <b>{item.nameRu}</b>
-              <span className="meta">{item.location || item.region || item.nameEn}</span>
-            </div>
-          </NavLink>
-        ))}
-      </div>
+      <p className="lede">27 изданий и книгообмен. Игра не ведёт удобный список прочитанного — отмечайте здесь. Обложки стилизованные; скриншоты игры не храним.</p>
+      <FilterBar {...list.barProps} />
+      <p className="meta">{list.filtered.length} изданий</p>
+      <FaceLinkGrid items={list.filtered} />
     </div>
   );
 }
 
 function HuntsHome() {
   const { content } = useApp();
-  const active = useActive();
   const { openMap } = useMapDialog();
   const [group, setGroup] = useState<'all' | HuntGroup>('all');
   const [priority, setPriority] = useState<'all' | HuntPriority>('all');
-  const [status, setStatus] = useState('todo');
-  const [chapter, setChapter] = useState('all');
-  if (!content || !active) return null;
-  const items = content.items.filter((item) => {
-    if (!isHuntItem(item)) return false;
-    if (!visibleChapter(item, active.player.currentChapter, active.player.settings.spoilerMode)) return false;
-    if (group !== 'all' && item.huntGroup !== group) return false;
-    if (priority !== 'all' && item.huntPriority !== priority) return false;
-    if (chapter !== 'all' && String(item.chapterAvailable || item.spoilerChapter || '') !== chapter) return false;
-    if (status === 'todo' && isDone(active, item.id)) return false;
-    if (status === 'done' && !isDone(active, item.id)) return false;
-    return true;
-  });
+  const source = useMemo(() => {
+    if (!content) return [];
+    return content.items.filter((item) => {
+      if (!isHuntItem(item)) return false;
+      if (group !== 'all' && item.huntGroup !== group) return false;
+      if (priority !== 'all' && item.huntPriority !== priority) return false;
+      return true;
+    });
+  }, [content, group, priority]);
+  const list = useListFilters(source);
   const mapLayers =
     group === 'weapon' ? (['weapon'] as const) : group === 'vehicle' ? undefined : group === 'treasure' || group === 'mystic' || group === 'location' ? (['secret'] as const) : undefined;
+  if (!content) return null;
   return (
     <div className="page">
       <h1>Секреты и редкости</h1>
       <p className="lede">
         Только то, ради чего стоит свернуть с сюжета: именное оружие, редкий транспорт, сокровища и скрытые цепочки. Обычные магазинные стволы и все 557 машин сюда не входят.
       </p>
-      <button
-        type="button"
-        className="chip"
-        onClick={() => openMap({ layers: mapLayers ? [...mapLayers] : ['weapon', 'secret'] })}
-      >
-        Открыть карту находок
-      </button>
-      <div className="filters" style={{ marginTop: 12 }}>
+      <FilterBar {...list.barProps}>
+        <button
+          type="button"
+          className="chip"
+          onClick={() => openMap({ layers: mapLayers ? [...mapLayers] : ['weapon', 'secret'] })}
+        >
+          Открыть карту находок
+        </button>
         <select value={group} onChange={(e) => setGroup(e.target.value as 'all' | HuntGroup)}>
           <option value="all">Все категории</option>
           {Object.entries(HUNT_GROUP_LABELS).map(([id, label]) => (
@@ -663,22 +750,9 @@ function HuntsHome() {
             </option>
           ))}
         </select>
-        <select value={chapter} onChange={(e) => setChapter(e.target.value)}>
-          <option value="all">Все главы</option>
-          {[1, 2, 3, 4, 5].map((n) => (
-            <option key={n} value={String(n)}>
-              Глава {n}
-            </option>
-          ))}
-        </select>
-        <select value={status} onChange={(e) => setStatus(e.target.value)}>
-          <option value="todo">Ещё не найдено</option>
-          <option value="done">Найдено</option>
-          <option value="all">Все</option>
-        </select>
-      </div>
-      <p className="meta">{items.length} находок</p>
-      {items.map((item) => (
+      </FilterBar>
+      <p className="meta">{list.filtered.length} находок</p>
+      {list.filtered.map((item) => (
         <ItemRow key={item.id} item={item} />
       ))}
     </div>
@@ -687,19 +761,24 @@ function HuntsHome() {
 
 function WeaponsHome() {
   const { content } = useApp();
-  const active = useActive();
   const { openMap } = useMapDialog();
   const [mapPickups, setMapPickups] = useState(false);
-  if (!content || !active) return null;
-  const all = content.items.filter((i) => i.type === 'weapon');
-  const items = all.filter((item) => (mapPickups ? true : isHuntItem(item) || !isMapHydrated(item)));
+  const source = useMemo(() => {
+    if (!content) return [];
+    return content.items.filter((item) => {
+      if (item.type !== 'weapon') return false;
+      return mapPickups ? true : isHuntItem(item) || !isMapHydrated(item);
+    });
+  }, [content, mapPickups]);
+  const list = useListFilters(source);
+  if (!content) return null;
   return (
     <div className="page">
       <h1>Оружие</h1>
       <p className="lede">
         Сначала именные и сюжетные варианты. Обычные точки с карты — отдельным переключателем; игровые скриншоты не храним.
       </p>
-      <div className="filters">
+      <FilterBar {...list.barProps}>
         <button type="button" className="chip" onClick={() => openMap({ layers: ['weapon'] })}>
           Открыть карту оружия
         </button>
@@ -708,19 +787,9 @@ function WeaponsHome() {
           <span className="switch" aria-hidden="true" />
           точки с карты
         </label>
-      </div>
-      <p className="meta">{items.length} карточек</p>
-      <div className="face-grid" style={{ marginTop: 16 }}>
-        {items.map((item) => (
-          <NavLink key={item.id} to={`/item/${item.id}`} className="face-link">
-            <FaceTile item={item} />
-            <div className="face-link-meta">
-              <b title={item.nameEn}>{item.nameRu}</b>
-              <span className="meta">{item.huntPriority ? HUNT_PRIORITY_LABELS[item.huntPriority] : item.location || item.category || item.nameEn}</span>
-            </div>
-          </NavLink>
-        ))}
-      </div>
+      </FilterBar>
+      <p className="meta">{list.filtered.length} карточек</p>
+      <FaceLinkGrid items={list.filtered} />
     </div>
   );
 }
@@ -744,7 +813,8 @@ function Guide() {
         {item.huntPriority ? ` · ${HUNT_PRIORITY_LABELS[item.huntPriority]}` : ''}
       </p>
       <h1 className={blur ? 'spoiler' : ''}>
-        {item.nameRu} <span className="meta">{item.nameEn}</span>
+        {item.nameRu}
+        {item.nameEn && item.nameEn !== item.nameRu ? <span className="meta"> {item.nameEn}</span> : null}
       </h1>
       <div className="guide-actions">
         <ProgressCheckbox id={item.id} />
@@ -780,7 +850,7 @@ function Guide() {
       )}
       <div className={`grid two ${blur ? 'spoiler' : ''}`}>
         <div className="card">
-          <p>{item.summaryRu}</p>
+          <SourceThenTranslation en={item.summaryEn} ru={item.summaryRu} />
           {item.location && <p><b>Место:</b> {item.location}</p>}
           {item.region && <p><b>Регион:</b> {item.region}</p>}
           {item.characterRequired && <p><b>Персонаж:</b> {item.characterRequired}</p>}
@@ -837,16 +907,6 @@ function Guide() {
         </div>
         <div className="card">
           <CompareDots item={item} a={players.lavliet} b={players.aliskagrace} />
-          <h3>Источники</h3>
-          <SourceLinks sources={item.sources} />
-          <PhotoGuideLinks item={item} />
-          {item.videos?.map((v) => (
-            <p key={v.url}>
-              <a href={v.url} target="_blank" rel="noreferrer">
-                {v.title} {v.timecode || ''}
-              </a>
-            </p>
-          ))}
           {item.images?.map((img) => (
             <button key={img.src} className="btn" onClick={() => setLight(img.src)}>
               {img.caption}
@@ -862,6 +922,18 @@ function Guide() {
             </>
           )}
         </div>
+      </div>
+      <div className={`card ${blur ? 'spoiler' : ''}`} style={{ marginTop: 16 }}>
+        <h2>Источники</h2>
+        <SourceLinks sources={item.sources} />
+        <PhotoGuideLinks item={item} />
+        {item.videos?.map((v) => (
+          <p key={v.url}>
+            <a href={v.url} target="_blank" rel="noreferrer">
+              {v.title} {v.timecode || ''}
+            </a>
+          </p>
+        ))}
       </div>
       {light && (
         <div className="lightbox" onClick={() => setLight(null)}>
@@ -981,15 +1053,20 @@ function SearchPage() {
   const { content } = useApp();
   const active = useActive();
   const q = new URLSearchParams(useLocation().search).get('q') || '';
+  const found = useMemo(() => {
+    if (!content || !q) return [];
+    const needle = q.toLowerCase();
+    return content.items.filter((item) => searchHaystack(item).includes(needle));
+  }, [content, q]);
+  const list = useListFilters(found, { chapter: 'all' });
   if (!content || !active) return null;
-  const items = content.items.filter(
-    (item) => searchHaystack(item).includes(q.toLowerCase()) && visibleChapter(item, active.player.currentChapter, active.player.settings.spoilerMode)
-  );
   return (
     <div className="page">
       <h1>Поиск</h1>
       <p className="lede">{q ? `Результаты для «${q}»` : 'Введите запрос в верхней строке.'}</p>
-      {items.map((item) => (
+      {q && <FilterBar {...list.barProps} search={false} />}
+      <p className="meta">{list.filtered.length} совпадений</p>
+      {list.filtered.map((item) => (
         <ItemRow key={item.id} item={item} />
       ))}
     </div>
@@ -1123,7 +1200,7 @@ export function App() {
             <Catalog
               types={['place']}
               title="Места"
-              lede="Магазины, еда, дома и ориентиры с Open GTA 6 Map. Названия как в источнике, координаты не выдуманы."
+              lede="Магазины, еда, дома и ориентиры с Open GTA 6 Map. Английские названия как в источнике, рядом — перевод справочника. Координаты не выдуманы."
             />
           }
         />
@@ -1133,7 +1210,7 @@ export function App() {
             <Catalog
               types={['activity', 'stunt']}
               title="Активности"
-              lede="Трюки, кольца, рыбалка и прочие занятия с карты. Отмечайте прогресс здесь или в попапе на карте."
+              lede="Трюки, кольца, рыбалка и прочие занятия с карты. Сначала текст источника на английском, ниже — перевод справочника. Отмечайте прогресс здесь или в попапе на карте."
             />
           }
         />

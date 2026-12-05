@@ -73,6 +73,27 @@ export const HUNT_TAG_LABELS: Record<string, string> = {
   'permanent-bonus': 'Постоянный бонус'
 };
 
+export type ChapterFilter = 'now' | 'all' | '1' | '2' | '3' | '4' | '5';
+
+export function itemChapter(item: ContentItem): number {
+  return item.chapterAvailable ?? item.chapterRequired ?? 1;
+}
+
+export function itemArea(item: ContentItem): string | undefined {
+  const loc = item.location?.trim();
+  if (!loc) return undefined;
+  const head = loc.split(/[,·/|]/)[0]?.trim();
+  if (head && head.length >= 2 && head.length <= 48) return head;
+  return loc.length <= 48 ? loc : undefined;
+}
+
+export function matchesChapter(item: ContentItem, chapter: ChapterFilter, currentChapter: number): boolean {
+  const value = itemChapter(item);
+  if (chapter === 'all') return true;
+  if (chapter === 'now') return value <= currentChapter;
+  return String(value) === chapter;
+}
+
 export function visibleChapter(item: ContentItem, currentChapter: number, spoilerMode: 'safe' | 'all'): boolean {
   if (spoilerMode === 'all') return true;
   const chapter = item.spoilerChapter ?? item.chapterAvailable ?? 1;
@@ -87,6 +108,7 @@ export function searchHaystack(item: ContentItem): string {
     item.collectionId,
     item.region,
     item.location,
+    item.summaryEn,
     item.summaryRu,
     item.whyHuntRu,
     item.huntTags?.join(' '),

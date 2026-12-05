@@ -5,6 +5,8 @@ import {
   TYPE_LABELS,
   faceArt,
   isDone,
+  isMapHydrated,
+  itemArea,
   locationKind,
   locationKindLabel,
   percent,
@@ -13,7 +15,9 @@ import {
   sourceTitle,
   usesCollectibleFace
 } from './lib';
+import { needsCompanionTranslation } from '@shared/map-i18n';
 import { useActive, useApp } from './state';
+import { useUiPref } from './prefs';
 
 export function Bar({ value }: { value: number }) {
   return (
@@ -166,8 +170,41 @@ export function LocationScene({ item }: { item: ContentItem }) {
   );
 }
 
+export function SourceThenTranslation({
+  en,
+  ru,
+  compact
+}: {
+  en?: string;
+  ru?: string;
+  compact?: boolean;
+}) {
+  const source = en?.trim();
+  const translated = ru?.trim();
+  if (!source && !translated) return null;
+  if (!needsCompanionTranslation(source, translated)) {
+    const text = translated || source;
+    return compact ? <div className="item-summary">{text}</div> : <p>{text}</p>;
+  }
+  if (compact) {
+    return (
+      <div className="item-summary">
+        <span className="source-en">{source}</span>
+        <span className="item-translation">{translated}</span>
+      </div>
+    );
+  }
+  return (
+    <div className="bilingual">
+      <p className="source-en">{source}</p>
+      <p className="item-translation">{translated}</p>
+    </div>
+  );
+}
+
 export function ItemRow({ item, blur }: { item: ContentItem; blur?: boolean }) {
   const { players } = useApp();
+  const area = itemArea(item);
   return (
     <Link to={`/item/${item.id}`} className={`item ${blur ? 'spoiler' : ''}`}>
       {usesCollectibleFace(item) ? (
@@ -180,14 +217,17 @@ export function ItemRow({ item, blur }: { item: ContentItem; blur?: boolean }) {
       <div className="item-copy">
         <div className="item-title">{item.nameRu}</div>
         <div className="meta">
-          {item.nameEn} · {TYPE_LABELS[item.type] || item.category}
+          {item.nameEn && item.nameEn !== item.nameRu ? `${item.nameEn} · ` : ''}
+          {TYPE_LABELS[item.type] || item.category}
+          {area && area !== item.region ? ` · ${area}` : ''}
           {item.region ? ` · ${item.region}` : ''}
           {item.missable ? ' · пропускаемое' : ''}
           {item.huntPriority === 'must' ? ' · обязательно' : ''}
         </div>
-        {item.summaryRu && (item.type === 'place' || item.type === 'activity' || item.type === 'weapon') && (
-          <div className="item-summary">{item.summaryRu}</div>
-        )}
+        {(item.summaryEn || item.summaryRu) &&
+          (item.type === 'place' || item.type === 'activity' || item.type === 'weapon' || isMapHydrated(item)) && (
+            <SourceThenTranslation compact en={item.summaryEn} ru={item.summaryRu} />
+          )}
         <CompareDots item={item} a={players.lavliet} b={players.aliskagrace} />
       </div>
       <ProgressCheckbox id={item.id} />
@@ -253,6 +293,17 @@ export function Toasts() {
 
 export function countDone(items: ContentItem[], state: PlayerState | null | undefined): number {
   return items.filter((item) => isDone(state, item.id)).length;
+}
+
+export function HideFoundSwitch({ className }: { className?: string }) {
+  const [hideFound, setHideFound] = useUiPref('hideFound');
+  return (
+    <label className={`chip toggle-chip filters-hide ${hideFound ? 'on' : ''} ${className || ''}`}>
+      <input type="checkbox" checked={hideFound} onChange={(event) => setHideFound(event.target.checked)} />
+      <span className="switch" aria-hidden="true" />
+      Скрыть найденные
+    </label>
+  );
 }
 
 export function PhotoGuideLinks({ item }: { item: ContentItem }) {

@@ -1,3 +1,4 @@
+import { translateCategory, translatePoiName, translatePoiText } from './map-i18n.ts';
 import type { ContentItem, ContentType, SourceRef } from './types.ts';
 
 export type WorldPoi = {
@@ -63,17 +64,18 @@ export function isTrackablePoi(poi: Pick<WorldPoi, 'kind'>): boolean {
 export function poiToContentItem(poi: WorldPoi): ContentItem | null {
   const type = poiType(poi.kind);
   if (!type) return null;
-  const summary = (poi.description || poi.type || poi.name).trim();
+  const categoryEn = poi.type || poi.kind;
+  const summaryEn = (poi.description || categoryEn || poi.name).trim();
   return {
     id: poi.id,
     type,
-    nameRu: poi.name,
+    nameRu: translatePoiName(poi.name, categoryEn),
     nameEn: poi.name,
-    category: poi.type || poi.kind,
-    summaryRu: summary,
+    category: translateCategory(categoryEn) || categoryEn,
+    summaryEn,
+    summaryRu: translatePoiText(summaryEn),
     location: poi.area,
     region: poi.region,
-    locationSteps: poi.description ? [poi.description] : undefined,
     canDoLater: true,
     sources: [MAP_SOURCE]
   };
